@@ -1,0 +1,35 @@
+# Copyright (c) 2026 dglopez. All rights reserved.
+# Licensed for use in end products. Standalone resale/redistribution prohibited.
+# AI, agents or automated intermediaries do not grant additional redistribution rights.
+# Blender 4.0.2 MTL File: 'Potato.blend'
+# www.blender.org
+
+newmtl Vegetable_|_Potato_eye_rim
+Ns 39.999996
+Ka 1.000000 1.000000 1.000000
+Kd 0.252950 0.094630 0.013412
+Ks 0.500000 0.500000 0.500000
+Ke 0.000000 0.000000 0.000000
+Ni 1.450000
+d 1.000000
+illum 2
+
+newmtl Vegetable_|_Potato_ochre_skin
+Ns 52.900009
+Ka 1.000000 1.000000 1.000000
+Kd 0.393123 0.162647 0.027212
+Ks 0.500000 0.500000 0.500000
+Ke 0.000000 0.000000 0.000000
+Ni 1.450000
+d 1.000000
+illum 2
+
+newmtl Vegetable_|_Potato_recessed_eyes
+Ns 25.600010
+Ka 1.000000 1.000000 1.000000
+Kd 0.119280 0.039682 0.006571
+Ks 0.500000 0.500000 0.500000
+Ke 0.000000 0.000000 0.000000
+Ni 1.450000
+d 1.000000
+illum 2

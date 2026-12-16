@@ -1,0 +1,35 @@
+# Copyright (c) 2026 dglopez. All rights reserved.
+# Licensed for use in end products. Standalone resale/redistribution prohibited.
+# AI, agents or automated intermediaries do not grant additional redistribution rights.
+# Blender 4.0.2 MTL File: 'Watering Can.blend'
+# www.blender.org
+
+newmtl Farm_|_Zinc_-_bright_rim
+Ns 422.499969
+Ka 1.000000 1.000000 1.000000
+Kd 0.467784 0.479320 0.439657
+Ks 0.500000 0.500000 0.500000
+Ke 0.000000 0.000000 0.000000
+Ni 1.450000
+d 1.000000
+illum 3
+
+newmtl Farm_|_Zinc_-_interior
+Ns 184.900009
+Ka 1.000000 1.000000 1.000000
+Kd 0.155926 0.177888 0.168269
+Ks 0.500000 0.500000 0.500000
+Ke 0.000000 0.000000 0.000000
+Ni 1.450000
+d 1.000000
+illum 3
+
+newmtl Farm_|_Zinc_-_satin
+Ns 324.899994
+Ka 1.000000 1.000000 1.000000
+Kd 0.323143 0.332452 0.309469
+Ks 0.500000 0.500000 0.500000
+Ke 0.000000 0.000000 0.000000
+Ni 1.450000
+d 1.000000
+illum 3

@@ -1,0 +1,25 @@
+# Copyright (c) 2026 dglopez. All rights reserved.
+# Licensed for use in end products. Standalone resale/redistribution prohibited.
+# AI, agents or automated intermediaries do not grant additional redistribution rights.
+# Blender 4.0.2 MTL File: 'Wooden Fence Corner.blend'
+# www.blender.org
+
+newmtl Wood_|_Golden_oak
+Ns 90.000000
+Ka 1.000000 1.000000 1.000000
+Kd 0.603827 0.230740 0.051269
+Ks 0.500000 0.500000 0.500000
+Ke 0.000000 0.000000 0.000000
+Ni 1.450000
+d 1.000000
+illum 2
+
+newmtl Wood_|_Honey_oak
+Ns 90.000000
+Ka 1.000000 1.000000 1.000000
+Kd 0.479320 0.147027 0.027321
+Ks 0.500000 0.500000 0.500000
+Ke 0.000000 0.000000 0.000000
+Ni 1.450000
+d 1.000000
+illum 2

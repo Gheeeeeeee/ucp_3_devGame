@@ -1,0 +1,75 @@
+# Copyright (c) 2026 dglopez. All rights reserved.
+# Licensed for use in end products. Standalone resale/redistribution prohibited.
+# AI, agents or automated intermediaries do not grant additional redistribution rights.
+# Blender 4.0.2 MTL File: 'Farm Direction Sign.blend'
+# www.blender.org
+
+newmtl Leaf_|_Roadside_olive_grass
+Ns 39.999996
+Ka 1.000000 1.000000 1.000000
+Kd 0.119280 0.223414 0.015325
+Ks 0.500000 0.500000 0.500000
+Ke 0.000000 0.000000 0.000000
+Ni 1.450000
+d 1.000000
+illum 2
+
+newmtl Metal_|_Dark_forged_iron
+Ns 336.400055
+Ka 0.820000 0.820000 0.820000
+Kd 0.088656 0.095307 0.102242
+Ks 0.500000 0.500000 0.500000
+Ke 0.000000 0.000000 0.000000
+Ni 1.450000
+d 1.000000
+illum 3
+
+newmtl Stone_|_Slate_grey
+Ns 19.599997
+Ka 1.000000 1.000000 1.000000
+Kd 0.147319 0.154872 0.147319
+Ks 0.500000 0.500000 0.500000
+Ke 0.000000 0.000000 0.000000
+Ni 1.450000
+d 1.000000
+illum 2
+
+newmtl Stone_|_Warm_grey
+Ns 19.599997
+Ka 1.000000 1.000000 1.000000
+Kd 0.178868 0.170645 0.147319
+Ks 0.500000 0.500000 0.500000
+Ke 0.000000 0.000000 0.000000
+Ni 1.450000
+d 1.000000
+illum 2
+
+newmtl Wood_|_Golden_oak
+Ns 90.000000
+Ka 1.000000 1.000000 1.000000
+Kd 0.603827 0.230740 0.051269
+Ks 0.500000 0.500000 0.500000
+Ke 0.000000 0.000000 0.000000
+Ni 1.450000
+d 1.000000
+illum 2
+
+newmtl Wood_|_Honey_oak
+Ns 90.000000
+Ka 1.000000 1.000000 1.000000
+Kd 0.479320 0.147027 0.027321
+Ks 0.500000 0.500000 0.500000
+Ke 0.000000 0.000000 0.000000
+Ni 1.450000
+d 1.000000
+illum 2
+
+newmtl Wood_|_Toasted_oak
+Ns 90.000000
+Ka 1.000000 1.000000 1.000000
+Kd 0.391572 0.104616 0.018500
+Ks 0.500000 0.500000 0.500000
+Ke 0.000000 0.000000 0.000000
+Ni 1.450000
+d 1.000000
+illum 2

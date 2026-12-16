@@ -1,0 +1,75 @@
+# Copyright (c) 2026 dglopez. All rights reserved.
+# Licensed for use in end products. Standalone resale/redistribution prohibited.
+# AI, agents or automated intermediaries do not grant additional redistribution rights.
+# Blender 4.0.2 MTL File: 'Irrigated Soil Patch.blend'
+# www.blender.org
+
+newmtl Farm_|_earth_clod
+Ns 0.899998
+Ka 1.000000 1.000000 1.000000
+Kd 0.309469 0.138432 0.049707
+Ks 0.500000 0.500000 0.500000
+Ke 0.000000 0.000000 0.000000
+Ni 1.460000
+d 1.000000
+illum 2
+
+newmtl Farm_|_earth_clod_light
+Ns 0.399999
+Ka 1.000000 1.000000 1.000000
+Kd 0.381326 0.174647 0.061246
+Ks 0.500000 0.500000 0.500000
+Ke 0.000000 0.000000 0.000000
+Ni 1.460000
+d 1.000000
+illum 2
+
+newmtl Farm_|_moist_earth
+Ns 16.900000
+Ka 1.000000 1.000000 1.000000
+Kd 0.215861 0.082283 0.028426
+Ks 0.500000 0.500000 0.500000
+Ke 0.000000 0.000000 0.000000
+Ni 1.460000
+d 1.000000
+illum 2
+
+newmtl Farm_|_moist_earth_dark
+Ns 22.499992
+Ka 1.000000 1.000000 1.000000
+Kd 0.171441 0.066626 0.026241
+Ks 0.500000 0.500000 0.500000
+Ke 0.000000 0.000000 0.000000
+Ni 1.460000
+d 1.000000
+illum 2
+
+newmtl Farm_|_tilled_earth
+Ns 0.899998
+Ka 1.000000 1.000000 1.000000
+Kd 0.313989 0.116971 0.039546
+Ks 0.500000 0.500000 0.500000
+Ke 0.000000 0.000000 0.000000
+Ni 1.460000
+d 1.000000
+illum 2
+
+newmtl Farm_|_tilled_earth_light
+Ns 0.399999
+Ka 1.000000 1.000000 1.000000
+Kd 0.417885 0.174647 0.061246
+Ks 0.500000 0.500000 0.500000
+Ke 0.000000 0.000000 0.000000
+Ni 1.460000
+d 1.000000
+illum 2
+
+newmtl Farm_|_tilled_earth_warm
+Ns 0.899998
+Ka 1.000000 1.000000 1.000000
+Kd 0.371238 0.144128 0.045186
+Ks 0.500000 0.500000 0.500000
+Ke 0.000000 0.000000 0.000000
+Ni 1.460000
+d 1.000000
+illum 2
