@@ -74,7 +74,7 @@ C. Arsitektur scene Unity
 - Tombol Main Menu.
 
 Alur scene:
-
+```text
   MAIN MENU
                  |
            Input Player Name
@@ -96,7 +96,7 @@ Alur scene:
             |           |
             v           v
          GAMEPLAY    MAIN MENU
-
+```
 Aturan data antarscene
 
 | Data | Ketika Play Again |
