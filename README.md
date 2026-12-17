@@ -27,3 +27,84 @@ A. Gameplay utama
 | Coin | Menambah score ketika dikumpulkan |
 | Obstacle | Menyebabkan game over jika tertabrak |
 |Game Over| Menampilkan score akhir dan pilihan restart/menu |
+
+B. Chase Mechanic
+
+game dibuat dengan sistem bernama Guard Pursuit System.
+
+NORMAL
+   |
+   | Menabrak pembatas
+   v
+GUARD VISIBLE
+   |
+   |-- Menabrak pembatas lagi sebelum 3 detik
+   |       |
+   |       v
+   |    CAUGHT
+   |
+   |-- Tidak menabrak pembatas selama 3 detik
+           |
+           v
+        RESET
+
+Angka 3 detik ini hanya nilai awal untuk prototipe. Nanti bisa disesuaikan setelah gameplay diuji.
+
+C. Arsitektur scene Unity
+
+01 — MainMenu
+- Input nama pemain.
+- Tombol Play.
+- Leaderboard di kanan atas.
+- Validasi nama pemain.
+
+02 — Gameplay
+- Player dan kamera.
+- Track Generator.
+- Coin dan obstacle.
+- Guard Pursuit System.
+- Score dan Pause.
+- Game Over.
+
+03 — Score
+- Nama pemain.
+- Final score.
+- Leaderboard.
+- Tombol Play Again.
+- Tombol Main Menu.
+
+Alur scene:
+
+  MAIN MENU
+                 |
+           Input Player Name
+                 |
+                PLAY
+                 |
+                 v
+              GAMEPLAY
+                 |
+        Collision / Guard Caught
+                 |
+              GAME OVER
+                 |
+                 v
+           SCORE SCENE
+              /     \
+             /       \
+        PLAY AGAIN   MAIN MENU
+            |           |
+            v           v
+         GAMEPLAY    MAIN MENU
+
+Aturan data antarscene
+
+| Data | Ketika Play Again |
+| -------- | -------- |
+| Nama | pemain	Tetap |
+| Current Score | Reset ke 0 |
+| Coin terkumpul | Reset |
+| Guard State | Reset ke Normal |
+| Posisi player | Reset |
+| Leaderboard | Tetap tersimpan |
+| High Score | Tetap tersimpan |
