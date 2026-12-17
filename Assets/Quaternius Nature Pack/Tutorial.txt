@@ -1,4 +1,0 @@
-If the textures are missing
-
-1. Go to - File > External Data > Find Missing Files
-2. Select the Textures Folder
