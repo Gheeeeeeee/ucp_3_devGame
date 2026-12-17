@@ -108,3 +108,63 @@ Aturan data antarscene
 | Posisi player | Reset |
 | Leaderboard | Tetap tersimpan |
 | High Score | Tetap tersimpan |
+
+Arsitektur folder
+```text
+Assets/
+│
+├── Art/
+│   ├── Characters/
+│   ├── Environment/
+│   ├── Obstacles/
+│   ├── Coins/
+│   └── UI/
+│
+├── Audio/
+│   ├── Music/
+│   └── SFX/
+│
+├── Materials/
+│
+├── Prefabs/
+│   ├── Player/
+│   ├── Guard/
+│   ├── TrackSegments/
+│   ├── Obstacles/
+│   ├── Coins/
+│   └── UI/
+│
+├── Scenes/
+│   ├── MainMenu.unity
+│   ├── Gameplay.unity
+│   └── Score.unity
+│
+├── Scripts/
+│   ├── Core/
+│   │   ├── GameSessionManager.cs
+│   │   └── SceneController.cs
+│   │
+│   ├── Player/
+│   │   ├── PlayerController.cs
+│   │   └── PlayerCollision.cs
+│   │
+│   ├── Environment/
+│   │   ├── TrackGenerator.cs
+│   │   └── TrackSegment.cs
+│   │
+│   ├── Gameplay/
+│   │   ├── GameManager.cs
+│   │   ├── ScoreManager.cs
+│   │   ├── CoinController.cs
+│   │   └── GuardController.cs
+│   │
+│   ├── UI/
+│   │   ├── MainMenuUI.cs
+│   │   ├── GameplayUI.cs
+│   │   └── ScoreUI.cs
+│   │
+│   └── Data/
+│       └── LeaderboardManager.cs
+│
+└── Settings/
+```
