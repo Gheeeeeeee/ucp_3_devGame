@@ -17,24 +17,13 @@ Khusus poin d (Perpindahan dan Perubahan object) dan e (Physics), kelompok bisa
 memilih salah satu
 
 A. Gameplay utama
-Elemen	Mekanisme
-Player	Berlari secara otomatis
-Lane	3 jalur: kiri, tengah, kanan
-Movement	Berpindah lane menggunakan input
-Kamera	Mengikuti player dari belakang
-Environment	Generate segment secara berulang
-Score	Bertambah seiring jarak/waktu
-Coin	Menambah score ketika dikumpulkan
-Obstacle	Menyebabkan game over jika tertabrak
-Game Over	Menampilkan score akhir dan pilihan restart/menu
-
 | Elemen | Mekanisme |
 | -------- | -------- |
 | Player | Berlari secara otomatis |
 | Lane	3 jalur | kiri, tengah, kanan |
-| Elemen | Mekanisme |
-| Elemen | Mekanisme |
-| Elemen | Mekanisme |
-| Elemen | Mekanisme |
-| Elemen | Mekanisme |
-| Elemen | Mekanisme |
+| Movement | Berpindah lane menggunakan input |
+| Kamera | Mengikuti player dari belakang |
+| Score | Bertambah seiring jarak/waktu |
+| Coin | Menambah score ketika dikumpulkan |
+| Obstacle | Menyebabkan game over jika tertabrak |
+|Game Over| Menampilkan score akhir dan pilihan restart/menu |
