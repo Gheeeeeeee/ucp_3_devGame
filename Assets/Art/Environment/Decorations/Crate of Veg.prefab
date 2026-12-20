@@ -1,0 +1,333 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!1 &3488798000603219483
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 2981011183725516249}
+  m_Layer: 0
+  m_Name: Crate of Veg
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &2981011183725516249
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 3488798000603219483}
+  serializedVersion: 2
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: 16.95615, y: 0.5, z: -10.16452}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children:
+  - {fileID: 3868885024498981886}
+  - {fileID: 3904463861559019631}
+  - {fileID: 1470444263069340527}
+  - {fileID: 6669218178463521508}
+  m_Father: {fileID: 0}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!1001 &1432892595381417092
+PrefabInstance:
+  m_ObjectHideFlags: 0
+  serializedVersion: 2
+  m_Modification:
+    serializedVersion: 3
+    m_TransformParent: {fileID: 2981011183725516249}
+    m_Modifications:
+    - target: {fileID: -8679921383154817045, guid: d86f20880c5d6af498a7102a142ee820, type: 3}
+      propertyPath: m_LocalScale.x
+      value: 199.99998
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: d86f20880c5d6af498a7102a142ee820, type: 3}
+      propertyPath: m_LocalScale.y
+      value: 199.99998
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: d86f20880c5d6af498a7102a142ee820, type: 3}
+      propertyPath: m_LocalScale.z
+      value: 200.00002
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: d86f20880c5d6af498a7102a142ee820, type: 3}
+      propertyPath: m_LocalPosition.x
+      value: -4.0321503
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: d86f20880c5d6af498a7102a142ee820, type: 3}
+      propertyPath: m_LocalPosition.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: d86f20880c5d6af498a7102a142ee820, type: 3}
+      propertyPath: m_LocalPosition.z
+      value: -0.43548012
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: d86f20880c5d6af498a7102a142ee820, type: 3}
+      propertyPath: m_LocalRotation.w
+      value: 0.4983084
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: d86f20880c5d6af498a7102a142ee820, type: 3}
+      propertyPath: m_LocalRotation.x
+      value: -0.49830845
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: d86f20880c5d6af498a7102a142ee820, type: 3}
+      propertyPath: m_LocalRotation.y
+      value: 0.501686
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: d86f20880c5d6af498a7102a142ee820, type: 3}
+      propertyPath: m_LocalRotation.z
+      value: 0.5016859
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: d86f20880c5d6af498a7102a142ee820, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.x
+      value: -90
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: d86f20880c5d6af498a7102a142ee820, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: d86f20880c5d6af498a7102a142ee820, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.z
+      value: 90.387
+      objectReference: {fileID: 0}
+    - target: {fileID: 919132149155446097, guid: d86f20880c5d6af498a7102a142ee820, type: 3}
+      propertyPath: m_Name
+      value: Filled Vegetable Crate (2)
+      objectReference: {fileID: 0}
+    m_RemovedComponents: []
+    m_RemovedGameObjects: []
+    m_AddedGameObjects: []
+    m_AddedComponents: []
+  m_SourcePrefab: {fileID: 100100000, guid: d86f20880c5d6af498a7102a142ee820, type: 3}
+--- !u!4 &1470444263069340527 stripped
+Transform:
+  m_CorrespondingSourceObject: {fileID: -8679921383154817045, guid: d86f20880c5d6af498a7102a142ee820, type: 3}
+  m_PrefabInstance: {fileID: 1432892595381417092}
+  m_PrefabAsset: {fileID: 0}
+--- !u!1001 &3577485722727100292
+PrefabInstance:
+  m_ObjectHideFlags: 0
+  serializedVersion: 2
+  m_Modification:
+    serializedVersion: 3
+    m_TransformParent: {fileID: 2981011183725516249}
+    m_Modifications:
+    - target: {fileID: -8679921383154817045, guid: d86f20880c5d6af498a7102a142ee820, type: 3}
+      propertyPath: m_LocalScale.x
+      value: 199.99998
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: d86f20880c5d6af498a7102a142ee820, type: 3}
+      propertyPath: m_LocalScale.y
+      value: 199.99998
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: d86f20880c5d6af498a7102a142ee820, type: 3}
+      propertyPath: m_LocalScale.z
+      value: 200.00002
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: d86f20880c5d6af498a7102a142ee820, type: 3}
+      propertyPath: m_LocalPosition.x
+      value: -3.06915
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: d86f20880c5d6af498a7102a142ee820, type: 3}
+      propertyPath: m_LocalPosition.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: d86f20880c5d6af498a7102a142ee820, type: 3}
+      propertyPath: m_LocalPosition.z
+      value: -1.7694798
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: d86f20880c5d6af498a7102a142ee820, type: 3}
+      propertyPath: m_LocalRotation.w
+      value: 0.4983084
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: d86f20880c5d6af498a7102a142ee820, type: 3}
+      propertyPath: m_LocalRotation.x
+      value: -0.49830845
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: d86f20880c5d6af498a7102a142ee820, type: 3}
+      propertyPath: m_LocalRotation.y
+      value: 0.501686
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: d86f20880c5d6af498a7102a142ee820, type: 3}
+      propertyPath: m_LocalRotation.z
+      value: 0.5016859
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: d86f20880c5d6af498a7102a142ee820, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.x
+      value: -90
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: d86f20880c5d6af498a7102a142ee820, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: d86f20880c5d6af498a7102a142ee820, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.z
+      value: 90.387
+      objectReference: {fileID: 0}
+    - target: {fileID: 919132149155446097, guid: d86f20880c5d6af498a7102a142ee820, type: 3}
+      propertyPath: m_Name
+      value: Filled Vegetable Crate (3)
+      objectReference: {fileID: 0}
+    m_RemovedComponents: []
+    m_RemovedGameObjects: []
+    m_AddedGameObjects: []
+    m_AddedComponents: []
+  m_SourcePrefab: {fileID: 100100000, guid: d86f20880c5d6af498a7102a142ee820, type: 3}
+--- !u!4 &3904463861559019631 stripped
+Transform:
+  m_CorrespondingSourceObject: {fileID: -8679921383154817045, guid: d86f20880c5d6af498a7102a142ee820, type: 3}
+  m_PrefabInstance: {fileID: 3577485722727100292}
+  m_PrefabAsset: {fileID: 0}
+--- !u!1001 &3619683619786357781
+PrefabInstance:
+  m_ObjectHideFlags: 0
+  serializedVersion: 2
+  m_Modification:
+    serializedVersion: 3
+    m_TransformParent: {fileID: 2981011183725516249}
+    m_Modifications:
+    - target: {fileID: -8679921383154817045, guid: d86f20880c5d6af498a7102a142ee820, type: 3}
+      propertyPath: m_LocalScale.x
+      value: 199.99998
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: d86f20880c5d6af498a7102a142ee820, type: 3}
+      propertyPath: m_LocalScale.y
+      value: 199.99998
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: d86f20880c5d6af498a7102a142ee820, type: 3}
+      propertyPath: m_LocalScale.z
+      value: 200.00002
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: d86f20880c5d6af498a7102a142ee820, type: 3}
+      propertyPath: m_LocalPosition.x
+      value: -4.04115
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: d86f20880c5d6af498a7102a142ee820, type: 3}
+      propertyPath: m_LocalPosition.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: d86f20880c5d6af498a7102a142ee820, type: 3}
+      propertyPath: m_LocalPosition.z
+      value: -1.7624798
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: d86f20880c5d6af498a7102a142ee820, type: 3}
+      propertyPath: m_LocalRotation.w
+      value: 0.4983084
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: d86f20880c5d6af498a7102a142ee820, type: 3}
+      propertyPath: m_LocalRotation.x
+      value: -0.49830845
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: d86f20880c5d6af498a7102a142ee820, type: 3}
+      propertyPath: m_LocalRotation.y
+      value: 0.501686
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: d86f20880c5d6af498a7102a142ee820, type: 3}
+      propertyPath: m_LocalRotation.z
+      value: 0.5016859
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: d86f20880c5d6af498a7102a142ee820, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.x
+      value: -90
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: d86f20880c5d6af498a7102a142ee820, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: d86f20880c5d6af498a7102a142ee820, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.z
+      value: 90.387
+      objectReference: {fileID: 0}
+    - target: {fileID: 919132149155446097, guid: d86f20880c5d6af498a7102a142ee820, type: 3}
+      propertyPath: m_Name
+      value: Filled Vegetable Crate (1)
+      objectReference: {fileID: 0}
+    m_RemovedComponents: []
+    m_RemovedGameObjects: []
+    m_AddedGameObjects: []
+    m_AddedComponents: []
+  m_SourcePrefab: {fileID: 100100000, guid: d86f20880c5d6af498a7102a142ee820, type: 3}
+--- !u!4 &3868885024498981886 stripped
+Transform:
+  m_CorrespondingSourceObject: {fileID: -8679921383154817045, guid: d86f20880c5d6af498a7102a142ee820, type: 3}
+  m_PrefabInstance: {fileID: 3619683619786357781}
+  m_PrefabAsset: {fileID: 0}
+--- !u!1001 &6559330010733755663
+PrefabInstance:
+  m_ObjectHideFlags: 0
+  serializedVersion: 2
+  m_Modification:
+    serializedVersion: 3
+    m_TransformParent: {fileID: 2981011183725516249}
+    m_Modifications:
+    - target: {fileID: -8679921383154817045, guid: d86f20880c5d6af498a7102a142ee820, type: 3}
+      propertyPath: m_LocalScale.x
+      value: 199.99998
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: d86f20880c5d6af498a7102a142ee820, type: 3}
+      propertyPath: m_LocalScale.y
+      value: 199.99998
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: d86f20880c5d6af498a7102a142ee820, type: 3}
+      propertyPath: m_LocalScale.z
+      value: 200.00002
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: d86f20880c5d6af498a7102a142ee820, type: 3}
+      propertyPath: m_LocalPosition.x
+      value: -3.0441504
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: d86f20880c5d6af498a7102a142ee820, type: 3}
+      propertyPath: m_LocalPosition.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: d86f20880c5d6af498a7102a142ee820, type: 3}
+      propertyPath: m_LocalPosition.z
+      value: -0.4424801
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: d86f20880c5d6af498a7102a142ee820, type: 3}
+      propertyPath: m_LocalRotation.w
+      value: 0.4983084
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: d86f20880c5d6af498a7102a142ee820, type: 3}
+      propertyPath: m_LocalRotation.x
+      value: -0.49830845
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: d86f20880c5d6af498a7102a142ee820, type: 3}
+      propertyPath: m_LocalRotation.y
+      value: 0.501686
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: d86f20880c5d6af498a7102a142ee820, type: 3}
+      propertyPath: m_LocalRotation.z
+      value: 0.5016859
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: d86f20880c5d6af498a7102a142ee820, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.x
+      value: -90
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: d86f20880c5d6af498a7102a142ee820, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: d86f20880c5d6af498a7102a142ee820, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.z
+      value: 90.387
+      objectReference: {fileID: 0}
+    - target: {fileID: 919132149155446097, guid: d86f20880c5d6af498a7102a142ee820, type: 3}
+      propertyPath: m_Name
+      value: Filled Vegetable Crate (4)
+      objectReference: {fileID: 0}
+    m_RemovedComponents: []
+    m_RemovedGameObjects: []
+    m_AddedGameObjects: []
+    m_AddedComponents: []
+  m_SourcePrefab: {fileID: 100100000, guid: d86f20880c5d6af498a7102a142ee820, type: 3}
+--- !u!4 &6669218178463521508 stripped
+Transform:
+  m_CorrespondingSourceObject: {fileID: -8679921383154817045, guid: d86f20880c5d6af498a7102a142ee820, type: 3}
+  m_PrefabInstance: {fileID: 6559330010733755663}
+  m_PrefabAsset: {fileID: 0}
