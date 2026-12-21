@@ -1,0 +1,3723 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!1 &121247904421261934
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 2948115686773244785}
+  m_Layer: 0
+  m_Name: Wheat_Farm
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &2948115686773244785
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 121247904421261934}
+  serializedVersion: 2
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: -25.09125, y: 0.5, z: -11.80443}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children:
+  - {fileID: 788173547546805838}
+  - {fileID: 1908452736626370715}
+  - {fileID: 2844265715423395826}
+  - {fileID: 5764949585343745115}
+  - {fileID: 5011847708956293986}
+  - {fileID: 4305750298199976877}
+  - {fileID: 6123931661784299791}
+  - {fileID: 8504872050099657977}
+  - {fileID: 8196726676024118189}
+  m_Father: {fileID: 0}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!1 &753276692653439506
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 5011847708956293986}
+  m_Layer: 0
+  m_Name: Crop_1_line (4)
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &5011847708956293986
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 753276692653439506}
+  serializedVersion: 2
+  m_LocalRotation: {x: -0, y: -0, z: -0, w: 1}
+  m_LocalPosition: {x: 2.94, y: 0, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children:
+  - {fileID: 5724681602493942376}
+  - {fileID: 4042683292794856747}
+  - {fileID: 6000406078402041072}
+  - {fileID: 3103698970136895171}
+  - {fileID: 4112624625915855419}
+  - {fileID: 6222297349380309637}
+  m_Father: {fileID: 2948115686773244785}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!1 &927246681402799900
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 8196726676024118189}
+  m_Layer: 0
+  m_Name: Crop_1_line (8)
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &8196726676024118189
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 927246681402799900}
+  serializedVersion: 2
+  m_LocalRotation: {x: -0, y: -0, z: -0, w: 1}
+  m_LocalPosition: {x: 5.992, y: 0, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children:
+  - {fileID: 6852612707495361521}
+  - {fileID: 8030096502742416628}
+  - {fileID: 7552148921359239942}
+  - {fileID: 1538062518412574854}
+  - {fileID: 1395587981862627973}
+  - {fileID: 7732635835551764030}
+  m_Father: {fileID: 2948115686773244785}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!1 &1022703443307682558
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 4305750298199976877}
+  m_Layer: 0
+  m_Name: Crop_1_line (5)
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &4305750298199976877
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1022703443307682558}
+  serializedVersion: 2
+  m_LocalRotation: {x: -0, y: -0, z: -0, w: 1}
+  m_LocalPosition: {x: 3.71, y: 0, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children:
+  - {fileID: 6440590265907879111}
+  - {fileID: 3633311917528313249}
+  - {fileID: 2626312584291449791}
+  - {fileID: 1594741857420457846}
+  - {fileID: 347706276420428817}
+  - {fileID: 1468889527264815344}
+  m_Father: {fileID: 2948115686773244785}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!1 &1554712446152502471
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 6123931661784299791}
+  m_Layer: 0
+  m_Name: Crop_1_line (6)
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &6123931661784299791
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1554712446152502471}
+  serializedVersion: 2
+  m_LocalRotation: {x: -0, y: -0, z: -0, w: 1}
+  m_LocalPosition: {x: 4.53, y: 0, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children:
+  - {fileID: 2587385235957051610}
+  - {fileID: 8453514040881287546}
+  - {fileID: 1100616206492776378}
+  - {fileID: 2260205714183939708}
+  - {fileID: 3208241175299739687}
+  - {fileID: 965348672279536101}
+  m_Father: {fileID: 2948115686773244785}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!1 &2138004916835426493
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 788173547546805838}
+  m_Layer: 0
+  m_Name: Crop_1_line
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &788173547546805838
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 2138004916835426493}
+  serializedVersion: 2
+  m_LocalRotation: {x: -0, y: -0, z: -0, w: 1}
+  m_LocalPosition: {x: 0, y: 0, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children:
+  - {fileID: 7302434033787969715}
+  - {fileID: 3140687363013959459}
+  - {fileID: 5333549810268533555}
+  - {fileID: 7487599494566288443}
+  - {fileID: 8885636246769690903}
+  - {fileID: 1912470935686195123}
+  m_Father: {fileID: 2948115686773244785}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!1 &3989340604552676628
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 5764949585343745115}
+  m_Layer: 0
+  m_Name: Crop_1_line (3)
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &5764949585343745115
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 3989340604552676628}
+  serializedVersion: 2
+  m_LocalRotation: {x: -0, y: -0, z: -0, w: 1}
+  m_LocalPosition: {x: 2.219, y: 0, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children:
+  - {fileID: 8507587714530458848}
+  - {fileID: 8108076466950835388}
+  - {fileID: 5596705185268063468}
+  - {fileID: 6261538421115702075}
+  - {fileID: 7456723397788779488}
+  - {fileID: 1663970029005549461}
+  m_Father: {fileID: 2948115686773244785}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!1 &4629876686236403502
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 2844265715423395826}
+  m_Layer: 0
+  m_Name: Crop_1_line (2)
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &2844265715423395826
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 4629876686236403502}
+  serializedVersion: 2
+  m_LocalRotation: {x: -0, y: -0, z: -0, w: 1}
+  m_LocalPosition: {x: 1.5, y: 0, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children:
+  - {fileID: 1750826889165752897}
+  - {fileID: 4561019597853335865}
+  - {fileID: 9064427121219850617}
+  - {fileID: 4021435278559847182}
+  - {fileID: 6702465627042587529}
+  - {fileID: 7464469226853725098}
+  m_Father: {fileID: 2948115686773244785}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!1 &5962274748436420071
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 1908452736626370715}
+  m_Layer: 0
+  m_Name: Crop_1_line (1)
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &1908452736626370715
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 5962274748436420071}
+  serializedVersion: 2
+  m_LocalRotation: {x: -0, y: -0, z: -0, w: 1}
+  m_LocalPosition: {x: 0.743, y: 0, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children:
+  - {fileID: 4369192015025081244}
+  - {fileID: 8781443920968310716}
+  - {fileID: 5772001957760635125}
+  - {fileID: 4783951941910359821}
+  - {fileID: 8182569399757877195}
+  - {fileID: 6861679386861078866}
+  m_Father: {fileID: 2948115686773244785}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!1 &8715675474864295711
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 8504872050099657977}
+  m_Layer: 0
+  m_Name: Crop_1_line (7)
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &8504872050099657977
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 8715675474864295711}
+  serializedVersion: 2
+  m_LocalRotation: {x: -0, y: -0, z: -0, w: 1}
+  m_LocalPosition: {x: 5.32, y: 0, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children:
+  - {fileID: 2237513979546088321}
+  - {fileID: 66517898847746351}
+  - {fileID: 7611527577420828092}
+  - {fileID: 4892480453946974444}
+  - {fileID: 7371681332958123062}
+  - {fileID: 6115527246027789348}
+  m_Father: {fileID: 2948115686773244785}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!1001 &241492857088361466
+PrefabInstance:
+  m_ObjectHideFlags: 0
+  serializedVersion: 2
+  m_Modification:
+    serializedVersion: 3
+    m_TransformParent: {fileID: 4305750298199976877}
+    m_Modifications:
+    - target: {fileID: -8679921383154817045, guid: de23e781985b0b74cb81ab5816e47cf6, type: 3}
+      propertyPath: m_LocalPosition.x
+      value: -1.1407509
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: de23e781985b0b74cb81ab5816e47cf6, type: 3}
+      propertyPath: m_LocalPosition.y
+      value: 0.089999974
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: de23e781985b0b74cb81ab5816e47cf6, type: 3}
+      propertyPath: m_LocalPosition.z
+      value: 0.76943016
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: de23e781985b0b74cb81ab5816e47cf6, type: 3}
+      propertyPath: m_LocalRotation.w
+      value: 0.7071067
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: de23e781985b0b74cb81ab5816e47cf6, type: 3}
+      propertyPath: m_LocalRotation.x
+      value: -0.7071068
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: de23e781985b0b74cb81ab5816e47cf6, type: 3}
+      propertyPath: m_LocalRotation.y
+      value: -0
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: de23e781985b0b74cb81ab5816e47cf6, type: 3}
+      propertyPath: m_LocalRotation.z
+      value: -0
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: de23e781985b0b74cb81ab5816e47cf6, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: de23e781985b0b74cb81ab5816e47cf6, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: de23e781985b0b74cb81ab5816e47cf6, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 919132149155446097, guid: de23e781985b0b74cb81ab5816e47cf6, type: 3}
+      propertyPath: m_Name
+      value: Wheat Crop (4)
+      objectReference: {fileID: 0}
+    m_RemovedComponents: []
+    m_RemovedGameObjects: []
+    m_AddedGameObjects: []
+    m_AddedComponents: []
+  m_SourcePrefab: {fileID: 100100000, guid: de23e781985b0b74cb81ab5816e47cf6, type: 3}
+--- !u!4 &347706276420428817 stripped
+Transform:
+  m_CorrespondingSourceObject: {fileID: -8679921383154817045, guid: de23e781985b0b74cb81ab5816e47cf6, type: 3}
+  m_PrefabInstance: {fileID: 241492857088361466}
+  m_PrefabAsset: {fileID: 0}
+--- !u!1001 &533369587194601156
+PrefabInstance:
+  m_ObjectHideFlags: 0
+  serializedVersion: 2
+  m_Modification:
+    serializedVersion: 3
+    m_TransformParent: {fileID: 8504872050099657977}
+    m_Modifications:
+    - target: {fileID: -8679921383154817045, guid: de23e781985b0b74cb81ab5816e47cf6, type: 3}
+      propertyPath: m_LocalPosition.x
+      value: -1.1407509
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: de23e781985b0b74cb81ab5816e47cf6, type: 3}
+      propertyPath: m_LocalPosition.y
+      value: 0.089999974
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: de23e781985b0b74cb81ab5816e47cf6, type: 3}
+      propertyPath: m_LocalPosition.z
+      value: -0.25957012
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: de23e781985b0b74cb81ab5816e47cf6, type: 3}
+      propertyPath: m_LocalRotation.w
+      value: 0.7071067
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: de23e781985b0b74cb81ab5816e47cf6, type: 3}
+      propertyPath: m_LocalRotation.x
+      value: -0.7071068
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: de23e781985b0b74cb81ab5816e47cf6, type: 3}
+      propertyPath: m_LocalRotation.y
+      value: -0
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: de23e781985b0b74cb81ab5816e47cf6, type: 3}
+      propertyPath: m_LocalRotation.z
+      value: -0
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: de23e781985b0b74cb81ab5816e47cf6, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: de23e781985b0b74cb81ab5816e47cf6, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: de23e781985b0b74cb81ab5816e47cf6, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 919132149155446097, guid: de23e781985b0b74cb81ab5816e47cf6, type: 3}
+      propertyPath: m_Name
+      value: Wheat Crop (1)
+      objectReference: {fileID: 0}
+    m_RemovedComponents: []
+    m_RemovedGameObjects: []
+    m_AddedGameObjects: []
+    m_AddedComponents: []
+  m_SourcePrefab: {fileID: 100100000, guid: de23e781985b0b74cb81ab5816e47cf6, type: 3}
+--- !u!4 &66517898847746351 stripped
+Transform:
+  m_CorrespondingSourceObject: {fileID: -8679921383154817045, guid: de23e781985b0b74cb81ab5816e47cf6, type: 3}
+  m_PrefabInstance: {fileID: 533369587194601156}
+  m_PrefabAsset: {fileID: 0}
+--- !u!1001 &634046465726435409
+PrefabInstance:
+  m_ObjectHideFlags: 0
+  serializedVersion: 2
+  m_Modification:
+    serializedVersion: 3
+    m_TransformParent: {fileID: 6123931661784299791}
+    m_Modifications:
+    - target: {fileID: -8679921383154817045, guid: de23e781985b0b74cb81ab5816e47cf6, type: 3}
+      propertyPath: m_LocalPosition.x
+      value: -1.1407509
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: de23e781985b0b74cb81ab5816e47cf6, type: 3}
+      propertyPath: m_LocalPosition.y
+      value: 0.089999974
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: de23e781985b0b74cb81ab5816e47cf6, type: 3}
+      propertyPath: m_LocalPosition.z
+      value: 0.14342976
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: de23e781985b0b74cb81ab5816e47cf6, type: 3}
+      propertyPath: m_LocalRotation.w
+      value: 0.7071067
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: de23e781985b0b74cb81ab5816e47cf6, type: 3}
+      propertyPath: m_LocalRotation.x
+      value: -0.7071068
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: de23e781985b0b74cb81ab5816e47cf6, type: 3}
+      propertyPath: m_LocalRotation.y
+      value: -0
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: de23e781985b0b74cb81ab5816e47cf6, type: 3}
+      propertyPath: m_LocalRotation.z
+      value: -0
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: de23e781985b0b74cb81ab5816e47cf6, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: de23e781985b0b74cb81ab5816e47cf6, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: de23e781985b0b74cb81ab5816e47cf6, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 919132149155446097, guid: de23e781985b0b74cb81ab5816e47cf6, type: 3}
+      propertyPath: m_Name
+      value: Wheat Crop (2)
+      objectReference: {fileID: 0}
+    m_RemovedComponents: []
+    m_RemovedGameObjects: []
+    m_AddedGameObjects: []
+    m_AddedComponents: []
+  m_SourcePrefab: {fileID: 100100000, guid: de23e781985b0b74cb81ab5816e47cf6, type: 3}
+--- !u!4 &1100616206492776378 stripped
+Transform:
+  m_CorrespondingSourceObject: {fileID: -8679921383154817045, guid: de23e781985b0b74cb81ab5816e47cf6, type: 3}
+  m_PrefabInstance: {fileID: 634046465726435409}
+  m_PrefabAsset: {fileID: 0}
+--- !u!1001 &787886933209548302
+PrefabInstance:
+  m_ObjectHideFlags: 0
+  serializedVersion: 2
+  m_Modification:
+    serializedVersion: 3
+    m_TransformParent: {fileID: 6123931661784299791}
+    m_Modifications:
+    - target: {fileID: -8679921383154817045, guid: de23e781985b0b74cb81ab5816e47cf6, type: 3}
+      propertyPath: m_LocalPosition.x
+      value: -1.1407509
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: de23e781985b0b74cb81ab5816e47cf6, type: 3}
+      propertyPath: m_LocalPosition.y
+      value: 0.089999974
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: de23e781985b0b74cb81ab5816e47cf6, type: 3}
+      propertyPath: m_LocalPosition.z
+      value: 1.11343
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: de23e781985b0b74cb81ab5816e47cf6, type: 3}
+      propertyPath: m_LocalRotation.w
+      value: 0.7071067
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: de23e781985b0b74cb81ab5816e47cf6, type: 3}
+      propertyPath: m_LocalRotation.x
+      value: -0.7071068
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: de23e781985b0b74cb81ab5816e47cf6, type: 3}
+      propertyPath: m_LocalRotation.y
+      value: -0
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: de23e781985b0b74cb81ab5816e47cf6, type: 3}
+      propertyPath: m_LocalRotation.z
+      value: -0
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: de23e781985b0b74cb81ab5816e47cf6, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: de23e781985b0b74cb81ab5816e47cf6, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: de23e781985b0b74cb81ab5816e47cf6, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 919132149155446097, guid: de23e781985b0b74cb81ab5816e47cf6, type: 3}
+      propertyPath: m_Name
+      value: Wheat Crop (5)
+      objectReference: {fileID: 0}
+    m_RemovedComponents: []
+    m_RemovedGameObjects: []
+    m_AddedGameObjects: []
+    m_AddedComponents: []
+  m_SourcePrefab: {fileID: 100100000, guid: de23e781985b0b74cb81ab5816e47cf6, type: 3}
+--- !u!4 &965348672279536101 stripped
+Transform:
+  m_CorrespondingSourceObject: {fileID: -8679921383154817045, guid: de23e781985b0b74cb81ab5816e47cf6, type: 3}
+  m_PrefabInstance: {fileID: 787886933209548302}
+  m_PrefabAsset: {fileID: 0}
+--- !u!1001 &1197151084825069694
+PrefabInstance:
+  m_ObjectHideFlags: 0
+  serializedVersion: 2
+  m_Modification:
+    serializedVersion: 3
+    m_TransformParent: {fileID: 5764949585343745115}
+    m_Modifications:
+    - target: {fileID: -8679921383154817045, guid: de23e781985b0b74cb81ab5816e47cf6, type: 3}
+      propertyPath: m_LocalPosition.x
+      value: -1.1407509
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: de23e781985b0b74cb81ab5816e47cf6, type: 3}
+      propertyPath: m_LocalPosition.y
+      value: 0.089999974
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: de23e781985b0b74cb81ab5816e47cf6, type: 3}
+      propertyPath: m_LocalPosition.z
+      value: 1.11343
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: de23e781985b0b74cb81ab5816e47cf6, type: 3}
+      propertyPath: m_LocalRotation.w
+      value: 0.7071067
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: de23e781985b0b74cb81ab5816e47cf6, type: 3}
+      propertyPath: m_LocalRotation.x
+      value: -0.7071068
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: de23e781985b0b74cb81ab5816e47cf6, type: 3}
+      propertyPath: m_LocalRotation.y
+      value: -0
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: de23e781985b0b74cb81ab5816e47cf6, type: 3}
+      propertyPath: m_LocalRotation.z
+      value: -0
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: de23e781985b0b74cb81ab5816e47cf6, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: de23e781985b0b74cb81ab5816e47cf6, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: de23e781985b0b74cb81ab5816e47cf6, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 919132149155446097, guid: de23e781985b0b74cb81ab5816e47cf6, type: 3}
+      propertyPath: m_Name
+      value: Wheat Crop (5)
+      objectReference: {fileID: 0}
+    m_RemovedComponents: []
+    m_RemovedGameObjects: []
+    m_AddedGameObjects: []
+    m_AddedComponents: []
+  m_SourcePrefab: {fileID: 100100000, guid: de23e781985b0b74cb81ab5816e47cf6, type: 3}
+--- !u!4 &1663970029005549461 stripped
+Transform:
+  m_CorrespondingSourceObject: {fileID: -8679921383154817045, guid: de23e781985b0b74cb81ab5816e47cf6, type: 3}
+  m_PrefabInstance: {fileID: 1197151084825069694}
+  m_PrefabAsset: {fileID: 0}
+--- !u!1001 &1273129153998311581
+PrefabInstance:
+  m_ObjectHideFlags: 0
+  serializedVersion: 2
+  m_Modification:
+    serializedVersion: 3
+    m_TransformParent: {fileID: 4305750298199976877}
+    m_Modifications:
+    - target: {fileID: -8679921383154817045, guid: de23e781985b0b74cb81ab5816e47cf6, type: 3}
+      propertyPath: m_LocalPosition.x
+      value: -1.1407509
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: de23e781985b0b74cb81ab5816e47cf6, type: 3}
+      propertyPath: m_LocalPosition.y
+      value: 0.089999974
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: de23e781985b0b74cb81ab5816e47cf6, type: 3}
+      propertyPath: m_LocalPosition.z
+      value: 0.47243023
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: de23e781985b0b74cb81ab5816e47cf6, type: 3}
+      propertyPath: m_LocalRotation.w
+      value: 0.7071067
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: de23e781985b0b74cb81ab5816e47cf6, type: 3}
+      propertyPath: m_LocalRotation.x
+      value: -0.7071068
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: de23e781985b0b74cb81ab5816e47cf6, type: 3}
+      propertyPath: m_LocalRotation.y
+      value: -0
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: de23e781985b0b74cb81ab5816e47cf6, type: 3}
+      propertyPath: m_LocalRotation.z
+      value: -0
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: de23e781985b0b74cb81ab5816e47cf6, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: de23e781985b0b74cb81ab5816e47cf6, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: de23e781985b0b74cb81ab5816e47cf6, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 919132149155446097, guid: de23e781985b0b74cb81ab5816e47cf6, type: 3}
+      propertyPath: m_Name
+      value: Wheat Crop (3)
+      objectReference: {fileID: 0}
+    m_RemovedComponents: []
+    m_RemovedGameObjects: []
+    m_AddedGameObjects: []
+    m_AddedComponents: []
+  m_SourcePrefab: {fileID: 100100000, guid: de23e781985b0b74cb81ab5816e47cf6, type: 3}
+--- !u!4 &1594741857420457846 stripped
+Transform:
+  m_CorrespondingSourceObject: {fileID: -8679921383154817045, guid: de23e781985b0b74cb81ab5816e47cf6, type: 3}
+  m_PrefabInstance: {fileID: 1273129153998311581}
+  m_PrefabAsset: {fileID: 0}
+--- !u!1001 &1356413393009796973
+PrefabInstance:
+  m_ObjectHideFlags: 0
+  serializedVersion: 2
+  m_Modification:
+    serializedVersion: 3
+    m_TransformParent: {fileID: 8196726676024118189}
+    m_Modifications:
+    - target: {fileID: -8679921383154817045, guid: de23e781985b0b74cb81ab5816e47cf6, type: 3}
+      propertyPath: m_LocalPosition.x
+      value: -1.1407509
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: de23e781985b0b74cb81ab5816e47cf6, type: 3}
+      propertyPath: m_LocalPosition.y
+      value: 0.089999974
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: de23e781985b0b74cb81ab5816e47cf6, type: 3}
+      propertyPath: m_LocalPosition.z
+      value: 0.47243023
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: de23e781985b0b74cb81ab5816e47cf6, type: 3}
+      propertyPath: m_LocalRotation.w
+      value: 0.7071067
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: de23e781985b0b74cb81ab5816e47cf6, type: 3}
+      propertyPath: m_LocalRotation.x
+      value: -0.7071068
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: de23e781985b0b74cb81ab5816e47cf6, type: 3}
+      propertyPath: m_LocalRotation.y
+      value: -0
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: de23e781985b0b74cb81ab5816e47cf6, type: 3}
+      propertyPath: m_LocalRotation.z
+      value: -0
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: de23e781985b0b74cb81ab5816e47cf6, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: de23e781985b0b74cb81ab5816e47cf6, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: de23e781985b0b74cb81ab5816e47cf6, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 919132149155446097, guid: de23e781985b0b74cb81ab5816e47cf6, type: 3}
+      propertyPath: m_Name
+      value: Wheat Crop (3)
+      objectReference: {fileID: 0}
+    m_RemovedComponents: []
+    m_RemovedGameObjects: []
+    m_AddedGameObjects: []
+    m_AddedComponents: []
+  m_SourcePrefab: {fileID: 100100000, guid: de23e781985b0b74cb81ab5816e47cf6, type: 3}
+--- !u!4 &1538062518412574854 stripped
+Transform:
+  m_CorrespondingSourceObject: {fileID: -8679921383154817045, guid: de23e781985b0b74cb81ab5816e47cf6, type: 3}
+  m_PrefabInstance: {fileID: 1356413393009796973}
+  m_PrefabAsset: {fileID: 0}
+--- !u!1001 &1434451746412056347
+PrefabInstance:
+  m_ObjectHideFlags: 0
+  serializedVersion: 2
+  m_Modification:
+    serializedVersion: 3
+    m_TransformParent: {fileID: 4305750298199976877}
+    m_Modifications:
+    - target: {fileID: -8679921383154817045, guid: de23e781985b0b74cb81ab5816e47cf6, type: 3}
+      propertyPath: m_LocalPosition.x
+      value: -1.1407509
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: de23e781985b0b74cb81ab5816e47cf6, type: 3}
+      propertyPath: m_LocalPosition.y
+      value: 0.089999974
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: de23e781985b0b74cb81ab5816e47cf6, type: 3}
+      propertyPath: m_LocalPosition.z
+      value: 1.11343
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: de23e781985b0b74cb81ab5816e47cf6, type: 3}
+      propertyPath: m_LocalRotation.w
+      value: 0.7071067
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: de23e781985b0b74cb81ab5816e47cf6, type: 3}
+      propertyPath: m_LocalRotation.x
+      value: -0.7071068
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: de23e781985b0b74cb81ab5816e47cf6, type: 3}
+      propertyPath: m_LocalRotation.y
+      value: -0
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: de23e781985b0b74cb81ab5816e47cf6, type: 3}
+      propertyPath: m_LocalRotation.z
+      value: -0
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: de23e781985b0b74cb81ab5816e47cf6, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: de23e781985b0b74cb81ab5816e47cf6, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: de23e781985b0b74cb81ab5816e47cf6, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 919132149155446097, guid: de23e781985b0b74cb81ab5816e47cf6, type: 3}
+      propertyPath: m_Name
+      value: Wheat Crop (5)
+      objectReference: {fileID: 0}
+    m_RemovedComponents: []
+    m_RemovedGameObjects: []
+    m_AddedGameObjects: []
+    m_AddedComponents: []
+  m_SourcePrefab: {fileID: 100100000, guid: de23e781985b0b74cb81ab5816e47cf6, type: 3}
+--- !u!4 &1468889527264815344 stripped
+Transform:
+  m_CorrespondingSourceObject: {fileID: -8679921383154817045, guid: de23e781985b0b74cb81ab5816e47cf6, type: 3}
+  m_PrefabInstance: {fileID: 1434451746412056347}
+  m_PrefabAsset: {fileID: 0}
+--- !u!1001 &1501007770823200110
+PrefabInstance:
+  m_ObjectHideFlags: 0
+  serializedVersion: 2
+  m_Modification:
+    serializedVersion: 3
+    m_TransformParent: {fileID: 8196726676024118189}
+    m_Modifications:
+    - target: {fileID: -8679921383154817045, guid: de23e781985b0b74cb81ab5816e47cf6, type: 3}
+      propertyPath: m_LocalPosition.x
+      value: -1.1407509
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: de23e781985b0b74cb81ab5816e47cf6, type: 3}
+      propertyPath: m_LocalPosition.y
+      value: 0.089999974
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: de23e781985b0b74cb81ab5816e47cf6, type: 3}
+      propertyPath: m_LocalPosition.z
+      value: 0.76943016
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: de23e781985b0b74cb81ab5816e47cf6, type: 3}
+      propertyPath: m_LocalRotation.w
+      value: 0.7071067
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: de23e781985b0b74cb81ab5816e47cf6, type: 3}
+      propertyPath: m_LocalRotation.x
+      value: -0.7071068
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: de23e781985b0b74cb81ab5816e47cf6, type: 3}
+      propertyPath: m_LocalRotation.y
+      value: -0
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: de23e781985b0b74cb81ab5816e47cf6, type: 3}
+      propertyPath: m_LocalRotation.z
+      value: -0
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: de23e781985b0b74cb81ab5816e47cf6, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: de23e781985b0b74cb81ab5816e47cf6, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: de23e781985b0b74cb81ab5816e47cf6, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 919132149155446097, guid: de23e781985b0b74cb81ab5816e47cf6, type: 3}
+      propertyPath: m_Name
+      value: Wheat Crop (4)
+      objectReference: {fileID: 0}
+    m_RemovedComponents: []
+    m_RemovedGameObjects: []
+    m_AddedGameObjects: []
+    m_AddedComponents: []
+  m_SourcePrefab: {fileID: 100100000, guid: de23e781985b0b74cb81ab5816e47cf6, type: 3}
+--- !u!4 &1395587981862627973 stripped
+Transform:
+  m_CorrespondingSourceObject: {fileID: -8679921383154817045, guid: de23e781985b0b74cb81ab5816e47cf6, type: 3}
+  m_PrefabInstance: {fileID: 1501007770823200110}
+  m_PrefabAsset: {fileID: 0}
+--- !u!1001 &1767529131889513578
+PrefabInstance:
+  m_ObjectHideFlags: 0
+  serializedVersion: 2
+  m_Modification:
+    serializedVersion: 3
+    m_TransformParent: {fileID: 8504872050099657977}
+    m_Modifications:
+    - target: {fileID: -8679921383154817045, guid: de23e781985b0b74cb81ab5816e47cf6, type: 3}
+      propertyPath: m_LocalPosition.x
+      value: -1.1407509
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: de23e781985b0b74cb81ab5816e47cf6, type: 3}
+      propertyPath: m_LocalPosition.y
+      value: 0.089999974
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: de23e781985b0b74cb81ab5816e47cf6, type: 3}
+      propertyPath: m_LocalPosition.z
+      value: -0.67710495
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: de23e781985b0b74cb81ab5816e47cf6, type: 3}
+      propertyPath: m_LocalRotation.w
+      value: 0.7071067
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: de23e781985b0b74cb81ab5816e47cf6, type: 3}
+      propertyPath: m_LocalRotation.x
+      value: -0.7071068
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: de23e781985b0b74cb81ab5816e47cf6, type: 3}
+      propertyPath: m_LocalRotation.y
+      value: -0
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: de23e781985b0b74cb81ab5816e47cf6, type: 3}
+      propertyPath: m_LocalRotation.z
+      value: -0
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: de23e781985b0b74cb81ab5816e47cf6, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: de23e781985b0b74cb81ab5816e47cf6, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: de23e781985b0b74cb81ab5816e47cf6, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 919132149155446097, guid: de23e781985b0b74cb81ab5816e47cf6, type: 3}
+      propertyPath: m_Name
+      value: Wheat Crop
+      objectReference: {fileID: 0}
+    m_RemovedComponents: []
+    m_RemovedGameObjects: []
+    m_AddedGameObjects: []
+    m_AddedComponents: []
+  m_SourcePrefab: {fileID: 100100000, guid: de23e781985b0b74cb81ab5816e47cf6, type: 3}
+--- !u!4 &2237513979546088321 stripped
+Transform:
+  m_CorrespondingSourceObject: {fileID: -8679921383154817045, guid: de23e781985b0b74cb81ab5816e47cf6, type: 3}
+  m_PrefabInstance: {fileID: 1767529131889513578}
+  m_PrefabAsset: {fileID: 0}
+--- !u!1001 &1790009750172238231
+PrefabInstance:
+  m_ObjectHideFlags: 0
+  serializedVersion: 2
+  m_Modification:
+    serializedVersion: 3
+    m_TransformParent: {fileID: 6123931661784299791}
+    m_Modifications:
+    - target: {fileID: -8679921383154817045, guid: de23e781985b0b74cb81ab5816e47cf6, type: 3}
+      propertyPath: m_LocalPosition.x
+      value: -1.1407509
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: de23e781985b0b74cb81ab5816e47cf6, type: 3}
+      propertyPath: m_LocalPosition.y
+      value: 0.089999974
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: de23e781985b0b74cb81ab5816e47cf6, type: 3}
+      propertyPath: m_LocalPosition.z
+      value: 0.47243023
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: de23e781985b0b74cb81ab5816e47cf6, type: 3}
+      propertyPath: m_LocalRotation.w
+      value: 0.7071067
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: de23e781985b0b74cb81ab5816e47cf6, type: 3}
+      propertyPath: m_LocalRotation.x
+      value: -0.7071068
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: de23e781985b0b74cb81ab5816e47cf6, type: 3}
+      propertyPath: m_LocalRotation.y
+      value: -0
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: de23e781985b0b74cb81ab5816e47cf6, type: 3}
+      propertyPath: m_LocalRotation.z
+      value: -0
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: de23e781985b0b74cb81ab5816e47cf6, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: de23e781985b0b74cb81ab5816e47cf6, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: de23e781985b0b74cb81ab5816e47cf6, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 919132149155446097, guid: de23e781985b0b74cb81ab5816e47cf6, type: 3}
+      propertyPath: m_Name
+      value: Wheat Crop (3)
+      objectReference: {fileID: 0}
+    m_RemovedComponents: []
+    m_RemovedGameObjects: []
+    m_AddedGameObjects: []
+    m_AddedComponents: []
+  m_SourcePrefab: {fileID: 100100000, guid: de23e781985b0b74cb81ab5816e47cf6, type: 3}
+--- !u!4 &2260205714183939708 stripped
+Transform:
+  m_CorrespondingSourceObject: {fileID: -8679921383154817045, guid: de23e781985b0b74cb81ab5816e47cf6, type: 3}
+  m_PrefabInstance: {fileID: 1790009750172238231}
+  m_PrefabAsset: {fileID: 0}
+--- !u!1001 &2089898184945483864
+PrefabInstance:
+  m_ObjectHideFlags: 0
+  serializedVersion: 2
+  m_Modification:
+    serializedVersion: 3
+    m_TransformParent: {fileID: 788173547546805838}
+    m_Modifications:
+    - target: {fileID: -8679921383154817045, guid: de23e781985b0b74cb81ab5816e47cf6, type: 3}
+      propertyPath: m_LocalPosition.x
+      value: -1.1407509
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: de23e781985b0b74cb81ab5816e47cf6, type: 3}
+      propertyPath: m_LocalPosition.y
+      value: 0.089999974
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: de23e781985b0b74cb81ab5816e47cf6, type: 3}
+      propertyPath: m_LocalPosition.z
+      value: 1.11343
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: de23e781985b0b74cb81ab5816e47cf6, type: 3}
+      propertyPath: m_LocalRotation.w
+      value: 0.7071067
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: de23e781985b0b74cb81ab5816e47cf6, type: 3}
+      propertyPath: m_LocalRotation.x
+      value: -0.7071068
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: de23e781985b0b74cb81ab5816e47cf6, type: 3}
+      propertyPath: m_LocalRotation.y
+      value: -0
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: de23e781985b0b74cb81ab5816e47cf6, type: 3}
+      propertyPath: m_LocalRotation.z
+      value: -0
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: de23e781985b0b74cb81ab5816e47cf6, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: de23e781985b0b74cb81ab5816e47cf6, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: de23e781985b0b74cb81ab5816e47cf6, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 919132149155446097, guid: de23e781985b0b74cb81ab5816e47cf6, type: 3}
+      propertyPath: m_Name
+      value: Wheat Crop (5)
+      objectReference: {fileID: 0}
+    m_RemovedComponents: []
+    m_RemovedGameObjects: []
+    m_AddedGameObjects: []
+    m_AddedComponents: []
+  m_SourcePrefab: {fileID: 100100000, guid: de23e781985b0b74cb81ab5816e47cf6, type: 3}
+--- !u!4 &1912470935686195123 stripped
+Transform:
+  m_CorrespondingSourceObject: {fileID: -8679921383154817045, guid: de23e781985b0b74cb81ab5816e47cf6, type: 3}
+  m_PrefabInstance: {fileID: 2089898184945483864}
+  m_PrefabAsset: {fileID: 0}
+--- !u!1001 &2289683190355340714
+PrefabInstance:
+  m_ObjectHideFlags: 0
+  serializedVersion: 2
+  m_Modification:
+    serializedVersion: 3
+    m_TransformParent: {fileID: 2844265715423395826}
+    m_Modifications:
+    - target: {fileID: -8679921383154817045, guid: de23e781985b0b74cb81ab5816e47cf6, type: 3}
+      propertyPath: m_LocalPosition.x
+      value: -1.1407509
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: de23e781985b0b74cb81ab5816e47cf6, type: 3}
+      propertyPath: m_LocalPosition.y
+      value: 0.089999974
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: de23e781985b0b74cb81ab5816e47cf6, type: 3}
+      propertyPath: m_LocalPosition.z
+      value: -0.67710495
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: de23e781985b0b74cb81ab5816e47cf6, type: 3}
+      propertyPath: m_LocalRotation.w
+      value: 0.7071067
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: de23e781985b0b74cb81ab5816e47cf6, type: 3}
+      propertyPath: m_LocalRotation.x
+      value: -0.7071068
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: de23e781985b0b74cb81ab5816e47cf6, type: 3}
+      propertyPath: m_LocalRotation.y
+      value: -0
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: de23e781985b0b74cb81ab5816e47cf6, type: 3}
+      propertyPath: m_LocalRotation.z
+      value: -0
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: de23e781985b0b74cb81ab5816e47cf6, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: de23e781985b0b74cb81ab5816e47cf6, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: de23e781985b0b74cb81ab5816e47cf6, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 919132149155446097, guid: de23e781985b0b74cb81ab5816e47cf6, type: 3}
+      propertyPath: m_Name
+      value: Wheat Crop
+      objectReference: {fileID: 0}
+    m_RemovedComponents: []
+    m_RemovedGameObjects: []
+    m_AddedGameObjects: []
+    m_AddedComponents: []
+  m_SourcePrefab: {fileID: 100100000, guid: de23e781985b0b74cb81ab5816e47cf6, type: 3}
+--- !u!4 &1750826889165752897 stripped
+Transform:
+  m_CorrespondingSourceObject: {fileID: -8679921383154817045, guid: de23e781985b0b74cb81ab5816e47cf6, type: 3}
+  m_PrefabInstance: {fileID: 2289683190355340714}
+  m_PrefabAsset: {fileID: 0}
+--- !u!1001 &2591874482661039188
+PrefabInstance:
+  m_ObjectHideFlags: 0
+  serializedVersion: 2
+  m_Modification:
+    serializedVersion: 3
+    m_TransformParent: {fileID: 4305750298199976877}
+    m_Modifications:
+    - target: {fileID: -8679921383154817045, guid: de23e781985b0b74cb81ab5816e47cf6, type: 3}
+      propertyPath: m_LocalPosition.x
+      value: -1.1407509
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: de23e781985b0b74cb81ab5816e47cf6, type: 3}
+      propertyPath: m_LocalPosition.y
+      value: 0.089999974
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: de23e781985b0b74cb81ab5816e47cf6, type: 3}
+      propertyPath: m_LocalPosition.z
+      value: 0.14342976
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: de23e781985b0b74cb81ab5816e47cf6, type: 3}
+      propertyPath: m_LocalRotation.w
+      value: 0.7071067
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: de23e781985b0b74cb81ab5816e47cf6, type: 3}
+      propertyPath: m_LocalRotation.x
+      value: -0.7071068
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: de23e781985b0b74cb81ab5816e47cf6, type: 3}
+      propertyPath: m_LocalRotation.y
+      value: -0
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: de23e781985b0b74cb81ab5816e47cf6, type: 3}
+      propertyPath: m_LocalRotation.z
+      value: -0
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: de23e781985b0b74cb81ab5816e47cf6, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: de23e781985b0b74cb81ab5816e47cf6, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: de23e781985b0b74cb81ab5816e47cf6, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 919132149155446097, guid: de23e781985b0b74cb81ab5816e47cf6, type: 3}
+      propertyPath: m_Name
+      value: Wheat Crop (2)
+      objectReference: {fileID: 0}
+    m_RemovedComponents: []
+    m_RemovedGameObjects: []
+    m_AddedGameObjects: []
+    m_AddedComponents: []
+  m_SourcePrefab: {fileID: 100100000, guid: de23e781985b0b74cb81ab5816e47cf6, type: 3}
+--- !u!4 &2626312584291449791 stripped
+Transform:
+  m_CorrespondingSourceObject: {fileID: -8679921383154817045, guid: de23e781985b0b74cb81ab5816e47cf6, type: 3}
+  m_PrefabInstance: {fileID: 2591874482661039188}
+  m_PrefabAsset: {fileID: 0}
+--- !u!1001 &2621803432095389489
+PrefabInstance:
+  m_ObjectHideFlags: 0
+  serializedVersion: 2
+  m_Modification:
+    serializedVersion: 3
+    m_TransformParent: {fileID: 6123931661784299791}
+    m_Modifications:
+    - target: {fileID: -8679921383154817045, guid: de23e781985b0b74cb81ab5816e47cf6, type: 3}
+      propertyPath: m_LocalPosition.x
+      value: -1.1407509
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: de23e781985b0b74cb81ab5816e47cf6, type: 3}
+      propertyPath: m_LocalPosition.y
+      value: 0.089999974
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: de23e781985b0b74cb81ab5816e47cf6, type: 3}
+      propertyPath: m_LocalPosition.z
+      value: -0.67710495
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: de23e781985b0b74cb81ab5816e47cf6, type: 3}
+      propertyPath: m_LocalRotation.w
+      value: 0.7071067
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: de23e781985b0b74cb81ab5816e47cf6, type: 3}
+      propertyPath: m_LocalRotation.x
+      value: -0.7071068
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: de23e781985b0b74cb81ab5816e47cf6, type: 3}
+      propertyPath: m_LocalRotation.y
+      value: -0
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: de23e781985b0b74cb81ab5816e47cf6, type: 3}
+      propertyPath: m_LocalRotation.z
+      value: -0
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: de23e781985b0b74cb81ab5816e47cf6, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: de23e781985b0b74cb81ab5816e47cf6, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: de23e781985b0b74cb81ab5816e47cf6, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 919132149155446097, guid: de23e781985b0b74cb81ab5816e47cf6, type: 3}
+      propertyPath: m_Name
+      value: Wheat Crop
+      objectReference: {fileID: 0}
+    m_RemovedComponents: []
+    m_RemovedGameObjects: []
+    m_AddedGameObjects: []
+    m_AddedComponents: []
+  m_SourcePrefab: {fileID: 100100000, guid: de23e781985b0b74cb81ab5816e47cf6, type: 3}
+--- !u!4 &2587385235957051610 stripped
+Transform:
+  m_CorrespondingSourceObject: {fileID: -8679921383154817045, guid: de23e781985b0b74cb81ab5816e47cf6, type: 3}
+  m_PrefabInstance: {fileID: 2621803432095389489}
+  m_PrefabAsset: {fileID: 0}
+--- !u!1001 &3102785687158044620
+PrefabInstance:
+  m_ObjectHideFlags: 0
+  serializedVersion: 2
+  m_Modification:
+    serializedVersion: 3
+    m_TransformParent: {fileID: 6123931661784299791}
+    m_Modifications:
+    - target: {fileID: -8679921383154817045, guid: de23e781985b0b74cb81ab5816e47cf6, type: 3}
+      propertyPath: m_LocalPosition.x
+      value: -1.1407509
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: de23e781985b0b74cb81ab5816e47cf6, type: 3}
+      propertyPath: m_LocalPosition.y
+      value: 0.089999974
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: de23e781985b0b74cb81ab5816e47cf6, type: 3}
+      propertyPath: m_LocalPosition.z
+      value: 0.76943016
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: de23e781985b0b74cb81ab5816e47cf6, type: 3}
+      propertyPath: m_LocalRotation.w
+      value: 0.7071067
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: de23e781985b0b74cb81ab5816e47cf6, type: 3}
+      propertyPath: m_LocalRotation.x
+      value: -0.7071068
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: de23e781985b0b74cb81ab5816e47cf6, type: 3}
+      propertyPath: m_LocalRotation.y
+      value: -0
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: de23e781985b0b74cb81ab5816e47cf6, type: 3}
+      propertyPath: m_LocalRotation.z
+      value: -0
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: de23e781985b0b74cb81ab5816e47cf6, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: de23e781985b0b74cb81ab5816e47cf6, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: de23e781985b0b74cb81ab5816e47cf6, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 919132149155446097, guid: de23e781985b0b74cb81ab5816e47cf6, type: 3}
+      propertyPath: m_Name
+      value: Wheat Crop (4)
+      objectReference: {fileID: 0}
+    m_RemovedComponents: []
+    m_RemovedGameObjects: []
+    m_AddedGameObjects: []
+    m_AddedComponents: []
+  m_SourcePrefab: {fileID: 100100000, guid: de23e781985b0b74cb81ab5816e47cf6, type: 3}
+--- !u!4 &3208241175299739687 stripped
+Transform:
+  m_CorrespondingSourceObject: {fileID: -8679921383154817045, guid: de23e781985b0b74cb81ab5816e47cf6, type: 3}
+  m_PrefabInstance: {fileID: 3102785687158044620}
+  m_PrefabAsset: {fileID: 0}
+--- !u!1001 &3179347793915164872
+PrefabInstance:
+  m_ObjectHideFlags: 0
+  serializedVersion: 2
+  m_Modification:
+    serializedVersion: 3
+    m_TransformParent: {fileID: 788173547546805838}
+    m_Modifications:
+    - target: {fileID: -8679921383154817045, guid: de23e781985b0b74cb81ab5816e47cf6, type: 3}
+      propertyPath: m_LocalPosition.x
+      value: -1.1407509
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: de23e781985b0b74cb81ab5816e47cf6, type: 3}
+      propertyPath: m_LocalPosition.y
+      value: 0.089999974
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: de23e781985b0b74cb81ab5816e47cf6, type: 3}
+      propertyPath: m_LocalPosition.z
+      value: -0.25957012
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: de23e781985b0b74cb81ab5816e47cf6, type: 3}
+      propertyPath: m_LocalRotation.w
+      value: 0.7071067
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: de23e781985b0b74cb81ab5816e47cf6, type: 3}
+      propertyPath: m_LocalRotation.x
+      value: -0.7071068
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: de23e781985b0b74cb81ab5816e47cf6, type: 3}
+      propertyPath: m_LocalRotation.y
+      value: -0
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: de23e781985b0b74cb81ab5816e47cf6, type: 3}
+      propertyPath: m_LocalRotation.z
+      value: -0
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: de23e781985b0b74cb81ab5816e47cf6, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: de23e781985b0b74cb81ab5816e47cf6, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: de23e781985b0b74cb81ab5816e47cf6, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 919132149155446097, guid: de23e781985b0b74cb81ab5816e47cf6, type: 3}
+      propertyPath: m_Name
+      value: Wheat Crop (1)
+      objectReference: {fileID: 0}
+    m_RemovedComponents: []
+    m_RemovedGameObjects: []
+    m_AddedGameObjects: []
+    m_AddedComponents: []
+  m_SourcePrefab: {fileID: 100100000, guid: de23e781985b0b74cb81ab5816e47cf6, type: 3}
+--- !u!4 &3140687363013959459 stripped
+Transform:
+  m_CorrespondingSourceObject: {fileID: -8679921383154817045, guid: de23e781985b0b74cb81ab5816e47cf6, type: 3}
+  m_PrefabInstance: {fileID: 3179347793915164872}
+  m_PrefabAsset: {fileID: 0}
+--- !u!1001 &3213376305760057640
+PrefabInstance:
+  m_ObjectHideFlags: 0
+  serializedVersion: 2
+  m_Modification:
+    serializedVersion: 3
+    m_TransformParent: {fileID: 5011847708956293986}
+    m_Modifications:
+    - target: {fileID: -8679921383154817045, guid: de23e781985b0b74cb81ab5816e47cf6, type: 3}
+      propertyPath: m_LocalPosition.x
+      value: -1.1407509
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: de23e781985b0b74cb81ab5816e47cf6, type: 3}
+      propertyPath: m_LocalPosition.y
+      value: 0.089999974
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: de23e781985b0b74cb81ab5816e47cf6, type: 3}
+      propertyPath: m_LocalPosition.z
+      value: 0.47243023
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: de23e781985b0b74cb81ab5816e47cf6, type: 3}
+      propertyPath: m_LocalRotation.w
+      value: 0.7071067
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: de23e781985b0b74cb81ab5816e47cf6, type: 3}
+      propertyPath: m_LocalRotation.x
+      value: -0.7071068
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: de23e781985b0b74cb81ab5816e47cf6, type: 3}
+      propertyPath: m_LocalRotation.y
+      value: -0
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: de23e781985b0b74cb81ab5816e47cf6, type: 3}
+      propertyPath: m_LocalRotation.z
+      value: -0
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: de23e781985b0b74cb81ab5816e47cf6, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: de23e781985b0b74cb81ab5816e47cf6, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: de23e781985b0b74cb81ab5816e47cf6, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 919132149155446097, guid: de23e781985b0b74cb81ab5816e47cf6, type: 3}
+      propertyPath: m_Name
+      value: Wheat Crop (3)
+      objectReference: {fileID: 0}
+    m_RemovedComponents: []
+    m_RemovedGameObjects: []
+    m_AddedGameObjects: []
+    m_AddedComponents: []
+  m_SourcePrefab: {fileID: 100100000, guid: de23e781985b0b74cb81ab5816e47cf6, type: 3}
+--- !u!4 &3103698970136895171 stripped
+Transform:
+  m_CorrespondingSourceObject: {fileID: -8679921383154817045, guid: de23e781985b0b74cb81ab5816e47cf6, type: 3}
+  m_PrefabInstance: {fileID: 3213376305760057640}
+  m_PrefabAsset: {fileID: 0}
+--- !u!1001 &3478392347655783653
+PrefabInstance:
+  m_ObjectHideFlags: 0
+  serializedVersion: 2
+  m_Modification:
+    serializedVersion: 3
+    m_TransformParent: {fileID: 2844265715423395826}
+    m_Modifications:
+    - target: {fileID: -8679921383154817045, guid: de23e781985b0b74cb81ab5816e47cf6, type: 3}
+      propertyPath: m_LocalPosition.x
+      value: -1.1407509
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: de23e781985b0b74cb81ab5816e47cf6, type: 3}
+      propertyPath: m_LocalPosition.y
+      value: 0.089999974
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: de23e781985b0b74cb81ab5816e47cf6, type: 3}
+      propertyPath: m_LocalPosition.z
+      value: 0.47243023
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: de23e781985b0b74cb81ab5816e47cf6, type: 3}
+      propertyPath: m_LocalRotation.w
+      value: 0.7071067
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: de23e781985b0b74cb81ab5816e47cf6, type: 3}
+      propertyPath: m_LocalRotation.x
+      value: -0.7071068
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: de23e781985b0b74cb81ab5816e47cf6, type: 3}
+      propertyPath: m_LocalRotation.y
+      value: -0
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: de23e781985b0b74cb81ab5816e47cf6, type: 3}
+      propertyPath: m_LocalRotation.z
+      value: -0
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: de23e781985b0b74cb81ab5816e47cf6, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: de23e781985b0b74cb81ab5816e47cf6, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: de23e781985b0b74cb81ab5816e47cf6, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 919132149155446097, guid: de23e781985b0b74cb81ab5816e47cf6, type: 3}
+      propertyPath: m_Name
+      value: Wheat Crop (3)
+      objectReference: {fileID: 0}
+    m_RemovedComponents: []
+    m_RemovedGameObjects: []
+    m_AddedGameObjects: []
+    m_AddedComponents: []
+  m_SourcePrefab: {fileID: 100100000, guid: de23e781985b0b74cb81ab5816e47cf6, type: 3}
+--- !u!4 &4021435278559847182 stripped
+Transform:
+  m_CorrespondingSourceObject: {fileID: -8679921383154817045, guid: de23e781985b0b74cb81ab5816e47cf6, type: 3}
+  m_PrefabInstance: {fileID: 3478392347655783653}
+  m_PrefabAsset: {fileID: 0}
+--- !u!1001 &3883972654768228938
+PrefabInstance:
+  m_ObjectHideFlags: 0
+  serializedVersion: 2
+  m_Modification:
+    serializedVersion: 3
+    m_TransformParent: {fileID: 4305750298199976877}
+    m_Modifications:
+    - target: {fileID: -8679921383154817045, guid: de23e781985b0b74cb81ab5816e47cf6, type: 3}
+      propertyPath: m_LocalPosition.x
+      value: -1.1407509
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: de23e781985b0b74cb81ab5816e47cf6, type: 3}
+      propertyPath: m_LocalPosition.y
+      value: 0.089999974
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: de23e781985b0b74cb81ab5816e47cf6, type: 3}
+      propertyPath: m_LocalPosition.z
+      value: -0.25957012
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: de23e781985b0b74cb81ab5816e47cf6, type: 3}
+      propertyPath: m_LocalRotation.w
+      value: 0.7071067
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: de23e781985b0b74cb81ab5816e47cf6, type: 3}
+      propertyPath: m_LocalRotation.x
+      value: -0.7071068
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: de23e781985b0b74cb81ab5816e47cf6, type: 3}
+      propertyPath: m_LocalRotation.y
+      value: -0
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: de23e781985b0b74cb81ab5816e47cf6, type: 3}
+      propertyPath: m_LocalRotation.z
+      value: -0
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: de23e781985b0b74cb81ab5816e47cf6, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: de23e781985b0b74cb81ab5816e47cf6, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: de23e781985b0b74cb81ab5816e47cf6, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 919132149155446097, guid: de23e781985b0b74cb81ab5816e47cf6, type: 3}
+      propertyPath: m_Name
+      value: Wheat Crop (1)
+      objectReference: {fileID: 0}
+    m_RemovedComponents: []
+    m_RemovedGameObjects: []
+    m_AddedGameObjects: []
+    m_AddedComponents: []
+  m_SourcePrefab: {fileID: 100100000, guid: de23e781985b0b74cb81ab5816e47cf6, type: 3}
+--- !u!4 &3633311917528313249 stripped
+Transform:
+  m_CorrespondingSourceObject: {fileID: -8679921383154817045, guid: de23e781985b0b74cb81ab5816e47cf6, type: 3}
+  m_PrefabInstance: {fileID: 3883972654768228938}
+  m_PrefabAsset: {fileID: 0}
+--- !u!1001 &4089627271023412946
+PrefabInstance:
+  m_ObjectHideFlags: 0
+  serializedVersion: 2
+  m_Modification:
+    serializedVersion: 3
+    m_TransformParent: {fileID: 2844265715423395826}
+    m_Modifications:
+    - target: {fileID: -8679921383154817045, guid: de23e781985b0b74cb81ab5816e47cf6, type: 3}
+      propertyPath: m_LocalPosition.x
+      value: -1.1407509
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: de23e781985b0b74cb81ab5816e47cf6, type: 3}
+      propertyPath: m_LocalPosition.y
+      value: 0.089999974
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: de23e781985b0b74cb81ab5816e47cf6, type: 3}
+      propertyPath: m_LocalPosition.z
+      value: -0.25957012
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: de23e781985b0b74cb81ab5816e47cf6, type: 3}
+      propertyPath: m_LocalRotation.w
+      value: 0.7071067
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: de23e781985b0b74cb81ab5816e47cf6, type: 3}
+      propertyPath: m_LocalRotation.x
+      value: -0.7071068
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: de23e781985b0b74cb81ab5816e47cf6, type: 3}
+      propertyPath: m_LocalRotation.y
+      value: -0
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: de23e781985b0b74cb81ab5816e47cf6, type: 3}
+      propertyPath: m_LocalRotation.z
+      value: -0
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: de23e781985b0b74cb81ab5816e47cf6, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: de23e781985b0b74cb81ab5816e47cf6, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: de23e781985b0b74cb81ab5816e47cf6, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 919132149155446097, guid: de23e781985b0b74cb81ab5816e47cf6, type: 3}
+      propertyPath: m_Name
+      value: Wheat Crop (1)
+      objectReference: {fileID: 0}
+    m_RemovedComponents: []
+    m_RemovedGameObjects: []
+    m_AddedGameObjects: []
+    m_AddedComponents: []
+  m_SourcePrefab: {fileID: 100100000, guid: de23e781985b0b74cb81ab5816e47cf6, type: 3}
+--- !u!4 &4561019597853335865 stripped
+Transform:
+  m_CorrespondingSourceObject: {fileID: -8679921383154817045, guid: de23e781985b0b74cb81ab5816e47cf6, type: 3}
+  m_PrefabInstance: {fileID: 4089627271023412946}
+  m_PrefabAsset: {fileID: 0}
+--- !u!1001 &4262874202559114359
+PrefabInstance:
+  m_ObjectHideFlags: 0
+  serializedVersion: 2
+  m_Modification:
+    serializedVersion: 3
+    m_TransformParent: {fileID: 1908452736626370715}
+    m_Modifications:
+    - target: {fileID: -8679921383154817045, guid: de23e781985b0b74cb81ab5816e47cf6, type: 3}
+      propertyPath: m_LocalPosition.x
+      value: -1.1407509
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: de23e781985b0b74cb81ab5816e47cf6, type: 3}
+      propertyPath: m_LocalPosition.y
+      value: 0.089999974
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: de23e781985b0b74cb81ab5816e47cf6, type: 3}
+      propertyPath: m_LocalPosition.z
+      value: -0.67710495
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: de23e781985b0b74cb81ab5816e47cf6, type: 3}
+      propertyPath: m_LocalRotation.w
+      value: 0.7071067
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: de23e781985b0b74cb81ab5816e47cf6, type: 3}
+      propertyPath: m_LocalRotation.x
+      value: -0.7071068
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: de23e781985b0b74cb81ab5816e47cf6, type: 3}
+      propertyPath: m_LocalRotation.y
+      value: -0
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: de23e781985b0b74cb81ab5816e47cf6, type: 3}
+      propertyPath: m_LocalRotation.z
+      value: -0
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: de23e781985b0b74cb81ab5816e47cf6, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: de23e781985b0b74cb81ab5816e47cf6, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: de23e781985b0b74cb81ab5816e47cf6, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 919132149155446097, guid: de23e781985b0b74cb81ab5816e47cf6, type: 3}
+      propertyPath: m_Name
+      value: Wheat Crop
+      objectReference: {fileID: 0}
+    m_RemovedComponents: []
+    m_RemovedGameObjects: []
+    m_AddedGameObjects: []
+    m_AddedComponents: []
+  m_SourcePrefab: {fileID: 100100000, guid: de23e781985b0b74cb81ab5816e47cf6, type: 3}
+--- !u!4 &4369192015025081244 stripped
+Transform:
+  m_CorrespondingSourceObject: {fileID: -8679921383154817045, guid: de23e781985b0b74cb81ab5816e47cf6, type: 3}
+  m_PrefabInstance: {fileID: 4262874202559114359}
+  m_PrefabAsset: {fileID: 0}
+--- !u!1001 &4510428916296476112
+PrefabInstance:
+  m_ObjectHideFlags: 0
+  serializedVersion: 2
+  m_Modification:
+    serializedVersion: 3
+    m_TransformParent: {fileID: 5011847708956293986}
+    m_Modifications:
+    - target: {fileID: -8679921383154817045, guid: de23e781985b0b74cb81ab5816e47cf6, type: 3}
+      propertyPath: m_LocalPosition.x
+      value: -1.1407509
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: de23e781985b0b74cb81ab5816e47cf6, type: 3}
+      propertyPath: m_LocalPosition.y
+      value: 0.089999974
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: de23e781985b0b74cb81ab5816e47cf6, type: 3}
+      propertyPath: m_LocalPosition.z
+      value: 0.76943016
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: de23e781985b0b74cb81ab5816e47cf6, type: 3}
+      propertyPath: m_LocalRotation.w
+      value: 0.7071067
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: de23e781985b0b74cb81ab5816e47cf6, type: 3}
+      propertyPath: m_LocalRotation.x
+      value: -0.7071068
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: de23e781985b0b74cb81ab5816e47cf6, type: 3}
+      propertyPath: m_LocalRotation.y
+      value: -0
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: de23e781985b0b74cb81ab5816e47cf6, type: 3}
+      propertyPath: m_LocalRotation.z
+      value: -0
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: de23e781985b0b74cb81ab5816e47cf6, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: de23e781985b0b74cb81ab5816e47cf6, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: de23e781985b0b74cb81ab5816e47cf6, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 919132149155446097, guid: de23e781985b0b74cb81ab5816e47cf6, type: 3}
+      propertyPath: m_Name
+      value: Wheat Crop (4)
+      objectReference: {fileID: 0}
+    m_RemovedComponents: []
+    m_RemovedGameObjects: []
+    m_AddedGameObjects: []
+    m_AddedComponents: []
+  m_SourcePrefab: {fileID: 100100000, guid: de23e781985b0b74cb81ab5816e47cf6, type: 3}
+--- !u!4 &4112624625915855419 stripped
+Transform:
+  m_CorrespondingSourceObject: {fileID: -8679921383154817045, guid: de23e781985b0b74cb81ab5816e47cf6, type: 3}
+  m_PrefabInstance: {fileID: 4510428916296476112}
+  m_PrefabAsset: {fileID: 0}
+--- !u!1001 &4580379024044114624
+PrefabInstance:
+  m_ObjectHideFlags: 0
+  serializedVersion: 2
+  m_Modification:
+    serializedVersion: 3
+    m_TransformParent: {fileID: 5011847708956293986}
+    m_Modifications:
+    - target: {fileID: -8679921383154817045, guid: de23e781985b0b74cb81ab5816e47cf6, type: 3}
+      propertyPath: m_LocalPosition.x
+      value: -1.1407509
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: de23e781985b0b74cb81ab5816e47cf6, type: 3}
+      propertyPath: m_LocalPosition.y
+      value: 0.089999974
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: de23e781985b0b74cb81ab5816e47cf6, type: 3}
+      propertyPath: m_LocalPosition.z
+      value: -0.25957012
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: de23e781985b0b74cb81ab5816e47cf6, type: 3}
+      propertyPath: m_LocalRotation.w
+      value: 0.7071067
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: de23e781985b0b74cb81ab5816e47cf6, type: 3}
+      propertyPath: m_LocalRotation.x
+      value: -0.7071068
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: de23e781985b0b74cb81ab5816e47cf6, type: 3}
+      propertyPath: m_LocalRotation.y
+      value: -0
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: de23e781985b0b74cb81ab5816e47cf6, type: 3}
+      propertyPath: m_LocalRotation.z
+      value: -0
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: de23e781985b0b74cb81ab5816e47cf6, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: de23e781985b0b74cb81ab5816e47cf6, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: de23e781985b0b74cb81ab5816e47cf6, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 919132149155446097, guid: de23e781985b0b74cb81ab5816e47cf6, type: 3}
+      propertyPath: m_Name
+      value: Wheat Crop (1)
+      objectReference: {fileID: 0}
+    m_RemovedComponents: []
+    m_RemovedGameObjects: []
+    m_AddedGameObjects: []
+    m_AddedComponents: []
+  m_SourcePrefab: {fileID: 100100000, guid: de23e781985b0b74cb81ab5816e47cf6, type: 3}
+--- !u!4 &4042683292794856747 stripped
+Transform:
+  m_CorrespondingSourceObject: {fileID: -8679921383154817045, guid: de23e781985b0b74cb81ab5816e47cf6, type: 3}
+  m_PrefabInstance: {fileID: 4580379024044114624}
+  m_PrefabAsset: {fileID: 0}
+--- !u!1001 &4931208977996334855
+PrefabInstance:
+  m_ObjectHideFlags: 0
+  serializedVersion: 2
+  m_Modification:
+    serializedVersion: 3
+    m_TransformParent: {fileID: 8504872050099657977}
+    m_Modifications:
+    - target: {fileID: -8679921383154817045, guid: de23e781985b0b74cb81ab5816e47cf6, type: 3}
+      propertyPath: m_LocalPosition.x
+      value: -1.1407509
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: de23e781985b0b74cb81ab5816e47cf6, type: 3}
+      propertyPath: m_LocalPosition.y
+      value: 0.089999974
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: de23e781985b0b74cb81ab5816e47cf6, type: 3}
+      propertyPath: m_LocalPosition.z
+      value: 0.47243023
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: de23e781985b0b74cb81ab5816e47cf6, type: 3}
+      propertyPath: m_LocalRotation.w
+      value: 0.7071067
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: de23e781985b0b74cb81ab5816e47cf6, type: 3}
+      propertyPath: m_LocalRotation.x
+      value: -0.7071068
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: de23e781985b0b74cb81ab5816e47cf6, type: 3}
+      propertyPath: m_LocalRotation.y
+      value: -0
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: de23e781985b0b74cb81ab5816e47cf6, type: 3}
+      propertyPath: m_LocalRotation.z
+      value: -0
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: de23e781985b0b74cb81ab5816e47cf6, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: de23e781985b0b74cb81ab5816e47cf6, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: de23e781985b0b74cb81ab5816e47cf6, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 919132149155446097, guid: de23e781985b0b74cb81ab5816e47cf6, type: 3}
+      propertyPath: m_Name
+      value: Wheat Crop (3)
+      objectReference: {fileID: 0}
+    m_RemovedComponents: []
+    m_RemovedGameObjects: []
+    m_AddedGameObjects: []
+    m_AddedComponents: []
+  m_SourcePrefab: {fileID: 100100000, guid: de23e781985b0b74cb81ab5816e47cf6, type: 3}
+--- !u!4 &4892480453946974444 stripped
+Transform:
+  m_CorrespondingSourceObject: {fileID: -8679921383154817045, guid: de23e781985b0b74cb81ab5816e47cf6, type: 3}
+  m_PrefabInstance: {fileID: 4931208977996334855}
+  m_PrefabAsset: {fileID: 0}
+--- !u!1001 &5039171245839878374
+PrefabInstance:
+  m_ObjectHideFlags: 0
+  serializedVersion: 2
+  m_Modification:
+    serializedVersion: 3
+    m_TransformParent: {fileID: 1908452736626370715}
+    m_Modifications:
+    - target: {fileID: -8679921383154817045, guid: de23e781985b0b74cb81ab5816e47cf6, type: 3}
+      propertyPath: m_LocalPosition.x
+      value: -1.1407509
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: de23e781985b0b74cb81ab5816e47cf6, type: 3}
+      propertyPath: m_LocalPosition.y
+      value: 0.089999974
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: de23e781985b0b74cb81ab5816e47cf6, type: 3}
+      propertyPath: m_LocalPosition.z
+      value: 0.47243023
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: de23e781985b0b74cb81ab5816e47cf6, type: 3}
+      propertyPath: m_LocalRotation.w
+      value: 0.7071067
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: de23e781985b0b74cb81ab5816e47cf6, type: 3}
+      propertyPath: m_LocalRotation.x
+      value: -0.7071068
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: de23e781985b0b74cb81ab5816e47cf6, type: 3}
+      propertyPath: m_LocalRotation.y
+      value: -0
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: de23e781985b0b74cb81ab5816e47cf6, type: 3}
+      propertyPath: m_LocalRotation.z
+      value: -0
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: de23e781985b0b74cb81ab5816e47cf6, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: de23e781985b0b74cb81ab5816e47cf6, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: de23e781985b0b74cb81ab5816e47cf6, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 919132149155446097, guid: de23e781985b0b74cb81ab5816e47cf6, type: 3}
+      propertyPath: m_Name
+      value: Wheat Crop (3)
+      objectReference: {fileID: 0}
+    m_RemovedComponents: []
+    m_RemovedGameObjects: []
+    m_AddedGameObjects: []
+    m_AddedComponents: []
+  m_SourcePrefab: {fileID: 100100000, guid: de23e781985b0b74cb81ab5816e47cf6, type: 3}
+--- !u!4 &4783951941910359821 stripped
+Transform:
+  m_CorrespondingSourceObject: {fileID: -8679921383154817045, guid: de23e781985b0b74cb81ab5816e47cf6, type: 3}
+  m_PrefabInstance: {fileID: 5039171245839878374}
+  m_PrefabAsset: {fileID: 0}
+--- !u!1001 &5258127298290314627
+PrefabInstance:
+  m_ObjectHideFlags: 0
+  serializedVersion: 2
+  m_Modification:
+    serializedVersion: 3
+    m_TransformParent: {fileID: 5011847708956293986}
+    m_Modifications:
+    - target: {fileID: -8679921383154817045, guid: de23e781985b0b74cb81ab5816e47cf6, type: 3}
+      propertyPath: m_LocalPosition.x
+      value: -1.1407509
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: de23e781985b0b74cb81ab5816e47cf6, type: 3}
+      propertyPath: m_LocalPosition.y
+      value: 0.089999974
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: de23e781985b0b74cb81ab5816e47cf6, type: 3}
+      propertyPath: m_LocalPosition.z
+      value: -0.67710495
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: de23e781985b0b74cb81ab5816e47cf6, type: 3}
+      propertyPath: m_LocalRotation.w
+      value: 0.7071067
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: de23e781985b0b74cb81ab5816e47cf6, type: 3}
+      propertyPath: m_LocalRotation.x
+      value: -0.7071068
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: de23e781985b0b74cb81ab5816e47cf6, type: 3}
+      propertyPath: m_LocalRotation.y
+      value: -0
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: de23e781985b0b74cb81ab5816e47cf6, type: 3}
+      propertyPath: m_LocalRotation.z
+      value: -0
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: de23e781985b0b74cb81ab5816e47cf6, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: de23e781985b0b74cb81ab5816e47cf6, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: de23e781985b0b74cb81ab5816e47cf6, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 919132149155446097, guid: de23e781985b0b74cb81ab5816e47cf6, type: 3}
+      propertyPath: m_Name
+      value: Wheat Crop
+      objectReference: {fileID: 0}
+    m_RemovedComponents: []
+    m_RemovedGameObjects: []
+    m_AddedGameObjects: []
+    m_AddedComponents: []
+  m_SourcePrefab: {fileID: 100100000, guid: de23e781985b0b74cb81ab5816e47cf6, type: 3}
+--- !u!4 &5724681602493942376 stripped
+Transform:
+  m_CorrespondingSourceObject: {fileID: -8679921383154817045, guid: de23e781985b0b74cb81ab5816e47cf6, type: 3}
+  m_PrefabInstance: {fileID: 5258127298290314627}
+  m_PrefabAsset: {fileID: 0}
+--- !u!1001 &5341767012932664071
+PrefabInstance:
+  m_ObjectHideFlags: 0
+  serializedVersion: 2
+  m_Modification:
+    serializedVersion: 3
+    m_TransformParent: {fileID: 5764949585343745115}
+    m_Modifications:
+    - target: {fileID: -8679921383154817045, guid: de23e781985b0b74cb81ab5816e47cf6, type: 3}
+      propertyPath: m_LocalPosition.x
+      value: -1.1407509
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: de23e781985b0b74cb81ab5816e47cf6, type: 3}
+      propertyPath: m_LocalPosition.y
+      value: 0.089999974
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: de23e781985b0b74cb81ab5816e47cf6, type: 3}
+      propertyPath: m_LocalPosition.z
+      value: 0.14342976
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: de23e781985b0b74cb81ab5816e47cf6, type: 3}
+      propertyPath: m_LocalRotation.w
+      value: 0.7071067
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: de23e781985b0b74cb81ab5816e47cf6, type: 3}
+      propertyPath: m_LocalRotation.x
+      value: -0.7071068
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: de23e781985b0b74cb81ab5816e47cf6, type: 3}
+      propertyPath: m_LocalRotation.y
+      value: -0
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: de23e781985b0b74cb81ab5816e47cf6, type: 3}
+      propertyPath: m_LocalRotation.z
+      value: -0
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: de23e781985b0b74cb81ab5816e47cf6, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: de23e781985b0b74cb81ab5816e47cf6, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: de23e781985b0b74cb81ab5816e47cf6, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 919132149155446097, guid: de23e781985b0b74cb81ab5816e47cf6, type: 3}
+      propertyPath: m_Name
+      value: Wheat Crop (2)
+      objectReference: {fileID: 0}
+    m_RemovedComponents: []
+    m_RemovedGameObjects: []
+    m_AddedGameObjects: []
+    m_AddedComponents: []
+  m_SourcePrefab: {fileID: 100100000, guid: de23e781985b0b74cb81ab5816e47cf6, type: 3}
+--- !u!4 &5596705185268063468 stripped
+Transform:
+  m_CorrespondingSourceObject: {fileID: -8679921383154817045, guid: de23e781985b0b74cb81ab5816e47cf6, type: 3}
+  m_PrefabInstance: {fileID: 5341767012932664071}
+  m_PrefabAsset: {fileID: 0}
+--- !u!1001 &5588450599941510360
+PrefabInstance:
+  m_ObjectHideFlags: 0
+  serializedVersion: 2
+  m_Modification:
+    serializedVersion: 3
+    m_TransformParent: {fileID: 788173547546805838}
+    m_Modifications:
+    - target: {fileID: -8679921383154817045, guid: de23e781985b0b74cb81ab5816e47cf6, type: 3}
+      propertyPath: m_LocalPosition.x
+      value: -1.1407509
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: de23e781985b0b74cb81ab5816e47cf6, type: 3}
+      propertyPath: m_LocalPosition.y
+      value: 0.089999974
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: de23e781985b0b74cb81ab5816e47cf6, type: 3}
+      propertyPath: m_LocalPosition.z
+      value: 0.14342976
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: de23e781985b0b74cb81ab5816e47cf6, type: 3}
+      propertyPath: m_LocalRotation.w
+      value: 0.7071067
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: de23e781985b0b74cb81ab5816e47cf6, type: 3}
+      propertyPath: m_LocalRotation.x
+      value: -0.7071068
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: de23e781985b0b74cb81ab5816e47cf6, type: 3}
+      propertyPath: m_LocalRotation.y
+      value: -0
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: de23e781985b0b74cb81ab5816e47cf6, type: 3}
+      propertyPath: m_LocalRotation.z
+      value: -0
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: de23e781985b0b74cb81ab5816e47cf6, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: de23e781985b0b74cb81ab5816e47cf6, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: de23e781985b0b74cb81ab5816e47cf6, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 919132149155446097, guid: de23e781985b0b74cb81ab5816e47cf6, type: 3}
+      propertyPath: m_Name
+      value: Wheat Crop (2)
+      objectReference: {fileID: 0}
+    m_RemovedComponents: []
+    m_RemovedGameObjects: []
+    m_AddedGameObjects: []
+    m_AddedComponents: []
+  m_SourcePrefab: {fileID: 100100000, guid: de23e781985b0b74cb81ab5816e47cf6, type: 3}
+--- !u!4 &5333549810268533555 stripped
+Transform:
+  m_CorrespondingSourceObject: {fileID: -8679921383154817045, guid: de23e781985b0b74cb81ab5816e47cf6, type: 3}
+  m_PrefabInstance: {fileID: 5588450599941510360}
+  m_PrefabAsset: {fileID: 0}
+--- !u!1001 &5868134761824955600
+PrefabInstance:
+  m_ObjectHideFlags: 0
+  serializedVersion: 2
+  m_Modification:
+    serializedVersion: 3
+    m_TransformParent: {fileID: 5764949585343745115}
+    m_Modifications:
+    - target: {fileID: -8679921383154817045, guid: de23e781985b0b74cb81ab5816e47cf6, type: 3}
+      propertyPath: m_LocalPosition.x
+      value: -1.1407509
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: de23e781985b0b74cb81ab5816e47cf6, type: 3}
+      propertyPath: m_LocalPosition.y
+      value: 0.089999974
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: de23e781985b0b74cb81ab5816e47cf6, type: 3}
+      propertyPath: m_LocalPosition.z
+      value: 0.47243023
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: de23e781985b0b74cb81ab5816e47cf6, type: 3}
+      propertyPath: m_LocalRotation.w
+      value: 0.7071067
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: de23e781985b0b74cb81ab5816e47cf6, type: 3}
+      propertyPath: m_LocalRotation.x
+      value: -0.7071068
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: de23e781985b0b74cb81ab5816e47cf6, type: 3}
+      propertyPath: m_LocalRotation.y
+      value: -0
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: de23e781985b0b74cb81ab5816e47cf6, type: 3}
+      propertyPath: m_LocalRotation.z
+      value: -0
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: de23e781985b0b74cb81ab5816e47cf6, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: de23e781985b0b74cb81ab5816e47cf6, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: de23e781985b0b74cb81ab5816e47cf6, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 919132149155446097, guid: de23e781985b0b74cb81ab5816e47cf6, type: 3}
+      propertyPath: m_Name
+      value: Wheat Crop (3)
+      objectReference: {fileID: 0}
+    m_RemovedComponents: []
+    m_RemovedGameObjects: []
+    m_AddedGameObjects: []
+    m_AddedComponents: []
+  m_SourcePrefab: {fileID: 100100000, guid: de23e781985b0b74cb81ab5816e47cf6, type: 3}
+--- !u!4 &6261538421115702075 stripped
+Transform:
+  m_CorrespondingSourceObject: {fileID: -8679921383154817045, guid: de23e781985b0b74cb81ab5816e47cf6, type: 3}
+  m_PrefabInstance: {fileID: 5868134761824955600}
+  m_PrefabAsset: {fileID: 0}
+--- !u!1001 &5895408749003564398
+PrefabInstance:
+  m_ObjectHideFlags: 0
+  serializedVersion: 2
+  m_Modification:
+    serializedVersion: 3
+    m_TransformParent: {fileID: 5011847708956293986}
+    m_Modifications:
+    - target: {fileID: -8679921383154817045, guid: de23e781985b0b74cb81ab5816e47cf6, type: 3}
+      propertyPath: m_LocalPosition.x
+      value: -1.1407509
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: de23e781985b0b74cb81ab5816e47cf6, type: 3}
+      propertyPath: m_LocalPosition.y
+      value: 0.089999974
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: de23e781985b0b74cb81ab5816e47cf6, type: 3}
+      propertyPath: m_LocalPosition.z
+      value: 1.11343
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: de23e781985b0b74cb81ab5816e47cf6, type: 3}
+      propertyPath: m_LocalRotation.w
+      value: 0.7071067
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: de23e781985b0b74cb81ab5816e47cf6, type: 3}
+      propertyPath: m_LocalRotation.x
+      value: -0.7071068
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: de23e781985b0b74cb81ab5816e47cf6, type: 3}
+      propertyPath: m_LocalRotation.y
+      value: -0
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: de23e781985b0b74cb81ab5816e47cf6, type: 3}
+      propertyPath: m_LocalRotation.z
+      value: -0
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: de23e781985b0b74cb81ab5816e47cf6, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: de23e781985b0b74cb81ab5816e47cf6, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: de23e781985b0b74cb81ab5816e47cf6, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 919132149155446097, guid: de23e781985b0b74cb81ab5816e47cf6, type: 3}
+      propertyPath: m_Name
+      value: Wheat Crop (5)
+      objectReference: {fileID: 0}
+    m_RemovedComponents: []
+    m_RemovedGameObjects: []
+    m_AddedGameObjects: []
+    m_AddedComponents: []
+  m_SourcePrefab: {fileID: 100100000, guid: de23e781985b0b74cb81ab5816e47cf6, type: 3}
+--- !u!4 &6222297349380309637 stripped
+Transform:
+  m_CorrespondingSourceObject: {fileID: -8679921383154817045, guid: de23e781985b0b74cb81ab5816e47cf6, type: 3}
+  m_PrefabInstance: {fileID: 5895408749003564398}
+  m_PrefabAsset: {fileID: 0}
+--- !u!1001 &6004440547807785935
+PrefabInstance:
+  m_ObjectHideFlags: 0
+  serializedVersion: 2
+  m_Modification:
+    serializedVersion: 3
+    m_TransformParent: {fileID: 8504872050099657977}
+    m_Modifications:
+    - target: {fileID: -8679921383154817045, guid: de23e781985b0b74cb81ab5816e47cf6, type: 3}
+      propertyPath: m_LocalPosition.x
+      value: -1.1407509
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: de23e781985b0b74cb81ab5816e47cf6, type: 3}
+      propertyPath: m_LocalPosition.y
+      value: 0.089999974
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: de23e781985b0b74cb81ab5816e47cf6, type: 3}
+      propertyPath: m_LocalPosition.z
+      value: 1.11343
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: de23e781985b0b74cb81ab5816e47cf6, type: 3}
+      propertyPath: m_LocalRotation.w
+      value: 0.7071067
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: de23e781985b0b74cb81ab5816e47cf6, type: 3}
+      propertyPath: m_LocalRotation.x
+      value: -0.7071068
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: de23e781985b0b74cb81ab5816e47cf6, type: 3}
+      propertyPath: m_LocalRotation.y
+      value: -0
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: de23e781985b0b74cb81ab5816e47cf6, type: 3}
+      propertyPath: m_LocalRotation.z
+      value: -0
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: de23e781985b0b74cb81ab5816e47cf6, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: de23e781985b0b74cb81ab5816e47cf6, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: de23e781985b0b74cb81ab5816e47cf6, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 919132149155446097, guid: de23e781985b0b74cb81ab5816e47cf6, type: 3}
+      propertyPath: m_Name
+      value: Wheat Crop (5)
+      objectReference: {fileID: 0}
+    m_RemovedComponents: []
+    m_RemovedGameObjects: []
+    m_AddedGameObjects: []
+    m_AddedComponents: []
+  m_SourcePrefab: {fileID: 100100000, guid: de23e781985b0b74cb81ab5816e47cf6, type: 3}
+--- !u!4 &6115527246027789348 stripped
+Transform:
+  m_CorrespondingSourceObject: {fileID: -8679921383154817045, guid: de23e781985b0b74cb81ab5816e47cf6, type: 3}
+  m_PrefabInstance: {fileID: 6004440547807785935}
+  m_PrefabAsset: {fileID: 0}
+--- !u!1001 &6111104267697976091
+PrefabInstance:
+  m_ObjectHideFlags: 0
+  serializedVersion: 2
+  m_Modification:
+    serializedVersion: 3
+    m_TransformParent: {fileID: 5011847708956293986}
+    m_Modifications:
+    - target: {fileID: -8679921383154817045, guid: de23e781985b0b74cb81ab5816e47cf6, type: 3}
+      propertyPath: m_LocalPosition.x
+      value: -1.1407509
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: de23e781985b0b74cb81ab5816e47cf6, type: 3}
+      propertyPath: m_LocalPosition.y
+      value: 0.089999974
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: de23e781985b0b74cb81ab5816e47cf6, type: 3}
+      propertyPath: m_LocalPosition.z
+      value: 0.14342976
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: de23e781985b0b74cb81ab5816e47cf6, type: 3}
+      propertyPath: m_LocalRotation.w
+      value: 0.7071067
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: de23e781985b0b74cb81ab5816e47cf6, type: 3}
+      propertyPath: m_LocalRotation.x
+      value: -0.7071068
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: de23e781985b0b74cb81ab5816e47cf6, type: 3}
+      propertyPath: m_LocalRotation.y
+      value: -0
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: de23e781985b0b74cb81ab5816e47cf6, type: 3}
+      propertyPath: m_LocalRotation.z
+      value: -0
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: de23e781985b0b74cb81ab5816e47cf6, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: de23e781985b0b74cb81ab5816e47cf6, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: de23e781985b0b74cb81ab5816e47cf6, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 919132149155446097, guid: de23e781985b0b74cb81ab5816e47cf6, type: 3}
+      propertyPath: m_Name
+      value: Wheat Crop (2)
+      objectReference: {fileID: 0}
+    m_RemovedComponents: []
+    m_RemovedGameObjects: []
+    m_AddedGameObjects: []
+    m_AddedComponents: []
+  m_SourcePrefab: {fileID: 100100000, guid: de23e781985b0b74cb81ab5816e47cf6, type: 3}
+--- !u!4 &6000406078402041072 stripped
+Transform:
+  m_CorrespondingSourceObject: {fileID: -8679921383154817045, guid: de23e781985b0b74cb81ab5816e47cf6, type: 3}
+  m_PrefabInstance: {fileID: 6111104267697976091}
+  m_PrefabAsset: {fileID: 0}
+--- !u!1001 &6309820496352638750
+PrefabInstance:
+  m_ObjectHideFlags: 0
+  serializedVersion: 2
+  m_Modification:
+    serializedVersion: 3
+    m_TransformParent: {fileID: 1908452736626370715}
+    m_Modifications:
+    - target: {fileID: -8679921383154817045, guid: de23e781985b0b74cb81ab5816e47cf6, type: 3}
+      propertyPath: m_LocalPosition.x
+      value: -1.1407509
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: de23e781985b0b74cb81ab5816e47cf6, type: 3}
+      propertyPath: m_LocalPosition.y
+      value: 0.089999974
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: de23e781985b0b74cb81ab5816e47cf6, type: 3}
+      propertyPath: m_LocalPosition.z
+      value: 0.14342976
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: de23e781985b0b74cb81ab5816e47cf6, type: 3}
+      propertyPath: m_LocalRotation.w
+      value: 0.7071067
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: de23e781985b0b74cb81ab5816e47cf6, type: 3}
+      propertyPath: m_LocalRotation.x
+      value: -0.7071068
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: de23e781985b0b74cb81ab5816e47cf6, type: 3}
+      propertyPath: m_LocalRotation.y
+      value: -0
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: de23e781985b0b74cb81ab5816e47cf6, type: 3}
+      propertyPath: m_LocalRotation.z
+      value: -0
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: de23e781985b0b74cb81ab5816e47cf6, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: de23e781985b0b74cb81ab5816e47cf6, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: de23e781985b0b74cb81ab5816e47cf6, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 919132149155446097, guid: de23e781985b0b74cb81ab5816e47cf6, type: 3}
+      propertyPath: m_Name
+      value: Wheat Crop (2)
+      objectReference: {fileID: 0}
+    m_RemovedComponents: []
+    m_RemovedGameObjects: []
+    m_AddedGameObjects: []
+    m_AddedComponents: []
+  m_SourcePrefab: {fileID: 100100000, guid: de23e781985b0b74cb81ab5816e47cf6, type: 3}
+--- !u!4 &5772001957760635125 stripped
+Transform:
+  m_CorrespondingSourceObject: {fileID: -8679921383154817045, guid: de23e781985b0b74cb81ab5816e47cf6, type: 3}
+  m_PrefabInstance: {fileID: 6309820496352638750}
+  m_PrefabAsset: {fileID: 0}
+--- !u!1001 &6382699694441356314
+PrefabInstance:
+  m_ObjectHideFlags: 0
+  serializedVersion: 2
+  m_Modification:
+    serializedVersion: 3
+    m_TransformParent: {fileID: 8196726676024118189}
+    m_Modifications:
+    - target: {fileID: -8679921383154817045, guid: de23e781985b0b74cb81ab5816e47cf6, type: 3}
+      propertyPath: m_LocalPosition.x
+      value: -1.1407509
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: de23e781985b0b74cb81ab5816e47cf6, type: 3}
+      propertyPath: m_LocalPosition.y
+      value: 0.089999974
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: de23e781985b0b74cb81ab5816e47cf6, type: 3}
+      propertyPath: m_LocalPosition.z
+      value: -0.67710495
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: de23e781985b0b74cb81ab5816e47cf6, type: 3}
+      propertyPath: m_LocalRotation.w
+      value: 0.7071067
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: de23e781985b0b74cb81ab5816e47cf6, type: 3}
+      propertyPath: m_LocalRotation.x
+      value: -0.7071068
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: de23e781985b0b74cb81ab5816e47cf6, type: 3}
+      propertyPath: m_LocalRotation.y
+      value: -0
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: de23e781985b0b74cb81ab5816e47cf6, type: 3}
+      propertyPath: m_LocalRotation.z
+      value: -0
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: de23e781985b0b74cb81ab5816e47cf6, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: de23e781985b0b74cb81ab5816e47cf6, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: de23e781985b0b74cb81ab5816e47cf6, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 919132149155446097, guid: de23e781985b0b74cb81ab5816e47cf6, type: 3}
+      propertyPath: m_Name
+      value: Wheat Crop
+      objectReference: {fileID: 0}
+    m_RemovedComponents: []
+    m_RemovedGameObjects: []
+    m_AddedGameObjects: []
+    m_AddedComponents: []
+  m_SourcePrefab: {fileID: 100100000, guid: de23e781985b0b74cb81ab5816e47cf6, type: 3}
+--- !u!4 &6852612707495361521 stripped
+Transform:
+  m_CorrespondingSourceObject: {fileID: -8679921383154817045, guid: de23e781985b0b74cb81ab5816e47cf6, type: 3}
+  m_PrefabInstance: {fileID: 6382699694441356314}
+  m_PrefabAsset: {fileID: 0}
+--- !u!1001 &6391501161333321401
+PrefabInstance:
+  m_ObjectHideFlags: 0
+  serializedVersion: 2
+  m_Modification:
+    serializedVersion: 3
+    m_TransformParent: {fileID: 1908452736626370715}
+    m_Modifications:
+    - target: {fileID: -8679921383154817045, guid: de23e781985b0b74cb81ab5816e47cf6, type: 3}
+      propertyPath: m_LocalPosition.x
+      value: -1.1407509
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: de23e781985b0b74cb81ab5816e47cf6, type: 3}
+      propertyPath: m_LocalPosition.y
+      value: 0.089999974
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: de23e781985b0b74cb81ab5816e47cf6, type: 3}
+      propertyPath: m_LocalPosition.z
+      value: 1.11343
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: de23e781985b0b74cb81ab5816e47cf6, type: 3}
+      propertyPath: m_LocalRotation.w
+      value: 0.7071067
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: de23e781985b0b74cb81ab5816e47cf6, type: 3}
+      propertyPath: m_LocalRotation.x
+      value: -0.7071068
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: de23e781985b0b74cb81ab5816e47cf6, type: 3}
+      propertyPath: m_LocalRotation.y
+      value: -0
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: de23e781985b0b74cb81ab5816e47cf6, type: 3}
+      propertyPath: m_LocalRotation.z
+      value: -0
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: de23e781985b0b74cb81ab5816e47cf6, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: de23e781985b0b74cb81ab5816e47cf6, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: de23e781985b0b74cb81ab5816e47cf6, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 919132149155446097, guid: de23e781985b0b74cb81ab5816e47cf6, type: 3}
+      propertyPath: m_Name
+      value: Wheat Crop (5)
+      objectReference: {fileID: 0}
+    m_RemovedComponents: []
+    m_RemovedGameObjects: []
+    m_AddedGameObjects: []
+    m_AddedComponents: []
+  m_SourcePrefab: {fileID: 100100000, guid: de23e781985b0b74cb81ab5816e47cf6, type: 3}
+--- !u!4 &6861679386861078866 stripped
+Transform:
+  m_CorrespondingSourceObject: {fileID: -8679921383154817045, guid: de23e781985b0b74cb81ab5816e47cf6, type: 3}
+  m_PrefabInstance: {fileID: 6391501161333321401}
+  m_PrefabAsset: {fileID: 0}
+--- !u!1001 &6523826381499843682
+PrefabInstance:
+  m_ObjectHideFlags: 0
+  serializedVersion: 2
+  m_Modification:
+    serializedVersion: 3
+    m_TransformParent: {fileID: 2844265715423395826}
+    m_Modifications:
+    - target: {fileID: -8679921383154817045, guid: de23e781985b0b74cb81ab5816e47cf6, type: 3}
+      propertyPath: m_LocalPosition.x
+      value: -1.1407509
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: de23e781985b0b74cb81ab5816e47cf6, type: 3}
+      propertyPath: m_LocalPosition.y
+      value: 0.089999974
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: de23e781985b0b74cb81ab5816e47cf6, type: 3}
+      propertyPath: m_LocalPosition.z
+      value: 0.76943016
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: de23e781985b0b74cb81ab5816e47cf6, type: 3}
+      propertyPath: m_LocalRotation.w
+      value: 0.7071067
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: de23e781985b0b74cb81ab5816e47cf6, type: 3}
+      propertyPath: m_LocalRotation.x
+      value: -0.7071068
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: de23e781985b0b74cb81ab5816e47cf6, type: 3}
+      propertyPath: m_LocalRotation.y
+      value: -0
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: de23e781985b0b74cb81ab5816e47cf6, type: 3}
+      propertyPath: m_LocalRotation.z
+      value: -0
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: de23e781985b0b74cb81ab5816e47cf6, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: de23e781985b0b74cb81ab5816e47cf6, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: de23e781985b0b74cb81ab5816e47cf6, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 919132149155446097, guid: de23e781985b0b74cb81ab5816e47cf6, type: 3}
+      propertyPath: m_Name
+      value: Wheat Crop (4)
+      objectReference: {fileID: 0}
+    m_RemovedComponents: []
+    m_RemovedGameObjects: []
+    m_AddedGameObjects: []
+    m_AddedComponents: []
+  m_SourcePrefab: {fileID: 100100000, guid: de23e781985b0b74cb81ab5816e47cf6, type: 3}
+--- !u!4 &6702465627042587529 stripped
+Transform:
+  m_CorrespondingSourceObject: {fileID: -8679921383154817045, guid: de23e781985b0b74cb81ab5816e47cf6, type: 3}
+  m_PrefabInstance: {fileID: 6523826381499843682}
+  m_PrefabAsset: {fileID: 0}
+--- !u!1001 &6839608581549620012
+PrefabInstance:
+  m_ObjectHideFlags: 0
+  serializedVersion: 2
+  m_Modification:
+    serializedVersion: 3
+    m_TransformParent: {fileID: 4305750298199976877}
+    m_Modifications:
+    - target: {fileID: -8679921383154817045, guid: de23e781985b0b74cb81ab5816e47cf6, type: 3}
+      propertyPath: m_LocalPosition.x
+      value: -1.1407509
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: de23e781985b0b74cb81ab5816e47cf6, type: 3}
+      propertyPath: m_LocalPosition.y
+      value: 0.089999974
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: de23e781985b0b74cb81ab5816e47cf6, type: 3}
+      propertyPath: m_LocalPosition.z
+      value: -0.67710495
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: de23e781985b0b74cb81ab5816e47cf6, type: 3}
+      propertyPath: m_LocalRotation.w
+      value: 0.7071067
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: de23e781985b0b74cb81ab5816e47cf6, type: 3}
+      propertyPath: m_LocalRotation.x
+      value: -0.7071068
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: de23e781985b0b74cb81ab5816e47cf6, type: 3}
+      propertyPath: m_LocalRotation.y
+      value: -0
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: de23e781985b0b74cb81ab5816e47cf6, type: 3}
+      propertyPath: m_LocalRotation.z
+      value: -0
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: de23e781985b0b74cb81ab5816e47cf6, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: de23e781985b0b74cb81ab5816e47cf6, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: de23e781985b0b74cb81ab5816e47cf6, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 919132149155446097, guid: de23e781985b0b74cb81ab5816e47cf6, type: 3}
+      propertyPath: m_Name
+      value: Wheat Crop
+      objectReference: {fileID: 0}
+    m_RemovedComponents: []
+    m_RemovedGameObjects: []
+    m_AddedGameObjects: []
+    m_AddedComponents: []
+  m_SourcePrefab: {fileID: 100100000, guid: de23e781985b0b74cb81ab5816e47cf6, type: 3}
+--- !u!4 &6440590265907879111 stripped
+Transform:
+  m_CorrespondingSourceObject: {fileID: -8679921383154817045, guid: de23e781985b0b74cb81ab5816e47cf6, type: 3}
+  m_PrefabInstance: {fileID: 6839608581549620012}
+  m_PrefabAsset: {fileID: 0}
+--- !u!1001 &6925874646806828097
+PrefabInstance:
+  m_ObjectHideFlags: 0
+  serializedVersion: 2
+  m_Modification:
+    serializedVersion: 3
+    m_TransformParent: {fileID: 2844265715423395826}
+    m_Modifications:
+    - target: {fileID: -8679921383154817045, guid: de23e781985b0b74cb81ab5816e47cf6, type: 3}
+      propertyPath: m_LocalPosition.x
+      value: -1.1407509
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: de23e781985b0b74cb81ab5816e47cf6, type: 3}
+      propertyPath: m_LocalPosition.y
+      value: 0.089999974
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: de23e781985b0b74cb81ab5816e47cf6, type: 3}
+      propertyPath: m_LocalPosition.z
+      value: 1.11343
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: de23e781985b0b74cb81ab5816e47cf6, type: 3}
+      propertyPath: m_LocalRotation.w
+      value: 0.7071067
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: de23e781985b0b74cb81ab5816e47cf6, type: 3}
+      propertyPath: m_LocalRotation.x
+      value: -0.7071068
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: de23e781985b0b74cb81ab5816e47cf6, type: 3}
+      propertyPath: m_LocalRotation.y
+      value: -0
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: de23e781985b0b74cb81ab5816e47cf6, type: 3}
+      propertyPath: m_LocalRotation.z
+      value: -0
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: de23e781985b0b74cb81ab5816e47cf6, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: de23e781985b0b74cb81ab5816e47cf6, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: de23e781985b0b74cb81ab5816e47cf6, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 919132149155446097, guid: de23e781985b0b74cb81ab5816e47cf6, type: 3}
+      propertyPath: m_Name
+      value: Wheat Crop (5)
+      objectReference: {fileID: 0}
+    m_RemovedComponents: []
+    m_RemovedGameObjects: []
+    m_AddedGameObjects: []
+    m_AddedComponents: []
+  m_SourcePrefab: {fileID: 100100000, guid: de23e781985b0b74cb81ab5816e47cf6, type: 3}
+--- !u!4 &7464469226853725098 stripped
+Transform:
+  m_CorrespondingSourceObject: {fileID: -8679921383154817045, guid: de23e781985b0b74cb81ab5816e47cf6, type: 3}
+  m_PrefabInstance: {fileID: 6925874646806828097}
+  m_PrefabAsset: {fileID: 0}
+--- !u!1001 &6945664897774123984
+PrefabInstance:
+  m_ObjectHideFlags: 0
+  serializedVersion: 2
+  m_Modification:
+    serializedVersion: 3
+    m_TransformParent: {fileID: 788173547546805838}
+    m_Modifications:
+    - target: {fileID: -8679921383154817045, guid: de23e781985b0b74cb81ab5816e47cf6, type: 3}
+      propertyPath: m_LocalPosition.x
+      value: -1.1407509
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: de23e781985b0b74cb81ab5816e47cf6, type: 3}
+      propertyPath: m_LocalPosition.y
+      value: 0.089999974
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: de23e781985b0b74cb81ab5816e47cf6, type: 3}
+      propertyPath: m_LocalPosition.z
+      value: 0.47243023
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: de23e781985b0b74cb81ab5816e47cf6, type: 3}
+      propertyPath: m_LocalRotation.w
+      value: 0.7071067
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: de23e781985b0b74cb81ab5816e47cf6, type: 3}
+      propertyPath: m_LocalRotation.x
+      value: -0.7071068
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: de23e781985b0b74cb81ab5816e47cf6, type: 3}
+      propertyPath: m_LocalRotation.y
+      value: -0
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: de23e781985b0b74cb81ab5816e47cf6, type: 3}
+      propertyPath: m_LocalRotation.z
+      value: -0
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: de23e781985b0b74cb81ab5816e47cf6, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: de23e781985b0b74cb81ab5816e47cf6, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: de23e781985b0b74cb81ab5816e47cf6, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 919132149155446097, guid: de23e781985b0b74cb81ab5816e47cf6, type: 3}
+      propertyPath: m_Name
+      value: Wheat Crop (3)
+      objectReference: {fileID: 0}
+    m_RemovedComponents: []
+    m_RemovedGameObjects: []
+    m_AddedGameObjects: []
+    m_AddedComponents: []
+  m_SourcePrefab: {fileID: 100100000, guid: de23e781985b0b74cb81ab5816e47cf6, type: 3}
+--- !u!4 &7487599494566288443 stripped
+Transform:
+  m_CorrespondingSourceObject: {fileID: -8679921383154817045, guid: de23e781985b0b74cb81ab5816e47cf6, type: 3}
+  m_PrefabInstance: {fileID: 6945664897774123984}
+  m_PrefabAsset: {fileID: 0}
+--- !u!1001 &6985403054010278923
+PrefabInstance:
+  m_ObjectHideFlags: 0
+  serializedVersion: 2
+  m_Modification:
+    serializedVersion: 3
+    m_TransformParent: {fileID: 5764949585343745115}
+    m_Modifications:
+    - target: {fileID: -8679921383154817045, guid: de23e781985b0b74cb81ab5816e47cf6, type: 3}
+      propertyPath: m_LocalPosition.x
+      value: -1.1407509
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: de23e781985b0b74cb81ab5816e47cf6, type: 3}
+      propertyPath: m_LocalPosition.y
+      value: 0.089999974
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: de23e781985b0b74cb81ab5816e47cf6, type: 3}
+      propertyPath: m_LocalPosition.z
+      value: 0.76943016
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: de23e781985b0b74cb81ab5816e47cf6, type: 3}
+      propertyPath: m_LocalRotation.w
+      value: 0.7071067
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: de23e781985b0b74cb81ab5816e47cf6, type: 3}
+      propertyPath: m_LocalRotation.x
+      value: -0.7071068
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: de23e781985b0b74cb81ab5816e47cf6, type: 3}
+      propertyPath: m_LocalRotation.y
+      value: -0
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: de23e781985b0b74cb81ab5816e47cf6, type: 3}
+      propertyPath: m_LocalRotation.z
+      value: -0
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: de23e781985b0b74cb81ab5816e47cf6, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: de23e781985b0b74cb81ab5816e47cf6, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: de23e781985b0b74cb81ab5816e47cf6, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 919132149155446097, guid: de23e781985b0b74cb81ab5816e47cf6, type: 3}
+      propertyPath: m_Name
+      value: Wheat Crop (4)
+      objectReference: {fileID: 0}
+    m_RemovedComponents: []
+    m_RemovedGameObjects: []
+    m_AddedGameObjects: []
+    m_AddedComponents: []
+  m_SourcePrefab: {fileID: 100100000, guid: de23e781985b0b74cb81ab5816e47cf6, type: 3}
+--- !u!4 &7456723397788779488 stripped
+Transform:
+  m_CorrespondingSourceObject: {fileID: -8679921383154817045, guid: de23e781985b0b74cb81ab5816e47cf6, type: 3}
+  m_PrefabInstance: {fileID: 6985403054010278923}
+  m_PrefabAsset: {fileID: 0}
+--- !u!1001 &7045811664601854941
+PrefabInstance:
+  m_ObjectHideFlags: 0
+  serializedVersion: 2
+  m_Modification:
+    serializedVersion: 3
+    m_TransformParent: {fileID: 8504872050099657977}
+    m_Modifications:
+    - target: {fileID: -8679921383154817045, guid: de23e781985b0b74cb81ab5816e47cf6, type: 3}
+      propertyPath: m_LocalPosition.x
+      value: -1.1407509
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: de23e781985b0b74cb81ab5816e47cf6, type: 3}
+      propertyPath: m_LocalPosition.y
+      value: 0.089999974
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: de23e781985b0b74cb81ab5816e47cf6, type: 3}
+      propertyPath: m_LocalPosition.z
+      value: 0.76943016
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: de23e781985b0b74cb81ab5816e47cf6, type: 3}
+      propertyPath: m_LocalRotation.w
+      value: 0.7071067
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: de23e781985b0b74cb81ab5816e47cf6, type: 3}
+      propertyPath: m_LocalRotation.x
+      value: -0.7071068
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: de23e781985b0b74cb81ab5816e47cf6, type: 3}
+      propertyPath: m_LocalRotation.y
+      value: -0
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: de23e781985b0b74cb81ab5816e47cf6, type: 3}
+      propertyPath: m_LocalRotation.z
+      value: -0
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: de23e781985b0b74cb81ab5816e47cf6, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: de23e781985b0b74cb81ab5816e47cf6, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: de23e781985b0b74cb81ab5816e47cf6, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 919132149155446097, guid: de23e781985b0b74cb81ab5816e47cf6, type: 3}
+      propertyPath: m_Name
+      value: Wheat Crop (4)
+      objectReference: {fileID: 0}
+    m_RemovedComponents: []
+    m_RemovedGameObjects: []
+    m_AddedGameObjects: []
+    m_AddedComponents: []
+  m_SourcePrefab: {fileID: 100100000, guid: de23e781985b0b74cb81ab5816e47cf6, type: 3}
+--- !u!4 &7371681332958123062 stripped
+Transform:
+  m_CorrespondingSourceObject: {fileID: -8679921383154817045, guid: de23e781985b0b74cb81ab5816e47cf6, type: 3}
+  m_PrefabInstance: {fileID: 7045811664601854941}
+  m_PrefabAsset: {fileID: 0}
+--- !u!1001 &7124074954850223960
+PrefabInstance:
+  m_ObjectHideFlags: 0
+  serializedVersion: 2
+  m_Modification:
+    serializedVersion: 3
+    m_TransformParent: {fileID: 788173547546805838}
+    m_Modifications:
+    - target: {fileID: -8679921383154817045, guid: de23e781985b0b74cb81ab5816e47cf6, type: 3}
+      propertyPath: m_LocalPosition.x
+      value: -1.1407509
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: de23e781985b0b74cb81ab5816e47cf6, type: 3}
+      propertyPath: m_LocalPosition.y
+      value: 0.089999974
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: de23e781985b0b74cb81ab5816e47cf6, type: 3}
+      propertyPath: m_LocalPosition.z
+      value: -0.67710495
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: de23e781985b0b74cb81ab5816e47cf6, type: 3}
+      propertyPath: m_LocalRotation.w
+      value: 0.7071067
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: de23e781985b0b74cb81ab5816e47cf6, type: 3}
+      propertyPath: m_LocalRotation.x
+      value: -0.7071068
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: de23e781985b0b74cb81ab5816e47cf6, type: 3}
+      propertyPath: m_LocalRotation.y
+      value: -0
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: de23e781985b0b74cb81ab5816e47cf6, type: 3}
+      propertyPath: m_LocalRotation.z
+      value: -0
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: de23e781985b0b74cb81ab5816e47cf6, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: de23e781985b0b74cb81ab5816e47cf6, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: de23e781985b0b74cb81ab5816e47cf6, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 919132149155446097, guid: de23e781985b0b74cb81ab5816e47cf6, type: 3}
+      propertyPath: m_Name
+      value: Wheat Crop
+      objectReference: {fileID: 0}
+    m_RemovedComponents: []
+    m_RemovedGameObjects: []
+    m_AddedGameObjects: []
+    m_AddedComponents: []
+  m_SourcePrefab: {fileID: 100100000, guid: de23e781985b0b74cb81ab5816e47cf6, type: 3}
+--- !u!4 &7302434033787969715 stripped
+Transform:
+  m_CorrespondingSourceObject: {fileID: -8679921383154817045, guid: de23e781985b0b74cb81ab5816e47cf6, type: 3}
+  m_PrefabInstance: {fileID: 7124074954850223960}
+  m_PrefabAsset: {fileID: 0}
+--- !u!1001 &7564388503676263199
+PrefabInstance:
+  m_ObjectHideFlags: 0
+  serializedVersion: 2
+  m_Modification:
+    serializedVersion: 3
+    m_TransformParent: {fileID: 8196726676024118189}
+    m_Modifications:
+    - target: {fileID: -8679921383154817045, guid: de23e781985b0b74cb81ab5816e47cf6, type: 3}
+      propertyPath: m_LocalPosition.x
+      value: -1.1407509
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: de23e781985b0b74cb81ab5816e47cf6, type: 3}
+      propertyPath: m_LocalPosition.y
+      value: 0.089999974
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: de23e781985b0b74cb81ab5816e47cf6, type: 3}
+      propertyPath: m_LocalPosition.z
+      value: -0.25957012
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: de23e781985b0b74cb81ab5816e47cf6, type: 3}
+      propertyPath: m_LocalRotation.w
+      value: 0.7071067
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: de23e781985b0b74cb81ab5816e47cf6, type: 3}
+      propertyPath: m_LocalRotation.x
+      value: -0.7071068
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: de23e781985b0b74cb81ab5816e47cf6, type: 3}
+      propertyPath: m_LocalRotation.y
+      value: -0
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: de23e781985b0b74cb81ab5816e47cf6, type: 3}
+      propertyPath: m_LocalRotation.z
+      value: -0
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: de23e781985b0b74cb81ab5816e47cf6, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: de23e781985b0b74cb81ab5816e47cf6, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: de23e781985b0b74cb81ab5816e47cf6, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 919132149155446097, guid: de23e781985b0b74cb81ab5816e47cf6, type: 3}
+      propertyPath: m_Name
+      value: Wheat Crop (1)
+      objectReference: {fileID: 0}
+    m_RemovedComponents: []
+    m_RemovedGameObjects: []
+    m_AddedGameObjects: []
+    m_AddedComponents: []
+  m_SourcePrefab: {fileID: 100100000, guid: de23e781985b0b74cb81ab5816e47cf6, type: 3}
+--- !u!4 &8030096502742416628 stripped
+Transform:
+  m_CorrespondingSourceObject: {fileID: -8679921383154817045, guid: de23e781985b0b74cb81ab5816e47cf6, type: 3}
+  m_PrefabInstance: {fileID: 7564388503676263199}
+  m_PrefabAsset: {fileID: 0}
+--- !u!1001 &7837791877959625173
+PrefabInstance:
+  m_ObjectHideFlags: 0
+  serializedVersion: 2
+  m_Modification:
+    serializedVersion: 3
+    m_TransformParent: {fileID: 8196726676024118189}
+    m_Modifications:
+    - target: {fileID: -8679921383154817045, guid: de23e781985b0b74cb81ab5816e47cf6, type: 3}
+      propertyPath: m_LocalPosition.x
+      value: -1.1407509
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: de23e781985b0b74cb81ab5816e47cf6, type: 3}
+      propertyPath: m_LocalPosition.y
+      value: 0.089999974
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: de23e781985b0b74cb81ab5816e47cf6, type: 3}
+      propertyPath: m_LocalPosition.z
+      value: 1.11343
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: de23e781985b0b74cb81ab5816e47cf6, type: 3}
+      propertyPath: m_LocalRotation.w
+      value: 0.7071067
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: de23e781985b0b74cb81ab5816e47cf6, type: 3}
+      propertyPath: m_LocalRotation.x
+      value: -0.7071068
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: de23e781985b0b74cb81ab5816e47cf6, type: 3}
+      propertyPath: m_LocalRotation.y
+      value: -0
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: de23e781985b0b74cb81ab5816e47cf6, type: 3}
+      propertyPath: m_LocalRotation.z
+      value: -0
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: de23e781985b0b74cb81ab5816e47cf6, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: de23e781985b0b74cb81ab5816e47cf6, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: de23e781985b0b74cb81ab5816e47cf6, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 919132149155446097, guid: de23e781985b0b74cb81ab5816e47cf6, type: 3}
+      propertyPath: m_Name
+      value: Wheat Crop (5)
+      objectReference: {fileID: 0}
+    m_RemovedComponents: []
+    m_RemovedGameObjects: []
+    m_AddedGameObjects: []
+    m_AddedComponents: []
+  m_SourcePrefab: {fileID: 100100000, guid: de23e781985b0b74cb81ab5816e47cf6, type: 3}
+--- !u!4 &7732635835551764030 stripped
+Transform:
+  m_CorrespondingSourceObject: {fileID: -8679921383154817045, guid: de23e781985b0b74cb81ab5816e47cf6, type: 3}
+  m_PrefabInstance: {fileID: 7837791877959625173}
+  m_PrefabAsset: {fileID: 0}
+--- !u!1001 &7938488780732721751
+PrefabInstance:
+  m_ObjectHideFlags: 0
+  serializedVersion: 2
+  m_Modification:
+    serializedVersion: 3
+    m_TransformParent: {fileID: 8504872050099657977}
+    m_Modifications:
+    - target: {fileID: -8679921383154817045, guid: de23e781985b0b74cb81ab5816e47cf6, type: 3}
+      propertyPath: m_LocalPosition.x
+      value: -1.1407509
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: de23e781985b0b74cb81ab5816e47cf6, type: 3}
+      propertyPath: m_LocalPosition.y
+      value: 0.089999974
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: de23e781985b0b74cb81ab5816e47cf6, type: 3}
+      propertyPath: m_LocalPosition.z
+      value: 0.14342976
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: de23e781985b0b74cb81ab5816e47cf6, type: 3}
+      propertyPath: m_LocalRotation.w
+      value: 0.7071067
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: de23e781985b0b74cb81ab5816e47cf6, type: 3}
+      propertyPath: m_LocalRotation.x
+      value: -0.7071068
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: de23e781985b0b74cb81ab5816e47cf6, type: 3}
+      propertyPath: m_LocalRotation.y
+      value: -0
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: de23e781985b0b74cb81ab5816e47cf6, type: 3}
+      propertyPath: m_LocalRotation.z
+      value: -0
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: de23e781985b0b74cb81ab5816e47cf6, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: de23e781985b0b74cb81ab5816e47cf6, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: de23e781985b0b74cb81ab5816e47cf6, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 919132149155446097, guid: de23e781985b0b74cb81ab5816e47cf6, type: 3}
+      propertyPath: m_Name
+      value: Wheat Crop (2)
+      objectReference: {fileID: 0}
+    m_RemovedComponents: []
+    m_RemovedGameObjects: []
+    m_AddedGameObjects: []
+    m_AddedComponents: []
+  m_SourcePrefab: {fileID: 100100000, guid: de23e781985b0b74cb81ab5816e47cf6, type: 3}
+--- !u!4 &7611527577420828092 stripped
+Transform:
+  m_CorrespondingSourceObject: {fileID: -8679921383154817045, guid: de23e781985b0b74cb81ab5816e47cf6, type: 3}
+  m_PrefabInstance: {fileID: 7938488780732721751}
+  m_PrefabAsset: {fileID: 0}
+--- !u!1001 &8017575100390501613
+PrefabInstance:
+  m_ObjectHideFlags: 0
+  serializedVersion: 2
+  m_Modification:
+    serializedVersion: 3
+    m_TransformParent: {fileID: 8196726676024118189}
+    m_Modifications:
+    - target: {fileID: -8679921383154817045, guid: de23e781985b0b74cb81ab5816e47cf6, type: 3}
+      propertyPath: m_LocalPosition.x
+      value: -1.1407509
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: de23e781985b0b74cb81ab5816e47cf6, type: 3}
+      propertyPath: m_LocalPosition.y
+      value: 0.089999974
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: de23e781985b0b74cb81ab5816e47cf6, type: 3}
+      propertyPath: m_LocalPosition.z
+      value: 0.14342976
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: de23e781985b0b74cb81ab5816e47cf6, type: 3}
+      propertyPath: m_LocalRotation.w
+      value: 0.7071067
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: de23e781985b0b74cb81ab5816e47cf6, type: 3}
+      propertyPath: m_LocalRotation.x
+      value: -0.7071068
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: de23e781985b0b74cb81ab5816e47cf6, type: 3}
+      propertyPath: m_LocalRotation.y
+      value: -0
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: de23e781985b0b74cb81ab5816e47cf6, type: 3}
+      propertyPath: m_LocalRotation.z
+      value: -0
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: de23e781985b0b74cb81ab5816e47cf6, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: de23e781985b0b74cb81ab5816e47cf6, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: de23e781985b0b74cb81ab5816e47cf6, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 919132149155446097, guid: de23e781985b0b74cb81ab5816e47cf6, type: 3}
+      propertyPath: m_Name
+      value: Wheat Crop (2)
+      objectReference: {fileID: 0}
+    m_RemovedComponents: []
+    m_RemovedGameObjects: []
+    m_AddedGameObjects: []
+    m_AddedComponents: []
+  m_SourcePrefab: {fileID: 100100000, guid: de23e781985b0b74cb81ab5816e47cf6, type: 3}
+--- !u!4 &7552148921359239942 stripped
+Transform:
+  m_CorrespondingSourceObject: {fileID: -8679921383154817045, guid: de23e781985b0b74cb81ab5816e47cf6, type: 3}
+  m_PrefabInstance: {fileID: 8017575100390501613}
+  m_PrefabAsset: {fileID: 0}
+--- !u!1001 &8186344069953084171
+PrefabInstance:
+  m_ObjectHideFlags: 0
+  serializedVersion: 2
+  m_Modification:
+    serializedVersion: 3
+    m_TransformParent: {fileID: 5764949585343745115}
+    m_Modifications:
+    - target: {fileID: -8679921383154817045, guid: de23e781985b0b74cb81ab5816e47cf6, type: 3}
+      propertyPath: m_LocalPosition.x
+      value: -1.1407509
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: de23e781985b0b74cb81ab5816e47cf6, type: 3}
+      propertyPath: m_LocalPosition.y
+      value: 0.089999974
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: de23e781985b0b74cb81ab5816e47cf6, type: 3}
+      propertyPath: m_LocalPosition.z
+      value: -0.67710495
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: de23e781985b0b74cb81ab5816e47cf6, type: 3}
+      propertyPath: m_LocalRotation.w
+      value: 0.7071067
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: de23e781985b0b74cb81ab5816e47cf6, type: 3}
+      propertyPath: m_LocalRotation.x
+      value: -0.7071068
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: de23e781985b0b74cb81ab5816e47cf6, type: 3}
+      propertyPath: m_LocalRotation.y
+      value: -0
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: de23e781985b0b74cb81ab5816e47cf6, type: 3}
+      propertyPath: m_LocalRotation.z
+      value: -0
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: de23e781985b0b74cb81ab5816e47cf6, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: de23e781985b0b74cb81ab5816e47cf6, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: de23e781985b0b74cb81ab5816e47cf6, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 919132149155446097, guid: de23e781985b0b74cb81ab5816e47cf6, type: 3}
+      propertyPath: m_Name
+      value: Wheat Crop
+      objectReference: {fileID: 0}
+    m_RemovedComponents: []
+    m_RemovedGameObjects: []
+    m_AddedGameObjects: []
+    m_AddedComponents: []
+  m_SourcePrefab: {fileID: 100100000, guid: de23e781985b0b74cb81ab5816e47cf6, type: 3}
+--- !u!4 &8507587714530458848 stripped
+Transform:
+  m_CorrespondingSourceObject: {fileID: -8679921383154817045, guid: de23e781985b0b74cb81ab5816e47cf6, type: 3}
+  m_PrefabInstance: {fileID: 8186344069953084171}
+  m_PrefabAsset: {fileID: 0}
+--- !u!1001 &8276018826303043217
+PrefabInstance:
+  m_ObjectHideFlags: 0
+  serializedVersion: 2
+  m_Modification:
+    serializedVersion: 3
+    m_TransformParent: {fileID: 6123931661784299791}
+    m_Modifications:
+    - target: {fileID: -8679921383154817045, guid: de23e781985b0b74cb81ab5816e47cf6, type: 3}
+      propertyPath: m_LocalPosition.x
+      value: -1.1407509
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: de23e781985b0b74cb81ab5816e47cf6, type: 3}
+      propertyPath: m_LocalPosition.y
+      value: 0.089999974
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: de23e781985b0b74cb81ab5816e47cf6, type: 3}
+      propertyPath: m_LocalPosition.z
+      value: -0.25957012
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: de23e781985b0b74cb81ab5816e47cf6, type: 3}
+      propertyPath: m_LocalRotation.w
+      value: 0.7071067
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: de23e781985b0b74cb81ab5816e47cf6, type: 3}
+      propertyPath: m_LocalRotation.x
+      value: -0.7071068
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: de23e781985b0b74cb81ab5816e47cf6, type: 3}
+      propertyPath: m_LocalRotation.y
+      value: -0
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: de23e781985b0b74cb81ab5816e47cf6, type: 3}
+      propertyPath: m_LocalRotation.z
+      value: -0
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: de23e781985b0b74cb81ab5816e47cf6, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: de23e781985b0b74cb81ab5816e47cf6, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: de23e781985b0b74cb81ab5816e47cf6, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 919132149155446097, guid: de23e781985b0b74cb81ab5816e47cf6, type: 3}
+      propertyPath: m_Name
+      value: Wheat Crop (1)
+      objectReference: {fileID: 0}
+    m_RemovedComponents: []
+    m_RemovedGameObjects: []
+    m_AddedGameObjects: []
+    m_AddedComponents: []
+  m_SourcePrefab: {fileID: 100100000, guid: de23e781985b0b74cb81ab5816e47cf6, type: 3}
+--- !u!4 &8453514040881287546 stripped
+Transform:
+  m_CorrespondingSourceObject: {fileID: -8679921383154817045, guid: de23e781985b0b74cb81ab5816e47cf6, type: 3}
+  m_PrefabInstance: {fileID: 8276018826303043217}
+  m_PrefabAsset: {fileID: 0}
+--- !u!1001 &8504180353298188320
+PrefabInstance:
+  m_ObjectHideFlags: 0
+  serializedVersion: 2
+  m_Modification:
+    serializedVersion: 3
+    m_TransformParent: {fileID: 1908452736626370715}
+    m_Modifications:
+    - target: {fileID: -8679921383154817045, guid: de23e781985b0b74cb81ab5816e47cf6, type: 3}
+      propertyPath: m_LocalPosition.x
+      value: -1.1407509
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: de23e781985b0b74cb81ab5816e47cf6, type: 3}
+      propertyPath: m_LocalPosition.y
+      value: 0.089999974
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: de23e781985b0b74cb81ab5816e47cf6, type: 3}
+      propertyPath: m_LocalPosition.z
+      value: 0.76943016
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: de23e781985b0b74cb81ab5816e47cf6, type: 3}
+      propertyPath: m_LocalRotation.w
+      value: 0.7071067
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: de23e781985b0b74cb81ab5816e47cf6, type: 3}
+      propertyPath: m_LocalRotation.x
+      value: -0.7071068
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: de23e781985b0b74cb81ab5816e47cf6, type: 3}
+      propertyPath: m_LocalRotation.y
+      value: -0
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: de23e781985b0b74cb81ab5816e47cf6, type: 3}
+      propertyPath: m_LocalRotation.z
+      value: -0
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: de23e781985b0b74cb81ab5816e47cf6, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: de23e781985b0b74cb81ab5816e47cf6, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: de23e781985b0b74cb81ab5816e47cf6, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 919132149155446097, guid: de23e781985b0b74cb81ab5816e47cf6, type: 3}
+      propertyPath: m_Name
+      value: Wheat Crop (4)
+      objectReference: {fileID: 0}
+    m_RemovedComponents: []
+    m_RemovedGameObjects: []
+    m_AddedGameObjects: []
+    m_AddedComponents: []
+  m_SourcePrefab: {fileID: 100100000, guid: de23e781985b0b74cb81ab5816e47cf6, type: 3}
+--- !u!4 &8182569399757877195 stripped
+Transform:
+  m_CorrespondingSourceObject: {fileID: -8679921383154817045, guid: de23e781985b0b74cb81ab5816e47cf6, type: 3}
+  m_PrefabInstance: {fileID: 8504180353298188320}
+  m_PrefabAsset: {fileID: 0}
+--- !u!1001 &8579099918100228951
+PrefabInstance:
+  m_ObjectHideFlags: 0
+  serializedVersion: 2
+  m_Modification:
+    serializedVersion: 3
+    m_TransformParent: {fileID: 5764949585343745115}
+    m_Modifications:
+    - target: {fileID: -8679921383154817045, guid: de23e781985b0b74cb81ab5816e47cf6, type: 3}
+      propertyPath: m_LocalPosition.x
+      value: -1.1407509
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: de23e781985b0b74cb81ab5816e47cf6, type: 3}
+      propertyPath: m_LocalPosition.y
+      value: 0.089999974
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: de23e781985b0b74cb81ab5816e47cf6, type: 3}
+      propertyPath: m_LocalPosition.z
+      value: -0.25957012
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: de23e781985b0b74cb81ab5816e47cf6, type: 3}
+      propertyPath: m_LocalRotation.w
+      value: 0.7071067
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: de23e781985b0b74cb81ab5816e47cf6, type: 3}
+      propertyPath: m_LocalRotation.x
+      value: -0.7071068
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: de23e781985b0b74cb81ab5816e47cf6, type: 3}
+      propertyPath: m_LocalRotation.y
+      value: -0
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: de23e781985b0b74cb81ab5816e47cf6, type: 3}
+      propertyPath: m_LocalRotation.z
+      value: -0
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: de23e781985b0b74cb81ab5816e47cf6, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: de23e781985b0b74cb81ab5816e47cf6, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: de23e781985b0b74cb81ab5816e47cf6, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 919132149155446097, guid: de23e781985b0b74cb81ab5816e47cf6, type: 3}
+      propertyPath: m_Name
+      value: Wheat Crop (1)
+      objectReference: {fileID: 0}
+    m_RemovedComponents: []
+    m_RemovedGameObjects: []
+    m_AddedGameObjects: []
+    m_AddedComponents: []
+  m_SourcePrefab: {fileID: 100100000, guid: de23e781985b0b74cb81ab5816e47cf6, type: 3}
+--- !u!4 &8108076466950835388 stripped
+Transform:
+  m_CorrespondingSourceObject: {fileID: -8679921383154817045, guid: de23e781985b0b74cb81ab5816e47cf6, type: 3}
+  m_PrefabInstance: {fileID: 8579099918100228951}
+  m_PrefabAsset: {fileID: 0}
+--- !u!1001 &8809578590338594450
+PrefabInstance:
+  m_ObjectHideFlags: 0
+  serializedVersion: 2
+  m_Modification:
+    serializedVersion: 3
+    m_TransformParent: {fileID: 2844265715423395826}
+    m_Modifications:
+    - target: {fileID: -8679921383154817045, guid: de23e781985b0b74cb81ab5816e47cf6, type: 3}
+      propertyPath: m_LocalPosition.x
+      value: -1.1407509
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: de23e781985b0b74cb81ab5816e47cf6, type: 3}
+      propertyPath: m_LocalPosition.y
+      value: 0.089999974
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: de23e781985b0b74cb81ab5816e47cf6, type: 3}
+      propertyPath: m_LocalPosition.z
+      value: 0.14342976
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: de23e781985b0b74cb81ab5816e47cf6, type: 3}
+      propertyPath: m_LocalRotation.w
+      value: 0.7071067
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: de23e781985b0b74cb81ab5816e47cf6, type: 3}
+      propertyPath: m_LocalRotation.x
+      value: -0.7071068
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: de23e781985b0b74cb81ab5816e47cf6, type: 3}
+      propertyPath: m_LocalRotation.y
+      value: -0
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: de23e781985b0b74cb81ab5816e47cf6, type: 3}
+      propertyPath: m_LocalRotation.z
+      value: -0
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: de23e781985b0b74cb81ab5816e47cf6, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: de23e781985b0b74cb81ab5816e47cf6, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: de23e781985b0b74cb81ab5816e47cf6, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 919132149155446097, guid: de23e781985b0b74cb81ab5816e47cf6, type: 3}
+      propertyPath: m_Name
+      value: Wheat Crop (2)
+      objectReference: {fileID: 0}
+    m_RemovedComponents: []
+    m_RemovedGameObjects: []
+    m_AddedGameObjects: []
+    m_AddedComponents: []
+  m_SourcePrefab: {fileID: 100100000, guid: de23e781985b0b74cb81ab5816e47cf6, type: 3}
+--- !u!4 &9064427121219850617 stripped
+Transform:
+  m_CorrespondingSourceObject: {fileID: -8679921383154817045, guid: de23e781985b0b74cb81ab5816e47cf6, type: 3}
+  m_PrefabInstance: {fileID: 8809578590338594450}
+  m_PrefabAsset: {fileID: 0}
+--- !u!1001 &8996686187921379068
+PrefabInstance:
+  m_ObjectHideFlags: 0
+  serializedVersion: 2
+  m_Modification:
+    serializedVersion: 3
+    m_TransformParent: {fileID: 788173547546805838}
+    m_Modifications:
+    - target: {fileID: -8679921383154817045, guid: de23e781985b0b74cb81ab5816e47cf6, type: 3}
+      propertyPath: m_LocalPosition.x
+      value: -1.1407509
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: de23e781985b0b74cb81ab5816e47cf6, type: 3}
+      propertyPath: m_LocalPosition.y
+      value: 0.089999974
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: de23e781985b0b74cb81ab5816e47cf6, type: 3}
+      propertyPath: m_LocalPosition.z
+      value: 0.76943016
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: de23e781985b0b74cb81ab5816e47cf6, type: 3}
+      propertyPath: m_LocalRotation.w
+      value: 0.7071067
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: de23e781985b0b74cb81ab5816e47cf6, type: 3}
+      propertyPath: m_LocalRotation.x
+      value: -0.7071068
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: de23e781985b0b74cb81ab5816e47cf6, type: 3}
+      propertyPath: m_LocalRotation.y
+      value: -0
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: de23e781985b0b74cb81ab5816e47cf6, type: 3}
+      propertyPath: m_LocalRotation.z
+      value: -0
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: de23e781985b0b74cb81ab5816e47cf6, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: de23e781985b0b74cb81ab5816e47cf6, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: de23e781985b0b74cb81ab5816e47cf6, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 919132149155446097, guid: de23e781985b0b74cb81ab5816e47cf6, type: 3}
+      propertyPath: m_Name
+      value: Wheat Crop (4)
+      objectReference: {fileID: 0}
+    m_RemovedComponents: []
+    m_RemovedGameObjects: []
+    m_AddedGameObjects: []
+    m_AddedComponents: []
+  m_SourcePrefab: {fileID: 100100000, guid: de23e781985b0b74cb81ab5816e47cf6, type: 3}
+--- !u!4 &8885636246769690903 stripped
+Transform:
+  m_CorrespondingSourceObject: {fileID: -8679921383154817045, guid: de23e781985b0b74cb81ab5816e47cf6, type: 3}
+  m_PrefabInstance: {fileID: 8996686187921379068}
+  m_PrefabAsset: {fileID: 0}
+--- !u!1001 &9103830680976570455
+PrefabInstance:
+  m_ObjectHideFlags: 0
+  serializedVersion: 2
+  m_Modification:
+    serializedVersion: 3
+    m_TransformParent: {fileID: 1908452736626370715}
+    m_Modifications:
+    - target: {fileID: -8679921383154817045, guid: de23e781985b0b74cb81ab5816e47cf6, type: 3}
+      propertyPath: m_LocalPosition.x
+      value: -1.1407509
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: de23e781985b0b74cb81ab5816e47cf6, type: 3}
+      propertyPath: m_LocalPosition.y
+      value: 0.089999974
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: de23e781985b0b74cb81ab5816e47cf6, type: 3}
+      propertyPath: m_LocalPosition.z
+      value: -0.25957012
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: de23e781985b0b74cb81ab5816e47cf6, type: 3}
+      propertyPath: m_LocalRotation.w
+      value: 0.7071067
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: de23e781985b0b74cb81ab5816e47cf6, type: 3}
+      propertyPath: m_LocalRotation.x
+      value: -0.7071068
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: de23e781985b0b74cb81ab5816e47cf6, type: 3}
+      propertyPath: m_LocalRotation.y
+      value: -0
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: de23e781985b0b74cb81ab5816e47cf6, type: 3}
+      propertyPath: m_LocalRotation.z
+      value: -0
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: de23e781985b0b74cb81ab5816e47cf6, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: de23e781985b0b74cb81ab5816e47cf6, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: de23e781985b0b74cb81ab5816e47cf6, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 919132149155446097, guid: de23e781985b0b74cb81ab5816e47cf6, type: 3}
+      propertyPath: m_Name
+      value: Wheat Crop (1)
+      objectReference: {fileID: 0}
+    m_RemovedComponents: []
+    m_RemovedGameObjects: []
+    m_AddedGameObjects: []
+    m_AddedComponents: []
+  m_SourcePrefab: {fileID: 100100000, guid: de23e781985b0b74cb81ab5816e47cf6, type: 3}
+--- !u!4 &8781443920968310716 stripped
+Transform:
+  m_CorrespondingSourceObject: {fileID: -8679921383154817045, guid: de23e781985b0b74cb81ab5816e47cf6, type: 3}
+  m_PrefabInstance: {fileID: 9103830680976570455}
+  m_PrefabAsset: {fileID: 0}
