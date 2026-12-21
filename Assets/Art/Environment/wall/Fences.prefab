@@ -1,0 +1,348 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!1 &3599065743845021226
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 4402614870692318428}
+  m_Layer: 0
+  m_Name: Fences
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &4402614870692318428
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 3599065743845021226}
+  serializedVersion: 2
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: 27.50156, y: 0.5, z: -10.56}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children:
+  - {fileID: 8323253329418163911}
+  - {fileID: 6185898610292642102}
+  - {fileID: 5350644413093028396}
+  - {fileID: 1363144669982742243}
+  - {fileID: 871870355216721577}
+  m_Father: {fileID: 0}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!1001 &834071973781799234
+PrefabInstance:
+  m_ObjectHideFlags: 0
+  serializedVersion: 2
+  m_Modification:
+    serializedVersion: 3
+    m_TransformParent: {fileID: 4402614870692318428}
+    m_Modifications:
+    - target: {fileID: -8679921383154817045, guid: 552ab432c384fa8439e5617ece648660, type: 3}
+      propertyPath: m_LocalPosition.x
+      value: 13.99844
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: 552ab432c384fa8439e5617ece648660, type: 3}
+      propertyPath: m_LocalPosition.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: 552ab432c384fa8439e5617ece648660, type: 3}
+      propertyPath: m_LocalPosition.z
+      value: 11.50303
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: 552ab432c384fa8439e5617ece648660, type: 3}
+      propertyPath: m_LocalRotation.w
+      value: 0.7071067
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: 552ab432c384fa8439e5617ece648660, type: 3}
+      propertyPath: m_LocalRotation.x
+      value: -0.7071068
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: 552ab432c384fa8439e5617ece648660, type: 3}
+      propertyPath: m_LocalRotation.y
+      value: -0
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: 552ab432c384fa8439e5617ece648660, type: 3}
+      propertyPath: m_LocalRotation.z
+      value: -0
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: 552ab432c384fa8439e5617ece648660, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: 552ab432c384fa8439e5617ece648660, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: 552ab432c384fa8439e5617ece648660, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 919132149155446097, guid: 552ab432c384fa8439e5617ece648660, type: 3}
+      propertyPath: m_Name
+      value: Wooden Fence Straight (5)
+      objectReference: {fileID: 0}
+    m_RemovedComponents: []
+    m_RemovedGameObjects: []
+    m_AddedGameObjects: []
+    m_AddedComponents: []
+  m_SourcePrefab: {fileID: 100100000, guid: 552ab432c384fa8439e5617ece648660, type: 3}
+--- !u!4 &871870355216721577 stripped
+Transform:
+  m_CorrespondingSourceObject: {fileID: -8679921383154817045, guid: 552ab432c384fa8439e5617ece648660, type: 3}
+  m_PrefabInstance: {fileID: 834071973781799234}
+  m_PrefabAsset: {fileID: 0}
+--- !u!1001 &1540342843069214984
+PrefabInstance:
+  m_ObjectHideFlags: 0
+  serializedVersion: 2
+  m_Modification:
+    serializedVersion: 3
+    m_TransformParent: {fileID: 4402614870692318428}
+    m_Modifications:
+    - target: {fileID: -8679921383154817045, guid: 552ab432c384fa8439e5617ece648660, type: 3}
+      propertyPath: m_LocalPosition.x
+      value: 12.24844
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: 552ab432c384fa8439e5617ece648660, type: 3}
+      propertyPath: m_LocalPosition.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: 552ab432c384fa8439e5617ece648660, type: 3}
+      propertyPath: m_LocalPosition.z
+      value: 11.50303
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: 552ab432c384fa8439e5617ece648660, type: 3}
+      propertyPath: m_LocalRotation.w
+      value: 0.7071067
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: 552ab432c384fa8439e5617ece648660, type: 3}
+      propertyPath: m_LocalRotation.x
+      value: -0.7071068
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: 552ab432c384fa8439e5617ece648660, type: 3}
+      propertyPath: m_LocalRotation.y
+      value: -0
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: 552ab432c384fa8439e5617ece648660, type: 3}
+      propertyPath: m_LocalRotation.z
+      value: -0
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: 552ab432c384fa8439e5617ece648660, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: 552ab432c384fa8439e5617ece648660, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: 552ab432c384fa8439e5617ece648660, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 919132149155446097, guid: 552ab432c384fa8439e5617ece648660, type: 3}
+      propertyPath: m_Name
+      value: Wooden Fence Straight (4)
+      objectReference: {fileID: 0}
+    m_RemovedComponents: []
+    m_RemovedGameObjects: []
+    m_AddedGameObjects: []
+    m_AddedComponents: []
+  m_SourcePrefab: {fileID: 100100000, guid: 552ab432c384fa8439e5617ece648660, type: 3}
+--- !u!4 &1363144669982742243 stripped
+Transform:
+  m_CorrespondingSourceObject: {fileID: -8679921383154817045, guid: 552ab432c384fa8439e5617ece648660, type: 3}
+  m_PrefabInstance: {fileID: 1540342843069214984}
+  m_PrefabAsset: {fileID: 0}
+--- !u!1001 &5605846581697562055
+PrefabInstance:
+  m_ObjectHideFlags: 0
+  serializedVersion: 2
+  m_Modification:
+    serializedVersion: 3
+    m_TransformParent: {fileID: 4402614870692318428}
+    m_Modifications:
+    - target: {fileID: -8679921383154817045, guid: 552ab432c384fa8439e5617ece648660, type: 3}
+      propertyPath: m_LocalPosition.x
+      value: 10.74844
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: 552ab432c384fa8439e5617ece648660, type: 3}
+      propertyPath: m_LocalPosition.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: 552ab432c384fa8439e5617ece648660, type: 3}
+      propertyPath: m_LocalPosition.z
+      value: 11.50303
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: 552ab432c384fa8439e5617ece648660, type: 3}
+      propertyPath: m_LocalRotation.w
+      value: 0.7071067
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: 552ab432c384fa8439e5617ece648660, type: 3}
+      propertyPath: m_LocalRotation.x
+      value: -0.7071068
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: 552ab432c384fa8439e5617ece648660, type: 3}
+      propertyPath: m_LocalRotation.y
+      value: -0
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: 552ab432c384fa8439e5617ece648660, type: 3}
+      propertyPath: m_LocalRotation.z
+      value: -0
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: 552ab432c384fa8439e5617ece648660, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: 552ab432c384fa8439e5617ece648660, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: 552ab432c384fa8439e5617ece648660, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 919132149155446097, guid: 552ab432c384fa8439e5617ece648660, type: 3}
+      propertyPath: m_Name
+      value: Wooden Fence Straight (3)
+      objectReference: {fileID: 0}
+    m_RemovedComponents: []
+    m_RemovedGameObjects: []
+    m_AddedGameObjects: []
+    m_AddedComponents: []
+  m_SourcePrefab: {fileID: 100100000, guid: 552ab432c384fa8439e5617ece648660, type: 3}
+--- !u!4 &5350644413093028396 stripped
+Transform:
+  m_CorrespondingSourceObject: {fileID: -8679921383154817045, guid: 552ab432c384fa8439e5617ece648660, type: 3}
+  m_PrefabInstance: {fileID: 5605846581697562055}
+  m_PrefabAsset: {fileID: 0}
+--- !u!1001 &5931807501009696477
+PrefabInstance:
+  m_ObjectHideFlags: 0
+  serializedVersion: 2
+  m_Modification:
+    serializedVersion: 3
+    m_TransformParent: {fileID: 4402614870692318428}
+    m_Modifications:
+    - target: {fileID: -8679921383154817045, guid: 552ab432c384fa8439e5617ece648660, type: 3}
+      propertyPath: m_LocalPosition.x
+      value: 8.99844
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: 552ab432c384fa8439e5617ece648660, type: 3}
+      propertyPath: m_LocalPosition.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: 552ab432c384fa8439e5617ece648660, type: 3}
+      propertyPath: m_LocalPosition.z
+      value: 11.50303
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: 552ab432c384fa8439e5617ece648660, type: 3}
+      propertyPath: m_LocalRotation.w
+      value: 0.7071067
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: 552ab432c384fa8439e5617ece648660, type: 3}
+      propertyPath: m_LocalRotation.x
+      value: -0.7071068
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: 552ab432c384fa8439e5617ece648660, type: 3}
+      propertyPath: m_LocalRotation.y
+      value: -0
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: 552ab432c384fa8439e5617ece648660, type: 3}
+      propertyPath: m_LocalRotation.z
+      value: -0
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: 552ab432c384fa8439e5617ece648660, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: 552ab432c384fa8439e5617ece648660, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: 552ab432c384fa8439e5617ece648660, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 919132149155446097, guid: 552ab432c384fa8439e5617ece648660, type: 3}
+      propertyPath: m_Name
+      value: Wooden Fence Straight (2)
+      objectReference: {fileID: 0}
+    m_RemovedComponents: []
+    m_RemovedGameObjects: []
+    m_AddedGameObjects: []
+    m_AddedComponents: []
+  m_SourcePrefab: {fileID: 100100000, guid: 552ab432c384fa8439e5617ece648660, type: 3}
+--- !u!4 &6185898610292642102 stripped
+Transform:
+  m_CorrespondingSourceObject: {fileID: -8679921383154817045, guid: 552ab432c384fa8439e5617ece648660, type: 3}
+  m_PrefabInstance: {fileID: 5931807501009696477}
+  m_PrefabAsset: {fileID: 0}
+--- !u!1001 &8361103890664649004
+PrefabInstance:
+  m_ObjectHideFlags: 0
+  serializedVersion: 2
+  m_Modification:
+    serializedVersion: 3
+    m_TransformParent: {fileID: 4402614870692318428}
+    m_Modifications:
+    - target: {fileID: -8679921383154817045, guid: 552ab432c384fa8439e5617ece648660, type: 3}
+      propertyPath: m_LocalPosition.x
+      value: 7.49844
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: 552ab432c384fa8439e5617ece648660, type: 3}
+      propertyPath: m_LocalPosition.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: 552ab432c384fa8439e5617ece648660, type: 3}
+      propertyPath: m_LocalPosition.z
+      value: 11.50303
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: 552ab432c384fa8439e5617ece648660, type: 3}
+      propertyPath: m_LocalRotation.w
+      value: 0.7071067
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: 552ab432c384fa8439e5617ece648660, type: 3}
+      propertyPath: m_LocalRotation.x
+      value: -0.7071068
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: 552ab432c384fa8439e5617ece648660, type: 3}
+      propertyPath: m_LocalRotation.y
+      value: -0
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: 552ab432c384fa8439e5617ece648660, type: 3}
+      propertyPath: m_LocalRotation.z
+      value: -0
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: 552ab432c384fa8439e5617ece648660, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: 552ab432c384fa8439e5617ece648660, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: 552ab432c384fa8439e5617ece648660, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 919132149155446097, guid: 552ab432c384fa8439e5617ece648660, type: 3}
+      propertyPath: m_Name
+      value: Wooden Fence Straight (1)
+      objectReference: {fileID: 0}
+    m_RemovedComponents: []
+    m_RemovedGameObjects: []
+    m_AddedGameObjects: []
+    m_AddedComponents: []
+  m_SourcePrefab: {fileID: 100100000, guid: 552ab432c384fa8439e5617ece648660, type: 3}
+--- !u!4 &8323253329418163911 stripped
+Transform:
+  m_CorrespondingSourceObject: {fileID: -8679921383154817045, guid: 552ab432c384fa8439e5617ece648660, type: 3}
+  m_PrefabInstance: {fileID: 8361103890664649004}
+  m_PrefabAsset: {fileID: 0}
