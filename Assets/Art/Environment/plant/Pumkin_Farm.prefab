@@ -1,0 +1,1608 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!1 &2819464728081708239
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 5537058965651189429}
+  m_Layer: 0
+  m_Name: Pumkin_Farm
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &5537058965651189429
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 2819464728081708239}
+  serializedVersion: 2
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: -22.75484, y: 0.5, z: -40.95713}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children:
+  - {fileID: 3689855940704568282}
+  - {fileID: 5281623928062452263}
+  - {fileID: 420008924565146212}
+  - {fileID: 4446618388755725669}
+  - {fileID: 471309882498041083}
+  - {fileID: 8580237456108495520}
+  - {fileID: 7299422075670849737}
+  - {fileID: 7736220772181611415}
+  - {fileID: 9008580875730215785}
+  - {fileID: 1166165921995471152}
+  - {fileID: 5227077763712996328}
+  - {fileID: 7240250035931947577}
+  - {fileID: 2698668020761986850}
+  - {fileID: 6025698301336890686}
+  - {fileID: 7273589874044961772}
+  - {fileID: 604895613148401414}
+  - {fileID: 4254670437437205605}
+  - {fileID: 8108653056640644452}
+  - {fileID: 1926367117643931626}
+  - {fileID: 864985199173530742}
+  - {fileID: 4848989824940515633}
+  - {fileID: 3236418941490017661}
+  - {fileID: 8591672950376111307}
+  - {fileID: 5637840904971089210}
+  - {fileID: 4200145103162355650}
+  m_Father: {fileID: 0}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!1001 &72291421516735248
+PrefabInstance:
+  m_ObjectHideFlags: 0
+  serializedVersion: 2
+  m_Modification:
+    serializedVersion: 3
+    m_TransformParent: {fileID: 5537058965651189429}
+    m_Modifications:
+    - target: {fileID: -8679921383154817045, guid: bfb5e2a92ca3e064dbe78d40dad6d502, type: 3}
+      propertyPath: m_LocalPosition.x
+      value: 0.58283997
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: bfb5e2a92ca3e064dbe78d40dad6d502, type: 3}
+      propertyPath: m_LocalPosition.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: bfb5e2a92ca3e064dbe78d40dad6d502, type: 3}
+      propertyPath: m_LocalPosition.z
+      value: 2.0171318
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: bfb5e2a92ca3e064dbe78d40dad6d502, type: 3}
+      propertyPath: m_LocalRotation.w
+      value: 0.7071067
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: bfb5e2a92ca3e064dbe78d40dad6d502, type: 3}
+      propertyPath: m_LocalRotation.x
+      value: -0.7071068
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: bfb5e2a92ca3e064dbe78d40dad6d502, type: 3}
+      propertyPath: m_LocalRotation.y
+      value: -0
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: bfb5e2a92ca3e064dbe78d40dad6d502, type: 3}
+      propertyPath: m_LocalRotation.z
+      value: -0
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: bfb5e2a92ca3e064dbe78d40dad6d502, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: bfb5e2a92ca3e064dbe78d40dad6d502, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: bfb5e2a92ca3e064dbe78d40dad6d502, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 919132149155446097, guid: bfb5e2a92ca3e064dbe78d40dad6d502, type: 3}
+      propertyPath: m_Name
+      value: Pumpkin Plant (20)
+      objectReference: {fileID: 0}
+    m_RemovedComponents: []
+    m_RemovedGameObjects: []
+    m_AddedGameObjects: []
+    m_AddedComponents: []
+  m_SourcePrefab: {fileID: 100100000, guid: bfb5e2a92ca3e064dbe78d40dad6d502, type: 3}
+--- !u!4 &471309882498041083 stripped
+Transform:
+  m_CorrespondingSourceObject: {fileID: -8679921383154817045, guid: bfb5e2a92ca3e064dbe78d40dad6d502, type: 3}
+  m_PrefabInstance: {fileID: 72291421516735248}
+  m_PrefabAsset: {fileID: 0}
+--- !u!1001 &170735022814162319
+PrefabInstance:
+  m_ObjectHideFlags: 0
+  serializedVersion: 2
+  m_Modification:
+    serializedVersion: 3
+    m_TransformParent: {fileID: 5537058965651189429}
+    m_Modifications:
+    - target: {fileID: -8679921383154817045, guid: bfb5e2a92ca3e064dbe78d40dad6d502, type: 3}
+      propertyPath: m_LocalPosition.x
+      value: -1.3331585
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: bfb5e2a92ca3e064dbe78d40dad6d502, type: 3}
+      propertyPath: m_LocalPosition.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: bfb5e2a92ca3e064dbe78d40dad6d502, type: 3}
+      propertyPath: m_LocalPosition.z
+      value: 2.0171318
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: bfb5e2a92ca3e064dbe78d40dad6d502, type: 3}
+      propertyPath: m_LocalRotation.w
+      value: 0.7071067
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: bfb5e2a92ca3e064dbe78d40dad6d502, type: 3}
+      propertyPath: m_LocalRotation.x
+      value: -0.7071068
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: bfb5e2a92ca3e064dbe78d40dad6d502, type: 3}
+      propertyPath: m_LocalRotation.y
+      value: -0
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: bfb5e2a92ca3e064dbe78d40dad6d502, type: 3}
+      propertyPath: m_LocalRotation.z
+      value: -0
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: bfb5e2a92ca3e064dbe78d40dad6d502, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: bfb5e2a92ca3e064dbe78d40dad6d502, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: bfb5e2a92ca3e064dbe78d40dad6d502, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 919132149155446097, guid: bfb5e2a92ca3e064dbe78d40dad6d502, type: 3}
+      propertyPath: m_Name
+      value: Pumpkin Plant (10)
+      objectReference: {fileID: 0}
+    m_RemovedComponents: []
+    m_RemovedGameObjects: []
+    m_AddedGameObjects: []
+    m_AddedComponents: []
+  m_SourcePrefab: {fileID: 100100000, guid: bfb5e2a92ca3e064dbe78d40dad6d502, type: 3}
+--- !u!4 &420008924565146212 stripped
+Transform:
+  m_CorrespondingSourceObject: {fileID: -8679921383154817045, guid: bfb5e2a92ca3e064dbe78d40dad6d502, type: 3}
+  m_PrefabInstance: {fileID: 170735022814162319}
+  m_PrefabAsset: {fileID: 0}
+--- !u!1001 &831954311428182941
+PrefabInstance:
+  m_ObjectHideFlags: 0
+  serializedVersion: 2
+  m_Modification:
+    serializedVersion: 3
+    m_TransformParent: {fileID: 5537058965651189429}
+    m_Modifications:
+    - target: {fileID: -8679921383154817045, guid: bfb5e2a92ca3e064dbe78d40dad6d502, type: 3}
+      propertyPath: m_LocalPosition.x
+      value: 0.58283997
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: bfb5e2a92ca3e064dbe78d40dad6d502, type: 3}
+      propertyPath: m_LocalPosition.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: bfb5e2a92ca3e064dbe78d40dad6d502, type: 3}
+      propertyPath: m_LocalPosition.z
+      value: 3.3471298
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: bfb5e2a92ca3e064dbe78d40dad6d502, type: 3}
+      propertyPath: m_LocalRotation.w
+      value: 0.7071067
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: bfb5e2a92ca3e064dbe78d40dad6d502, type: 3}
+      propertyPath: m_LocalRotation.x
+      value: -0.7071068
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: bfb5e2a92ca3e064dbe78d40dad6d502, type: 3}
+      propertyPath: m_LocalRotation.y
+      value: -0
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: bfb5e2a92ca3e064dbe78d40dad6d502, type: 3}
+      propertyPath: m_LocalRotation.z
+      value: -0
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: bfb5e2a92ca3e064dbe78d40dad6d502, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: bfb5e2a92ca3e064dbe78d40dad6d502, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: bfb5e2a92ca3e064dbe78d40dad6d502, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 919132149155446097, guid: bfb5e2a92ca3e064dbe78d40dad6d502, type: 3}
+      propertyPath: m_Name
+      value: Pumpkin Plant (23)
+      objectReference: {fileID: 0}
+    m_RemovedComponents: []
+    m_RemovedGameObjects: []
+    m_AddedGameObjects: []
+    m_AddedComponents: []
+  m_SourcePrefab: {fileID: 100100000, guid: bfb5e2a92ca3e064dbe78d40dad6d502, type: 3}
+--- !u!4 &864985199173530742 stripped
+Transform:
+  m_CorrespondingSourceObject: {fileID: -8679921383154817045, guid: bfb5e2a92ca3e064dbe78d40dad6d502, type: 3}
+  m_PrefabInstance: {fileID: 831954311428182941}
+  m_PrefabAsset: {fileID: 0}
+--- !u!1001 &1148343308064024813
+PrefabInstance:
+  m_ObjectHideFlags: 0
+  serializedVersion: 2
+  m_Modification:
+    serializedVersion: 3
+    m_TransformParent: {fileID: 5537058965651189429}
+    m_Modifications:
+    - target: {fileID: -8679921383154817045, guid: bfb5e2a92ca3e064dbe78d40dad6d502, type: 3}
+      propertyPath: m_LocalPosition.x
+      value: -3.2037773
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: bfb5e2a92ca3e064dbe78d40dad6d502, type: 3}
+      propertyPath: m_LocalPosition.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: bfb5e2a92ca3e064dbe78d40dad6d502, type: 3}
+      propertyPath: m_LocalPosition.z
+      value: 3.3471298
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: bfb5e2a92ca3e064dbe78d40dad6d502, type: 3}
+      propertyPath: m_LocalRotation.w
+      value: 0.7071067
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: bfb5e2a92ca3e064dbe78d40dad6d502, type: 3}
+      propertyPath: m_LocalRotation.x
+      value: -0.7071068
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: bfb5e2a92ca3e064dbe78d40dad6d502, type: 3}
+      propertyPath: m_LocalRotation.y
+      value: -0
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: bfb5e2a92ca3e064dbe78d40dad6d502, type: 3}
+      propertyPath: m_LocalRotation.z
+      value: -0
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: bfb5e2a92ca3e064dbe78d40dad6d502, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: bfb5e2a92ca3e064dbe78d40dad6d502, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: bfb5e2a92ca3e064dbe78d40dad6d502, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 919132149155446097, guid: bfb5e2a92ca3e064dbe78d40dad6d502, type: 3}
+      propertyPath: m_Name
+      value: Pumpkin Plant (3)
+      objectReference: {fileID: 0}
+    m_RemovedComponents: []
+    m_RemovedGameObjects: []
+    m_AddedGameObjects: []
+    m_AddedComponents: []
+  m_SourcePrefab: {fileID: 100100000, guid: bfb5e2a92ca3e064dbe78d40dad6d502, type: 3}
+--- !u!4 &604895613148401414 stripped
+Transform:
+  m_CorrespondingSourceObject: {fileID: -8679921383154817045, guid: bfb5e2a92ca3e064dbe78d40dad6d502, type: 3}
+  m_PrefabInstance: {fileID: 1148343308064024813}
+  m_PrefabAsset: {fileID: 0}
+--- !u!1001 &1703966802012921563
+PrefabInstance:
+  m_ObjectHideFlags: 0
+  serializedVersion: 2
+  m_Modification:
+    serializedVersion: 3
+    m_TransformParent: {fileID: 5537058965651189429}
+    m_Modifications:
+    - target: {fileID: -8679921383154817045, guid: bfb5e2a92ca3e064dbe78d40dad6d502, type: 3}
+      propertyPath: m_LocalPosition.x
+      value: 0.58283997
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: bfb5e2a92ca3e064dbe78d40dad6d502, type: 3}
+      propertyPath: m_LocalPosition.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: bfb5e2a92ca3e064dbe78d40dad6d502, type: 3}
+      propertyPath: m_LocalPosition.z
+      value: 2.475132
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: bfb5e2a92ca3e064dbe78d40dad6d502, type: 3}
+      propertyPath: m_LocalRotation.w
+      value: 0.7071067
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: bfb5e2a92ca3e064dbe78d40dad6d502, type: 3}
+      propertyPath: m_LocalRotation.x
+      value: -0.7071068
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: bfb5e2a92ca3e064dbe78d40dad6d502, type: 3}
+      propertyPath: m_LocalRotation.y
+      value: -0
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: bfb5e2a92ca3e064dbe78d40dad6d502, type: 3}
+      propertyPath: m_LocalRotation.z
+      value: -0
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: bfb5e2a92ca3e064dbe78d40dad6d502, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: bfb5e2a92ca3e064dbe78d40dad6d502, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: bfb5e2a92ca3e064dbe78d40dad6d502, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 919132149155446097, guid: bfb5e2a92ca3e064dbe78d40dad6d502, type: 3}
+      propertyPath: m_Name
+      value: Pumpkin Plant (21)
+      objectReference: {fileID: 0}
+    m_RemovedComponents: []
+    m_RemovedGameObjects: []
+    m_AddedGameObjects: []
+    m_AddedComponents: []
+  m_SourcePrefab: {fileID: 100100000, guid: bfb5e2a92ca3e064dbe78d40dad6d502, type: 3}
+--- !u!4 &1166165921995471152 stripped
+Transform:
+  m_CorrespondingSourceObject: {fileID: -8679921383154817045, guid: bfb5e2a92ca3e064dbe78d40dad6d502, type: 3}
+  m_PrefabInstance: {fileID: 1703966802012921563}
+  m_PrefabAsset: {fileID: 0}
+--- !u!1001 &2103583252162131969
+PrefabInstance:
+  m_ObjectHideFlags: 0
+  serializedVersion: 2
+  m_Modification:
+    serializedVersion: 3
+    m_TransformParent: {fileID: 5537058965651189429}
+    m_Modifications:
+    - target: {fileID: -8679921383154817045, guid: bfb5e2a92ca3e064dbe78d40dad6d502, type: 3}
+      propertyPath: m_LocalPosition.x
+      value: -0.3921585
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: bfb5e2a92ca3e064dbe78d40dad6d502, type: 3}
+      propertyPath: m_LocalPosition.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: bfb5e2a92ca3e064dbe78d40dad6d502, type: 3}
+      propertyPath: m_LocalPosition.z
+      value: 3.3471298
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: bfb5e2a92ca3e064dbe78d40dad6d502, type: 3}
+      propertyPath: m_LocalRotation.w
+      value: 0.7071067
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: bfb5e2a92ca3e064dbe78d40dad6d502, type: 3}
+      propertyPath: m_LocalRotation.x
+      value: -0.7071068
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: bfb5e2a92ca3e064dbe78d40dad6d502, type: 3}
+      propertyPath: m_LocalRotation.y
+      value: -0
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: bfb5e2a92ca3e064dbe78d40dad6d502, type: 3}
+      propertyPath: m_LocalRotation.z
+      value: -0
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: bfb5e2a92ca3e064dbe78d40dad6d502, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: bfb5e2a92ca3e064dbe78d40dad6d502, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: bfb5e2a92ca3e064dbe78d40dad6d502, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 919132149155446097, guid: bfb5e2a92ca3e064dbe78d40dad6d502, type: 3}
+      propertyPath: m_Name
+      value: Pumpkin Plant (18)
+      objectReference: {fileID: 0}
+    m_RemovedComponents: []
+    m_RemovedGameObjects: []
+    m_AddedGameObjects: []
+    m_AddedComponents: []
+  m_SourcePrefab: {fileID: 100100000, guid: bfb5e2a92ca3e064dbe78d40dad6d502, type: 3}
+--- !u!4 &1926367117643931626 stripped
+Transform:
+  m_CorrespondingSourceObject: {fileID: -8679921383154817045, guid: bfb5e2a92ca3e064dbe78d40dad6d502, type: 3}
+  m_PrefabInstance: {fileID: 2103583252162131969}
+  m_PrefabAsset: {fileID: 0}
+--- !u!1001 &2520081996102033609
+PrefabInstance:
+  m_ObjectHideFlags: 0
+  serializedVersion: 2
+  m_Modification:
+    serializedVersion: 3
+    m_TransformParent: {fileID: 5537058965651189429}
+    m_Modifications:
+    - target: {fileID: -8679921383154817045, guid: bfb5e2a92ca3e064dbe78d40dad6d502, type: 3}
+      propertyPath: m_LocalPosition.x
+      value: -1.3331585
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: bfb5e2a92ca3e064dbe78d40dad6d502, type: 3}
+      propertyPath: m_LocalPosition.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: bfb5e2a92ca3e064dbe78d40dad6d502, type: 3}
+      propertyPath: m_LocalPosition.z
+      value: 2.91613
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: bfb5e2a92ca3e064dbe78d40dad6d502, type: 3}
+      propertyPath: m_LocalRotation.w
+      value: 0.7071067
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: bfb5e2a92ca3e064dbe78d40dad6d502, type: 3}
+      propertyPath: m_LocalRotation.x
+      value: -0.7071068
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: bfb5e2a92ca3e064dbe78d40dad6d502, type: 3}
+      propertyPath: m_LocalRotation.y
+      value: -0
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: bfb5e2a92ca3e064dbe78d40dad6d502, type: 3}
+      propertyPath: m_LocalRotation.z
+      value: -0
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: bfb5e2a92ca3e064dbe78d40dad6d502, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: bfb5e2a92ca3e064dbe78d40dad6d502, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: bfb5e2a92ca3e064dbe78d40dad6d502, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 919132149155446097, guid: bfb5e2a92ca3e064dbe78d40dad6d502, type: 3}
+      propertyPath: m_Name
+      value: Pumpkin Plant (12)
+      objectReference: {fileID: 0}
+    m_RemovedComponents: []
+    m_RemovedGameObjects: []
+    m_AddedGameObjects: []
+    m_AddedComponents: []
+  m_SourcePrefab: {fileID: 100100000, guid: bfb5e2a92ca3e064dbe78d40dad6d502, type: 3}
+--- !u!4 &2698668020761986850 stripped
+Transform:
+  m_CorrespondingSourceObject: {fileID: -8679921383154817045, guid: bfb5e2a92ca3e064dbe78d40dad6d502, type: 3}
+  m_PrefabInstance: {fileID: 2520081996102033609}
+  m_PrefabAsset: {fileID: 0}
+--- !u!1001 &3125683530326528662
+PrefabInstance:
+  m_ObjectHideFlags: 0
+  serializedVersion: 2
+  m_Modification:
+    serializedVersion: 3
+    m_TransformParent: {fileID: 5537058965651189429}
+    m_Modifications:
+    - target: {fileID: -8679921383154817045, guid: bfb5e2a92ca3e064dbe78d40dad6d502, type: 3}
+      propertyPath: m_LocalPosition.x
+      value: -2.2841587
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: bfb5e2a92ca3e064dbe78d40dad6d502, type: 3}
+      propertyPath: m_LocalPosition.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: bfb5e2a92ca3e064dbe78d40dad6d502, type: 3}
+      propertyPath: m_LocalPosition.z
+      value: 3.7681313
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: bfb5e2a92ca3e064dbe78d40dad6d502, type: 3}
+      propertyPath: m_LocalRotation.w
+      value: 0.7071067
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: bfb5e2a92ca3e064dbe78d40dad6d502, type: 3}
+      propertyPath: m_LocalRotation.x
+      value: -0.7071068
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: bfb5e2a92ca3e064dbe78d40dad6d502, type: 3}
+      propertyPath: m_LocalRotation.y
+      value: -0
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: bfb5e2a92ca3e064dbe78d40dad6d502, type: 3}
+      propertyPath: m_LocalRotation.z
+      value: -0
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: bfb5e2a92ca3e064dbe78d40dad6d502, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: bfb5e2a92ca3e064dbe78d40dad6d502, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: bfb5e2a92ca3e064dbe78d40dad6d502, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 919132149155446097, guid: bfb5e2a92ca3e064dbe78d40dad6d502, type: 3}
+      propertyPath: m_Name
+      value: Pumpkin Plant (9)
+      objectReference: {fileID: 0}
+    m_RemovedComponents: []
+    m_RemovedGameObjects: []
+    m_AddedGameObjects: []
+    m_AddedComponents: []
+  m_SourcePrefab: {fileID: 100100000, guid: bfb5e2a92ca3e064dbe78d40dad6d502, type: 3}
+--- !u!4 &3236418941490017661 stripped
+Transform:
+  m_CorrespondingSourceObject: {fileID: -8679921383154817045, guid: bfb5e2a92ca3e064dbe78d40dad6d502, type: 3}
+  m_PrefabInstance: {fileID: 3125683530326528662}
+  m_PrefabAsset: {fileID: 0}
+--- !u!1001 &3800960092463096881
+PrefabInstance:
+  m_ObjectHideFlags: 0
+  serializedVersion: 2
+  m_Modification:
+    serializedVersion: 3
+    m_TransformParent: {fileID: 5537058965651189429}
+    m_Modifications:
+    - target: {fileID: -8679921383154817045, guid: bfb5e2a92ca3e064dbe78d40dad6d502, type: 3}
+      propertyPath: m_LocalPosition.x
+      value: -3.2037773
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: bfb5e2a92ca3e064dbe78d40dad6d502, type: 3}
+      propertyPath: m_LocalPosition.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: bfb5e2a92ca3e064dbe78d40dad6d502, type: 3}
+      propertyPath: m_LocalPosition.z
+      value: 2.0171318
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: bfb5e2a92ca3e064dbe78d40dad6d502, type: 3}
+      propertyPath: m_LocalRotation.w
+      value: 0.7071067
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: bfb5e2a92ca3e064dbe78d40dad6d502, type: 3}
+      propertyPath: m_LocalRotation.x
+      value: -0.7071068
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: bfb5e2a92ca3e064dbe78d40dad6d502, type: 3}
+      propertyPath: m_LocalRotation.y
+      value: -0
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: bfb5e2a92ca3e064dbe78d40dad6d502, type: 3}
+      propertyPath: m_LocalRotation.z
+      value: -0
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: bfb5e2a92ca3e064dbe78d40dad6d502, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: bfb5e2a92ca3e064dbe78d40dad6d502, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: bfb5e2a92ca3e064dbe78d40dad6d502, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 919132149155446097, guid: bfb5e2a92ca3e064dbe78d40dad6d502, type: 3}
+      propertyPath: m_Name
+      value: Pumpkin Plant
+      objectReference: {fileID: 0}
+    m_RemovedComponents: []
+    m_RemovedGameObjects: []
+    m_AddedGameObjects: []
+    m_AddedComponents: []
+  m_SourcePrefab: {fileID: 100100000, guid: bfb5e2a92ca3e064dbe78d40dad6d502, type: 3}
+--- !u!4 &3689855940704568282 stripped
+Transform:
+  m_CorrespondingSourceObject: {fileID: -8679921383154817045, guid: bfb5e2a92ca3e064dbe78d40dad6d502, type: 3}
+  m_PrefabInstance: {fileID: 3800960092463096881}
+  m_PrefabAsset: {fileID: 0}
+--- !u!1001 &4197133442703186574
+PrefabInstance:
+  m_ObjectHideFlags: 0
+  serializedVersion: 2
+  m_Modification:
+    serializedVersion: 3
+    m_TransformParent: {fileID: 5537058965651189429}
+    m_Modifications:
+    - target: {fileID: -8679921383154817045, guid: bfb5e2a92ca3e064dbe78d40dad6d502, type: 3}
+      propertyPath: m_LocalPosition.x
+      value: -0.3921585
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: bfb5e2a92ca3e064dbe78d40dad6d502, type: 3}
+      propertyPath: m_LocalPosition.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: bfb5e2a92ca3e064dbe78d40dad6d502, type: 3}
+      propertyPath: m_LocalPosition.z
+      value: 2.0171318
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: bfb5e2a92ca3e064dbe78d40dad6d502, type: 3}
+      propertyPath: m_LocalRotation.w
+      value: 0.7071067
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: bfb5e2a92ca3e064dbe78d40dad6d502, type: 3}
+      propertyPath: m_LocalRotation.x
+      value: -0.7071068
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: bfb5e2a92ca3e064dbe78d40dad6d502, type: 3}
+      propertyPath: m_LocalRotation.y
+      value: -0
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: bfb5e2a92ca3e064dbe78d40dad6d502, type: 3}
+      propertyPath: m_LocalRotation.z
+      value: -0
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: bfb5e2a92ca3e064dbe78d40dad6d502, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: bfb5e2a92ca3e064dbe78d40dad6d502, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: bfb5e2a92ca3e064dbe78d40dad6d502, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 919132149155446097, guid: bfb5e2a92ca3e064dbe78d40dad6d502, type: 3}
+      propertyPath: m_Name
+      value: Pumpkin Plant (15)
+      objectReference: {fileID: 0}
+    m_RemovedComponents: []
+    m_RemovedGameObjects: []
+    m_AddedGameObjects: []
+    m_AddedComponents: []
+  m_SourcePrefab: {fileID: 100100000, guid: bfb5e2a92ca3e064dbe78d40dad6d502, type: 3}
+--- !u!4 &4446618388755725669 stripped
+Transform:
+  m_CorrespondingSourceObject: {fileID: -8679921383154817045, guid: bfb5e2a92ca3e064dbe78d40dad6d502, type: 3}
+  m_PrefabInstance: {fileID: 4197133442703186574}
+  m_PrefabAsset: {fileID: 0}
+--- !u!1001 &4359793698506115982
+PrefabInstance:
+  m_ObjectHideFlags: 0
+  serializedVersion: 2
+  m_Modification:
+    serializedVersion: 3
+    m_TransformParent: {fileID: 5537058965651189429}
+    m_Modifications:
+    - target: {fileID: -8679921383154817045, guid: bfb5e2a92ca3e064dbe78d40dad6d502, type: 3}
+      propertyPath: m_LocalPosition.x
+      value: -2.2841587
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: bfb5e2a92ca3e064dbe78d40dad6d502, type: 3}
+      propertyPath: m_LocalPosition.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: bfb5e2a92ca3e064dbe78d40dad6d502, type: 3}
+      propertyPath: m_LocalPosition.z
+      value: 3.3471298
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: bfb5e2a92ca3e064dbe78d40dad6d502, type: 3}
+      propertyPath: m_LocalRotation.w
+      value: 0.7071067
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: bfb5e2a92ca3e064dbe78d40dad6d502, type: 3}
+      propertyPath: m_LocalRotation.x
+      value: -0.7071068
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: bfb5e2a92ca3e064dbe78d40dad6d502, type: 3}
+      propertyPath: m_LocalRotation.y
+      value: -0
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: bfb5e2a92ca3e064dbe78d40dad6d502, type: 3}
+      propertyPath: m_LocalRotation.z
+      value: -0
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: bfb5e2a92ca3e064dbe78d40dad6d502, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: bfb5e2a92ca3e064dbe78d40dad6d502, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: bfb5e2a92ca3e064dbe78d40dad6d502, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 919132149155446097, guid: bfb5e2a92ca3e064dbe78d40dad6d502, type: 3}
+      propertyPath: m_Name
+      value: Pumpkin Plant (8)
+      objectReference: {fileID: 0}
+    m_RemovedComponents: []
+    m_RemovedGameObjects: []
+    m_AddedGameObjects: []
+    m_AddedComponents: []
+  m_SourcePrefab: {fileID: 100100000, guid: bfb5e2a92ca3e064dbe78d40dad6d502, type: 3}
+--- !u!4 &4254670437437205605 stripped
+Transform:
+  m_CorrespondingSourceObject: {fileID: -8679921383154817045, guid: bfb5e2a92ca3e064dbe78d40dad6d502, type: 3}
+  m_PrefabInstance: {fileID: 4359793698506115982}
+  m_PrefabAsset: {fileID: 0}
+--- !u!1001 &4450489688266623017
+PrefabInstance:
+  m_ObjectHideFlags: 0
+  serializedVersion: 2
+  m_Modification:
+    serializedVersion: 3
+    m_TransformParent: {fileID: 5537058965651189429}
+    m_Modifications:
+    - target: {fileID: -8679921383154817045, guid: bfb5e2a92ca3e064dbe78d40dad6d502, type: 3}
+      propertyPath: m_LocalPosition.x
+      value: 0.58283997
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: bfb5e2a92ca3e064dbe78d40dad6d502, type: 3}
+      propertyPath: m_LocalPosition.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: bfb5e2a92ca3e064dbe78d40dad6d502, type: 3}
+      propertyPath: m_LocalPosition.z
+      value: 3.7681313
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: bfb5e2a92ca3e064dbe78d40dad6d502, type: 3}
+      propertyPath: m_LocalRotation.w
+      value: 0.7071067
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: bfb5e2a92ca3e064dbe78d40dad6d502, type: 3}
+      propertyPath: m_LocalRotation.x
+      value: -0.7071068
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: bfb5e2a92ca3e064dbe78d40dad6d502, type: 3}
+      propertyPath: m_LocalRotation.y
+      value: -0
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: bfb5e2a92ca3e064dbe78d40dad6d502, type: 3}
+      propertyPath: m_LocalRotation.z
+      value: -0
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: bfb5e2a92ca3e064dbe78d40dad6d502, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: bfb5e2a92ca3e064dbe78d40dad6d502, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: bfb5e2a92ca3e064dbe78d40dad6d502, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 919132149155446097, guid: bfb5e2a92ca3e064dbe78d40dad6d502, type: 3}
+      propertyPath: m_Name
+      value: Pumpkin Plant (24)
+      objectReference: {fileID: 0}
+    m_RemovedComponents: []
+    m_RemovedGameObjects: []
+    m_AddedGameObjects: []
+    m_AddedComponents: []
+  m_SourcePrefab: {fileID: 100100000, guid: bfb5e2a92ca3e064dbe78d40dad6d502, type: 3}
+--- !u!4 &4200145103162355650 stripped
+Transform:
+  m_CorrespondingSourceObject: {fileID: -8679921383154817045, guid: bfb5e2a92ca3e064dbe78d40dad6d502, type: 3}
+  m_PrefabInstance: {fileID: 4450489688266623017}
+  m_PrefabAsset: {fileID: 0}
+--- !u!1001 &4954430127358166746
+PrefabInstance:
+  m_ObjectHideFlags: 0
+  serializedVersion: 2
+  m_Modification:
+    serializedVersion: 3
+    m_TransformParent: {fileID: 5537058965651189429}
+    m_Modifications:
+    - target: {fileID: -8679921383154817045, guid: bfb5e2a92ca3e064dbe78d40dad6d502, type: 3}
+      propertyPath: m_LocalPosition.x
+      value: -3.2037773
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: bfb5e2a92ca3e064dbe78d40dad6d502, type: 3}
+      propertyPath: m_LocalPosition.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: bfb5e2a92ca3e064dbe78d40dad6d502, type: 3}
+      propertyPath: m_LocalPosition.z
+      value: 3.7681313
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: bfb5e2a92ca3e064dbe78d40dad6d502, type: 3}
+      propertyPath: m_LocalRotation.w
+      value: 0.7071067
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: bfb5e2a92ca3e064dbe78d40dad6d502, type: 3}
+      propertyPath: m_LocalRotation.x
+      value: -0.7071068
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: bfb5e2a92ca3e064dbe78d40dad6d502, type: 3}
+      propertyPath: m_LocalRotation.y
+      value: -0
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: bfb5e2a92ca3e064dbe78d40dad6d502, type: 3}
+      propertyPath: m_LocalRotation.z
+      value: -0
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: bfb5e2a92ca3e064dbe78d40dad6d502, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: bfb5e2a92ca3e064dbe78d40dad6d502, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: bfb5e2a92ca3e064dbe78d40dad6d502, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 919132149155446097, guid: bfb5e2a92ca3e064dbe78d40dad6d502, type: 3}
+      propertyPath: m_Name
+      value: Pumpkin Plant (4)
+      objectReference: {fileID: 0}
+    m_RemovedComponents: []
+    m_RemovedGameObjects: []
+    m_AddedGameObjects: []
+    m_AddedComponents: []
+  m_SourcePrefab: {fileID: 100100000, guid: bfb5e2a92ca3e064dbe78d40dad6d502, type: 3}
+--- !u!4 &4848989824940515633 stripped
+Transform:
+  m_CorrespondingSourceObject: {fileID: -8679921383154817045, guid: bfb5e2a92ca3e064dbe78d40dad6d502, type: 3}
+  m_PrefabInstance: {fileID: 4954430127358166746}
+  m_PrefabAsset: {fileID: 0}
+--- !u!1001 &5311744057251893969
+PrefabInstance:
+  m_ObjectHideFlags: 0
+  serializedVersion: 2
+  m_Modification:
+    serializedVersion: 3
+    m_TransformParent: {fileID: 5537058965651189429}
+    m_Modifications:
+    - target: {fileID: -8679921383154817045, guid: bfb5e2a92ca3e064dbe78d40dad6d502, type: 3}
+      propertyPath: m_LocalPosition.x
+      value: -0.3921585
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: bfb5e2a92ca3e064dbe78d40dad6d502, type: 3}
+      propertyPath: m_LocalPosition.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: bfb5e2a92ca3e064dbe78d40dad6d502, type: 3}
+      propertyPath: m_LocalPosition.z
+      value: 3.7681313
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: bfb5e2a92ca3e064dbe78d40dad6d502, type: 3}
+      propertyPath: m_LocalRotation.w
+      value: 0.7071067
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: bfb5e2a92ca3e064dbe78d40dad6d502, type: 3}
+      propertyPath: m_LocalRotation.x
+      value: -0.7071068
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: bfb5e2a92ca3e064dbe78d40dad6d502, type: 3}
+      propertyPath: m_LocalRotation.y
+      value: -0
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: bfb5e2a92ca3e064dbe78d40dad6d502, type: 3}
+      propertyPath: m_LocalRotation.z
+      value: -0
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: bfb5e2a92ca3e064dbe78d40dad6d502, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: bfb5e2a92ca3e064dbe78d40dad6d502, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: bfb5e2a92ca3e064dbe78d40dad6d502, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 919132149155446097, guid: bfb5e2a92ca3e064dbe78d40dad6d502, type: 3}
+      propertyPath: m_Name
+      value: Pumpkin Plant (19)
+      objectReference: {fileID: 0}
+    m_RemovedComponents: []
+    m_RemovedGameObjects: []
+    m_AddedGameObjects: []
+    m_AddedComponents: []
+  m_SourcePrefab: {fileID: 100100000, guid: bfb5e2a92ca3e064dbe78d40dad6d502, type: 3}
+--- !u!4 &5637840904971089210 stripped
+Transform:
+  m_CorrespondingSourceObject: {fileID: -8679921383154817045, guid: bfb5e2a92ca3e064dbe78d40dad6d502, type: 3}
+  m_PrefabInstance: {fileID: 5311744057251893969}
+  m_PrefabAsset: {fileID: 0}
+--- !u!1001 &5676401984960251340
+PrefabInstance:
+  m_ObjectHideFlags: 0
+  serializedVersion: 2
+  m_Modification:
+    serializedVersion: 3
+    m_TransformParent: {fileID: 5537058965651189429}
+    m_Modifications:
+    - target: {fileID: -8679921383154817045, guid: bfb5e2a92ca3e064dbe78d40dad6d502, type: 3}
+      propertyPath: m_LocalPosition.x
+      value: -2.2841587
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: bfb5e2a92ca3e064dbe78d40dad6d502, type: 3}
+      propertyPath: m_LocalPosition.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: bfb5e2a92ca3e064dbe78d40dad6d502, type: 3}
+      propertyPath: m_LocalPosition.z
+      value: 2.0171318
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: bfb5e2a92ca3e064dbe78d40dad6d502, type: 3}
+      propertyPath: m_LocalRotation.w
+      value: 0.7071067
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: bfb5e2a92ca3e064dbe78d40dad6d502, type: 3}
+      propertyPath: m_LocalRotation.x
+      value: -0.7071068
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: bfb5e2a92ca3e064dbe78d40dad6d502, type: 3}
+      propertyPath: m_LocalRotation.y
+      value: -0
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: bfb5e2a92ca3e064dbe78d40dad6d502, type: 3}
+      propertyPath: m_LocalRotation.z
+      value: -0
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: bfb5e2a92ca3e064dbe78d40dad6d502, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: bfb5e2a92ca3e064dbe78d40dad6d502, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: bfb5e2a92ca3e064dbe78d40dad6d502, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 919132149155446097, guid: bfb5e2a92ca3e064dbe78d40dad6d502, type: 3}
+      propertyPath: m_Name
+      value: Pumpkin Plant (5)
+      objectReference: {fileID: 0}
+    m_RemovedComponents: []
+    m_RemovedGameObjects: []
+    m_AddedGameObjects: []
+    m_AddedComponents: []
+  m_SourcePrefab: {fileID: 100100000, guid: bfb5e2a92ca3e064dbe78d40dad6d502, type: 3}
+--- !u!4 &5281623928062452263 stripped
+Transform:
+  m_CorrespondingSourceObject: {fileID: -8679921383154817045, guid: bfb5e2a92ca3e064dbe78d40dad6d502, type: 3}
+  m_PrefabInstance: {fileID: 5676401984960251340}
+  m_PrefabAsset: {fileID: 0}
+--- !u!1001 &5692821462630118403
+PrefabInstance:
+  m_ObjectHideFlags: 0
+  serializedVersion: 2
+  m_Modification:
+    serializedVersion: 3
+    m_TransformParent: {fileID: 5537058965651189429}
+    m_Modifications:
+    - target: {fileID: -8679921383154817045, guid: bfb5e2a92ca3e064dbe78d40dad6d502, type: 3}
+      propertyPath: m_LocalPosition.x
+      value: -3.2037773
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: bfb5e2a92ca3e064dbe78d40dad6d502, type: 3}
+      propertyPath: m_LocalPosition.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: bfb5e2a92ca3e064dbe78d40dad6d502, type: 3}
+      propertyPath: m_LocalPosition.z
+      value: 2.91613
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: bfb5e2a92ca3e064dbe78d40dad6d502, type: 3}
+      propertyPath: m_LocalRotation.w
+      value: 0.7071067
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: bfb5e2a92ca3e064dbe78d40dad6d502, type: 3}
+      propertyPath: m_LocalRotation.x
+      value: -0.7071068
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: bfb5e2a92ca3e064dbe78d40dad6d502, type: 3}
+      propertyPath: m_LocalRotation.y
+      value: -0
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: bfb5e2a92ca3e064dbe78d40dad6d502, type: 3}
+      propertyPath: m_LocalRotation.z
+      value: -0
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: bfb5e2a92ca3e064dbe78d40dad6d502, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: bfb5e2a92ca3e064dbe78d40dad6d502, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: bfb5e2a92ca3e064dbe78d40dad6d502, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 919132149155446097, guid: bfb5e2a92ca3e064dbe78d40dad6d502, type: 3}
+      propertyPath: m_Name
+      value: Pumpkin Plant (2)
+      objectReference: {fileID: 0}
+    m_RemovedComponents: []
+    m_RemovedGameObjects: []
+    m_AddedGameObjects: []
+    m_AddedComponents: []
+  m_SourcePrefab: {fileID: 100100000, guid: bfb5e2a92ca3e064dbe78d40dad6d502, type: 3}
+--- !u!4 &5227077763712996328 stripped
+Transform:
+  m_CorrespondingSourceObject: {fileID: -8679921383154817045, guid: bfb5e2a92ca3e064dbe78d40dad6d502, type: 3}
+  m_PrefabInstance: {fileID: 5692821462630118403}
+  m_PrefabAsset: {fileID: 0}
+--- !u!1001 &6058799247361395413
+PrefabInstance:
+  m_ObjectHideFlags: 0
+  serializedVersion: 2
+  m_Modification:
+    serializedVersion: 3
+    m_TransformParent: {fileID: 5537058965651189429}
+    m_Modifications:
+    - target: {fileID: -8679921383154817045, guid: bfb5e2a92ca3e064dbe78d40dad6d502, type: 3}
+      propertyPath: m_LocalPosition.x
+      value: -0.3921585
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: bfb5e2a92ca3e064dbe78d40dad6d502, type: 3}
+      propertyPath: m_LocalPosition.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: bfb5e2a92ca3e064dbe78d40dad6d502, type: 3}
+      propertyPath: m_LocalPosition.z
+      value: 2.91613
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: bfb5e2a92ca3e064dbe78d40dad6d502, type: 3}
+      propertyPath: m_LocalRotation.w
+      value: 0.7071067
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: bfb5e2a92ca3e064dbe78d40dad6d502, type: 3}
+      propertyPath: m_LocalRotation.x
+      value: -0.7071068
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: bfb5e2a92ca3e064dbe78d40dad6d502, type: 3}
+      propertyPath: m_LocalRotation.y
+      value: -0
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: bfb5e2a92ca3e064dbe78d40dad6d502, type: 3}
+      propertyPath: m_LocalRotation.z
+      value: -0
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: bfb5e2a92ca3e064dbe78d40dad6d502, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: bfb5e2a92ca3e064dbe78d40dad6d502, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: bfb5e2a92ca3e064dbe78d40dad6d502, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 919132149155446097, guid: bfb5e2a92ca3e064dbe78d40dad6d502, type: 3}
+      propertyPath: m_Name
+      value: Pumpkin Plant (17)
+      objectReference: {fileID: 0}
+    m_RemovedComponents: []
+    m_RemovedGameObjects: []
+    m_AddedGameObjects: []
+    m_AddedComponents: []
+  m_SourcePrefab: {fileID: 100100000, guid: bfb5e2a92ca3e064dbe78d40dad6d502, type: 3}
+--- !u!4 &6025698301336890686 stripped
+Transform:
+  m_CorrespondingSourceObject: {fileID: -8679921383154817045, guid: bfb5e2a92ca3e064dbe78d40dad6d502, type: 3}
+  m_PrefabInstance: {fileID: 6058799247361395413}
+  m_PrefabAsset: {fileID: 0}
+--- !u!1001 &7117509067143909154
+PrefabInstance:
+  m_ObjectHideFlags: 0
+  serializedVersion: 2
+  m_Modification:
+    serializedVersion: 3
+    m_TransformParent: {fileID: 5537058965651189429}
+    m_Modifications:
+    - target: {fileID: -8679921383154817045, guid: bfb5e2a92ca3e064dbe78d40dad6d502, type: 3}
+      propertyPath: m_LocalPosition.x
+      value: -2.2841587
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: bfb5e2a92ca3e064dbe78d40dad6d502, type: 3}
+      propertyPath: m_LocalPosition.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: bfb5e2a92ca3e064dbe78d40dad6d502, type: 3}
+      propertyPath: m_LocalPosition.z
+      value: 2.475132
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: bfb5e2a92ca3e064dbe78d40dad6d502, type: 3}
+      propertyPath: m_LocalRotation.w
+      value: 0.7071067
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: bfb5e2a92ca3e064dbe78d40dad6d502, type: 3}
+      propertyPath: m_LocalRotation.x
+      value: -0.7071068
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: bfb5e2a92ca3e064dbe78d40dad6d502, type: 3}
+      propertyPath: m_LocalRotation.y
+      value: -0
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: bfb5e2a92ca3e064dbe78d40dad6d502, type: 3}
+      propertyPath: m_LocalRotation.z
+      value: -0
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: bfb5e2a92ca3e064dbe78d40dad6d502, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: bfb5e2a92ca3e064dbe78d40dad6d502, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: bfb5e2a92ca3e064dbe78d40dad6d502, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 919132149155446097, guid: bfb5e2a92ca3e064dbe78d40dad6d502, type: 3}
+      propertyPath: m_Name
+      value: Pumpkin Plant (6)
+      objectReference: {fileID: 0}
+    m_RemovedComponents: []
+    m_RemovedGameObjects: []
+    m_AddedGameObjects: []
+    m_AddedComponents: []
+  m_SourcePrefab: {fileID: 100100000, guid: bfb5e2a92ca3e064dbe78d40dad6d502, type: 3}
+--- !u!4 &7299422075670849737 stripped
+Transform:
+  m_CorrespondingSourceObject: {fileID: -8679921383154817045, guid: bfb5e2a92ca3e064dbe78d40dad6d502, type: 3}
+  m_PrefabInstance: {fileID: 7117509067143909154}
+  m_PrefabAsset: {fileID: 0}
+--- !u!1001 &7168114365263602695
+PrefabInstance:
+  m_ObjectHideFlags: 0
+  serializedVersion: 2
+  m_Modification:
+    serializedVersion: 3
+    m_TransformParent: {fileID: 5537058965651189429}
+    m_Modifications:
+    - target: {fileID: -8679921383154817045, guid: bfb5e2a92ca3e064dbe78d40dad6d502, type: 3}
+      propertyPath: m_LocalPosition.x
+      value: 0.58283997
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: bfb5e2a92ca3e064dbe78d40dad6d502, type: 3}
+      propertyPath: m_LocalPosition.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: bfb5e2a92ca3e064dbe78d40dad6d502, type: 3}
+      propertyPath: m_LocalPosition.z
+      value: 2.91613
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: bfb5e2a92ca3e064dbe78d40dad6d502, type: 3}
+      propertyPath: m_LocalRotation.w
+      value: 0.7071067
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: bfb5e2a92ca3e064dbe78d40dad6d502, type: 3}
+      propertyPath: m_LocalRotation.x
+      value: -0.7071068
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: bfb5e2a92ca3e064dbe78d40dad6d502, type: 3}
+      propertyPath: m_LocalRotation.y
+      value: -0
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: bfb5e2a92ca3e064dbe78d40dad6d502, type: 3}
+      propertyPath: m_LocalRotation.z
+      value: -0
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: bfb5e2a92ca3e064dbe78d40dad6d502, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: bfb5e2a92ca3e064dbe78d40dad6d502, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: bfb5e2a92ca3e064dbe78d40dad6d502, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 919132149155446097, guid: bfb5e2a92ca3e064dbe78d40dad6d502, type: 3}
+      propertyPath: m_Name
+      value: Pumpkin Plant (22)
+      objectReference: {fileID: 0}
+    m_RemovedComponents: []
+    m_RemovedGameObjects: []
+    m_AddedGameObjects: []
+    m_AddedComponents: []
+  m_SourcePrefab: {fileID: 100100000, guid: bfb5e2a92ca3e064dbe78d40dad6d502, type: 3}
+--- !u!4 &7273589874044961772 stripped
+Transform:
+  m_CorrespondingSourceObject: {fileID: -8679921383154817045, guid: bfb5e2a92ca3e064dbe78d40dad6d502, type: 3}
+  m_PrefabInstance: {fileID: 7168114365263602695}
+  m_PrefabAsset: {fileID: 0}
+--- !u!1001 &7201309067833689554
+PrefabInstance:
+  m_ObjectHideFlags: 0
+  serializedVersion: 2
+  m_Modification:
+    serializedVersion: 3
+    m_TransformParent: {fileID: 5537058965651189429}
+    m_Modifications:
+    - target: {fileID: -8679921383154817045, guid: bfb5e2a92ca3e064dbe78d40dad6d502, type: 3}
+      propertyPath: m_LocalPosition.x
+      value: -2.2841587
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: bfb5e2a92ca3e064dbe78d40dad6d502, type: 3}
+      propertyPath: m_LocalPosition.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: bfb5e2a92ca3e064dbe78d40dad6d502, type: 3}
+      propertyPath: m_LocalPosition.z
+      value: 2.91613
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: bfb5e2a92ca3e064dbe78d40dad6d502, type: 3}
+      propertyPath: m_LocalRotation.w
+      value: 0.7071067
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: bfb5e2a92ca3e064dbe78d40dad6d502, type: 3}
+      propertyPath: m_LocalRotation.x
+      value: -0.7071068
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: bfb5e2a92ca3e064dbe78d40dad6d502, type: 3}
+      propertyPath: m_LocalRotation.y
+      value: -0
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: bfb5e2a92ca3e064dbe78d40dad6d502, type: 3}
+      propertyPath: m_LocalRotation.z
+      value: -0
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: bfb5e2a92ca3e064dbe78d40dad6d502, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: bfb5e2a92ca3e064dbe78d40dad6d502, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: bfb5e2a92ca3e064dbe78d40dad6d502, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 919132149155446097, guid: bfb5e2a92ca3e064dbe78d40dad6d502, type: 3}
+      propertyPath: m_Name
+      value: Pumpkin Plant (7)
+      objectReference: {fileID: 0}
+    m_RemovedComponents: []
+    m_RemovedGameObjects: []
+    m_AddedGameObjects: []
+    m_AddedComponents: []
+  m_SourcePrefab: {fileID: 100100000, guid: bfb5e2a92ca3e064dbe78d40dad6d502, type: 3}
+--- !u!4 &7240250035931947577 stripped
+Transform:
+  m_CorrespondingSourceObject: {fileID: -8679921383154817045, guid: bfb5e2a92ca3e064dbe78d40dad6d502, type: 3}
+  m_PrefabInstance: {fileID: 7201309067833689554}
+  m_PrefabAsset: {fileID: 0}
+--- !u!1001 &7842502739390067836
+PrefabInstance:
+  m_ObjectHideFlags: 0
+  serializedVersion: 2
+  m_Modification:
+    serializedVersion: 3
+    m_TransformParent: {fileID: 5537058965651189429}
+    m_Modifications:
+    - target: {fileID: -8679921383154817045, guid: bfb5e2a92ca3e064dbe78d40dad6d502, type: 3}
+      propertyPath: m_LocalPosition.x
+      value: -1.3331585
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: bfb5e2a92ca3e064dbe78d40dad6d502, type: 3}
+      propertyPath: m_LocalPosition.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: bfb5e2a92ca3e064dbe78d40dad6d502, type: 3}
+      propertyPath: m_LocalPosition.z
+      value: 2.475132
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: bfb5e2a92ca3e064dbe78d40dad6d502, type: 3}
+      propertyPath: m_LocalRotation.w
+      value: 0.7071067
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: bfb5e2a92ca3e064dbe78d40dad6d502, type: 3}
+      propertyPath: m_LocalRotation.x
+      value: -0.7071068
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: bfb5e2a92ca3e064dbe78d40dad6d502, type: 3}
+      propertyPath: m_LocalRotation.y
+      value: -0
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: bfb5e2a92ca3e064dbe78d40dad6d502, type: 3}
+      propertyPath: m_LocalRotation.z
+      value: -0
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: bfb5e2a92ca3e064dbe78d40dad6d502, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: bfb5e2a92ca3e064dbe78d40dad6d502, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: bfb5e2a92ca3e064dbe78d40dad6d502, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 919132149155446097, guid: bfb5e2a92ca3e064dbe78d40dad6d502, type: 3}
+      propertyPath: m_Name
+      value: Pumpkin Plant (11)
+      objectReference: {fileID: 0}
+    m_RemovedComponents: []
+    m_RemovedGameObjects: []
+    m_AddedGameObjects: []
+    m_AddedComponents: []
+  m_SourcePrefab: {fileID: 100100000, guid: bfb5e2a92ca3e064dbe78d40dad6d502, type: 3}
+--- !u!4 &7736220772181611415 stripped
+Transform:
+  m_CorrespondingSourceObject: {fileID: -8679921383154817045, guid: bfb5e2a92ca3e064dbe78d40dad6d502, type: 3}
+  m_PrefabInstance: {fileID: 7842502739390067836}
+  m_PrefabAsset: {fileID: 0}
+--- !u!1001 &8113685515144021323
+PrefabInstance:
+  m_ObjectHideFlags: 0
+  serializedVersion: 2
+  m_Modification:
+    serializedVersion: 3
+    m_TransformParent: {fileID: 5537058965651189429}
+    m_Modifications:
+    - target: {fileID: -8679921383154817045, guid: bfb5e2a92ca3e064dbe78d40dad6d502, type: 3}
+      propertyPath: m_LocalPosition.x
+      value: -3.2037773
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: bfb5e2a92ca3e064dbe78d40dad6d502, type: 3}
+      propertyPath: m_LocalPosition.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: bfb5e2a92ca3e064dbe78d40dad6d502, type: 3}
+      propertyPath: m_LocalPosition.z
+      value: 2.475132
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: bfb5e2a92ca3e064dbe78d40dad6d502, type: 3}
+      propertyPath: m_LocalRotation.w
+      value: 0.7071067
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: bfb5e2a92ca3e064dbe78d40dad6d502, type: 3}
+      propertyPath: m_LocalRotation.x
+      value: -0.7071068
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: bfb5e2a92ca3e064dbe78d40dad6d502, type: 3}
+      propertyPath: m_LocalRotation.y
+      value: -0
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: bfb5e2a92ca3e064dbe78d40dad6d502, type: 3}
+      propertyPath: m_LocalRotation.z
+      value: -0
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: bfb5e2a92ca3e064dbe78d40dad6d502, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: bfb5e2a92ca3e064dbe78d40dad6d502, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: bfb5e2a92ca3e064dbe78d40dad6d502, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 919132149155446097, guid: bfb5e2a92ca3e064dbe78d40dad6d502, type: 3}
+      propertyPath: m_Name
+      value: Pumpkin Plant (1)
+      objectReference: {fileID: 0}
+    m_RemovedComponents: []
+    m_RemovedGameObjects: []
+    m_AddedGameObjects: []
+    m_AddedComponents: []
+  m_SourcePrefab: {fileID: 100100000, guid: bfb5e2a92ca3e064dbe78d40dad6d502, type: 3}
+--- !u!4 &8580237456108495520 stripped
+Transform:
+  m_CorrespondingSourceObject: {fileID: -8679921383154817045, guid: bfb5e2a92ca3e064dbe78d40dad6d502, type: 3}
+  m_PrefabInstance: {fileID: 8113685515144021323}
+  m_PrefabAsset: {fileID: 0}
+--- !u!1001 &8120404070239140640
+PrefabInstance:
+  m_ObjectHideFlags: 0
+  serializedVersion: 2
+  m_Modification:
+    serializedVersion: 3
+    m_TransformParent: {fileID: 5537058965651189429}
+    m_Modifications:
+    - target: {fileID: -8679921383154817045, guid: bfb5e2a92ca3e064dbe78d40dad6d502, type: 3}
+      propertyPath: m_LocalPosition.x
+      value: -1.3331585
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: bfb5e2a92ca3e064dbe78d40dad6d502, type: 3}
+      propertyPath: m_LocalPosition.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: bfb5e2a92ca3e064dbe78d40dad6d502, type: 3}
+      propertyPath: m_LocalPosition.z
+      value: 3.7681313
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: bfb5e2a92ca3e064dbe78d40dad6d502, type: 3}
+      propertyPath: m_LocalRotation.w
+      value: 0.7071067
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: bfb5e2a92ca3e064dbe78d40dad6d502, type: 3}
+      propertyPath: m_LocalRotation.x
+      value: -0.7071068
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: bfb5e2a92ca3e064dbe78d40dad6d502, type: 3}
+      propertyPath: m_LocalRotation.y
+      value: -0
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: bfb5e2a92ca3e064dbe78d40dad6d502, type: 3}
+      propertyPath: m_LocalRotation.z
+      value: -0
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: bfb5e2a92ca3e064dbe78d40dad6d502, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: bfb5e2a92ca3e064dbe78d40dad6d502, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: bfb5e2a92ca3e064dbe78d40dad6d502, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 919132149155446097, guid: bfb5e2a92ca3e064dbe78d40dad6d502, type: 3}
+      propertyPath: m_Name
+      value: Pumpkin Plant (14)
+      objectReference: {fileID: 0}
+    m_RemovedComponents: []
+    m_RemovedGameObjects: []
+    m_AddedGameObjects: []
+    m_AddedComponents: []
+  m_SourcePrefab: {fileID: 100100000, guid: bfb5e2a92ca3e064dbe78d40dad6d502, type: 3}
+--- !u!4 &8591672950376111307 stripped
+Transform:
+  m_CorrespondingSourceObject: {fileID: -8679921383154817045, guid: bfb5e2a92ca3e064dbe78d40dad6d502, type: 3}
+  m_PrefabInstance: {fileID: 8120404070239140640}
+  m_PrefabAsset: {fileID: 0}
+--- !u!1001 &8578514528055988879
+PrefabInstance:
+  m_ObjectHideFlags: 0
+  serializedVersion: 2
+  m_Modification:
+    serializedVersion: 3
+    m_TransformParent: {fileID: 5537058965651189429}
+    m_Modifications:
+    - target: {fileID: -8679921383154817045, guid: bfb5e2a92ca3e064dbe78d40dad6d502, type: 3}
+      propertyPath: m_LocalPosition.x
+      value: -1.3331585
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: bfb5e2a92ca3e064dbe78d40dad6d502, type: 3}
+      propertyPath: m_LocalPosition.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: bfb5e2a92ca3e064dbe78d40dad6d502, type: 3}
+      propertyPath: m_LocalPosition.z
+      value: 3.3471298
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: bfb5e2a92ca3e064dbe78d40dad6d502, type: 3}
+      propertyPath: m_LocalRotation.w
+      value: 0.7071067
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: bfb5e2a92ca3e064dbe78d40dad6d502, type: 3}
+      propertyPath: m_LocalRotation.x
+      value: -0.7071068
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: bfb5e2a92ca3e064dbe78d40dad6d502, type: 3}
+      propertyPath: m_LocalRotation.y
+      value: -0
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: bfb5e2a92ca3e064dbe78d40dad6d502, type: 3}
+      propertyPath: m_LocalRotation.z
+      value: -0
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: bfb5e2a92ca3e064dbe78d40dad6d502, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: bfb5e2a92ca3e064dbe78d40dad6d502, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: bfb5e2a92ca3e064dbe78d40dad6d502, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 919132149155446097, guid: bfb5e2a92ca3e064dbe78d40dad6d502, type: 3}
+      propertyPath: m_Name
+      value: Pumpkin Plant (13)
+      objectReference: {fileID: 0}
+    m_RemovedComponents: []
+    m_RemovedGameObjects: []
+    m_AddedGameObjects: []
+    m_AddedComponents: []
+  m_SourcePrefab: {fileID: 100100000, guid: bfb5e2a92ca3e064dbe78d40dad6d502, type: 3}
+--- !u!4 &8108653056640644452 stripped
+Transform:
+  m_CorrespondingSourceObject: {fileID: -8679921383154817045, guid: bfb5e2a92ca3e064dbe78d40dad6d502, type: 3}
+  m_PrefabInstance: {fileID: 8578514528055988879}
+  m_PrefabAsset: {fileID: 0}
+--- !u!1001 &8831086005369668738
+PrefabInstance:
+  m_ObjectHideFlags: 0
+  serializedVersion: 2
+  m_Modification:
+    serializedVersion: 3
+    m_TransformParent: {fileID: 5537058965651189429}
+    m_Modifications:
+    - target: {fileID: -8679921383154817045, guid: bfb5e2a92ca3e064dbe78d40dad6d502, type: 3}
+      propertyPath: m_LocalPosition.x
+      value: -0.3921585
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: bfb5e2a92ca3e064dbe78d40dad6d502, type: 3}
+      propertyPath: m_LocalPosition.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: bfb5e2a92ca3e064dbe78d40dad6d502, type: 3}
+      propertyPath: m_LocalPosition.z
+      value: 2.475132
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: bfb5e2a92ca3e064dbe78d40dad6d502, type: 3}
+      propertyPath: m_LocalRotation.w
+      value: 0.7071067
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: bfb5e2a92ca3e064dbe78d40dad6d502, type: 3}
+      propertyPath: m_LocalRotation.x
+      value: -0.7071068
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: bfb5e2a92ca3e064dbe78d40dad6d502, type: 3}
+      propertyPath: m_LocalRotation.y
+      value: -0
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: bfb5e2a92ca3e064dbe78d40dad6d502, type: 3}
+      propertyPath: m_LocalRotation.z
+      value: -0
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: bfb5e2a92ca3e064dbe78d40dad6d502, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: bfb5e2a92ca3e064dbe78d40dad6d502, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: bfb5e2a92ca3e064dbe78d40dad6d502, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 919132149155446097, guid: bfb5e2a92ca3e064dbe78d40dad6d502, type: 3}
+      propertyPath: m_Name
+      value: Pumpkin Plant (16)
+      objectReference: {fileID: 0}
+    m_RemovedComponents: []
+    m_RemovedGameObjects: []
+    m_AddedGameObjects: []
+    m_AddedComponents: []
+  m_SourcePrefab: {fileID: 100100000, guid: bfb5e2a92ca3e064dbe78d40dad6d502, type: 3}
+--- !u!4 &9008580875730215785 stripped
+Transform:
+  m_CorrespondingSourceObject: {fileID: -8679921383154817045, guid: bfb5e2a92ca3e064dbe78d40dad6d502, type: 3}
+  m_PrefabInstance: {fileID: 8831086005369668738}
+  m_PrefabAsset: {fileID: 0}
