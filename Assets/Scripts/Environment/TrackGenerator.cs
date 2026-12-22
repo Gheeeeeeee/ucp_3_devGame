@@ -5,12 +5,13 @@ public class TrackGenerator : MonoBehaviour
 {
     [Header("Referensi Objek")]
     [SerializeField] private Transform player;
-    [SerializeField] private TrackPiece[] straightTrackPrefabs; // Masukkan track1 - Track4
+    [SerializeField] private TrackPiece[] straightTrackPrefabs;
 
-    [Header("Pengaturan Lintasan")]
-    [SerializeField] private int initialTrackCount = 6;     // Jumlah track aktif di depan player
-    [SerializeField] private float spawnDistance = 60f;      // Jarak trigger munculnya track baru
-    [SerializeField] private float despawnDistance = 30f;    // Jarak track disembunyikan di belakang player
+    [Header("Pengaturan Pool & Lintasan")]
+    [SerializeField] private int copiesPerPrefab = 8;        // Minimal 8 jika baru tes 1 prefab
+    [SerializeField] private int initialTrackCount = 6;      // Jumlah track aktif di depan player
+    [SerializeField] private float spawnDistance = 90f;      // Jarak trigger spawn (3x panjang track 30)
+    [SerializeField] private float despawnDistance = 35f;    // Jarak track didaur ulang di belakang player
 
     private Vector3 nextSpawnPosition = Vector3.zero;
     private Quaternion nextSpawnRotation = Quaternion.identity;
@@ -20,10 +21,8 @@ public class TrackGenerator : MonoBehaviour
 
     void Start()
     {
-        // 1. Buat kolam (Object Pool) dari 4 variasi track lurus
         CreateInitialPool();
 
-        // 2. Munculkan beberapa track pertama sebagai jalan awal
         for (int i = 0; i < initialTrackCount; i++)
         {
             SpawnStraightTrack();
@@ -34,8 +33,8 @@ public class TrackGenerator : MonoBehaviour
     {
         if (player == null) return;
 
-        // Munculkan track baru jika player mendekati ujung lintasan
-        if (Vector3.Distance(player.position, nextSpawnPosition) < spawnDistance)
+        // Munculkan track baru saat ujung lintasan berjarak kurang dari spawnDistance di depan player
+        if (nextSpawnPosition.z - player.position.z < spawnDistance)
         {
             SpawnStraightTrack();
         }
@@ -53,10 +52,9 @@ public class TrackGenerator : MonoBehaviour
 
     private void CreateInitialPool()
     {
-        // Siapkan masing-masing 2 salinan dari tiap prefab ke dalam pool
         foreach (TrackPiece prefab in straightTrackPrefabs)
         {
-            for (int i = 0; i < 2; i++)
+            for (int i = 0; i < copiesPerPrefab; i++)
             {
                 TrackPiece obj = Instantiate(prefab, transform);
                 obj.gameObject.SetActive(false);
@@ -67,19 +65,20 @@ public class TrackGenerator : MonoBehaviour
 
     private void SpawnStraightTrack()
     {
-        if (trackPool.Count == 0) return;
+        if (trackPool.Count == 0)
+        {
+            Debug.LogWarning("Track pool kosong! Tambah nilai Copies Per Prefab.");
+            return;
+        }
 
-        // Ambil salah satu track secara acak dari pool yang sedang tidak aktif
         int randomIndex = Random.Range(0, trackPool.Count);
         TrackPiece selectedTrack = trackPool[randomIndex];
         trackPool.RemoveAt(randomIndex);
 
-        // Posisikan tepat di ujung track sebelumnya
         selectedTrack.transform.SetPositionAndRotation(nextSpawnPosition, nextSpawnRotation);
         selectedTrack.gameObject.SetActive(true);
         activeTracks.Add(selectedTrack);
 
-        // Perbarui posisi & rotasi untuk track berikutnya
         nextSpawnPosition = selectedTrack.endPoint.position;
         nextSpawnRotation = selectedTrack.endPoint.rotation;
     }

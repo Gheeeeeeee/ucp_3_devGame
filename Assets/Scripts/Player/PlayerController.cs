@@ -1,3 +1,4 @@
+using System.Collections;
 using UnityEngine;
 using UnityEngine.InputSystem;
 
@@ -6,35 +7,39 @@ public class PlayerController : MonoBehaviour
 {
     [Header("Lane Movement")]
     [SerializeField] private float laneSpacing = 2f;
-    [SerializeField] private float laneChangeSpeed = 8f;
+    [SerializeField] private float laneChangeSpeed = 15f;
+    [SerializeField] private float centerX = 0f;
 
     [Header("Forward Movement")]
-    [SerializeField] private float forwardSpeed = 3f;
+    [SerializeField] private float forwardSpeed = 10f;
 
     [Header("Jump")]
-    [SerializeField] private float jumpHeight = 1.5f;
-    [SerializeField] private float gravity = -20f;
+    [SerializeField] private float jumpHeight = 1.8f;
+    [SerializeField] private float gravity = -30f;
 
-    [Header("Air Slide")]
-    [SerializeField] private float airSlideDownSpeed = 20f;
+    [Header("Slide")]
+    [SerializeField] private float slideDuration = 0.8f;
+    [SerializeField] private float slideColliderHeight = 0.8f;
+    [SerializeField] private float airSlideDownSpeed = 25f;
 
     private float verticalVelocity;
+    private int currentLane = 0;
 
     private CharacterController characterController;
     private Animator animator;
 
-    private int currentLane = 0;
-    private float centerX; // Diubah dari centerZ ke centerX
+    // Menyimpan ukuran asli collider sebelum slide
+    private float defaultColliderHeight;
+    private Vector3 defaultColliderCenter;
+    private Coroutine slideCoroutine;
 
     private void Awake()
     {
         characterController = GetComponent<CharacterController>();
         animator = GetComponentInChildren<Animator>();
-    }
 
-    private void Start()
-    {
-        centerX = transform.position.x; // Simpan posisi tengah X
+        defaultColliderHeight = characterController.height;
+        defaultColliderCenter = characterController.center;
     }
 
     private void Update()
@@ -42,13 +47,12 @@ public class PlayerController : MonoBehaviour
         HandleLaneInput();
         HandleJumpInput();
         HandleSlideInput();
-        MoveToLane();
+        MovePlayer();
     }
 
     private void HandleLaneInput()
     {
-        if (Keyboard.current == null)
-            return;
+        if (Keyboard.current == null) return;
 
         if (Keyboard.current.leftArrowKey.wasPressedThisFrame ||
             Keyboard.current.aKey.wasPressedThisFrame)
@@ -64,41 +68,68 @@ public class PlayerController : MonoBehaviour
 
     private void HandleJumpInput()
     {
-        if (Keyboard.current == null)
-            return;
+        if (Keyboard.current == null) return;
 
         if (Keyboard.current.spaceKey.wasPressedThisFrame &&
             characterController.isGrounded)
         {
-            verticalVelocity = Mathf.Sqrt(
-                jumpHeight * -2f * gravity
-            );
+            // Batalkan mode slide jika pemain langsung melompat saat sedang slide
+            if (slideCoroutine != null)
+            {
+                StopCoroutine(slideCoroutine);
+                ResetCollider();
+            }
 
-            animator.SetTrigger("Jump");
+            verticalVelocity = Mathf.Sqrt(jumpHeight * -2f * gravity);
+            if (animator != null) animator.SetTrigger("Jump");
         }
     }
 
     private void HandleSlideInput()
     {
-        if (Keyboard.current == null)
-            return;
+        if (Keyboard.current == null) return;
 
         bool slidePressed =
             Keyboard.current.sKey.wasPressedThisFrame ||
             Keyboard.current.downArrowKey.wasPressedThisFrame;
 
-        if (!slidePressed)
-            return;
+        if (!slidePressed) return;
 
-        animator.SetTrigger("Slide");
+        if (animator != null) animator.SetTrigger("Slide");
 
+        // Jika masih di udara, langsung banting karakter ke bawah
         if (!characterController.isGrounded)
         {
             verticalVelocity = -airSlideDownSpeed;
         }
+
+        // Kecilkan hitbox CharacterController sementara waktu
+        if (slideCoroutine != null) StopCoroutine(slideCoroutine);
+        slideCoroutine = StartCoroutine(SlideRoutine());
     }
 
-    private void MoveToLane()
+    private IEnumerator SlideRoutine()
+    {
+        characterController.height = slideColliderHeight;
+        characterController.center = new Vector3(
+            defaultColliderCenter.x,
+            slideColliderHeight * 0.5f,
+            defaultColliderCenter.z
+        );
+
+        yield return new WaitForSeconds(slideDuration);
+
+        ResetCollider();
+        slideCoroutine = null;
+    }
+
+    private void ResetCollider()
+    {
+        characterController.height = defaultColliderHeight;
+        characterController.center = defaultColliderCenter;
+    }
+
+    private void MovePlayer()
     {
         if (characterController.isGrounded && verticalVelocity < 0f)
         {
@@ -107,16 +138,15 @@ public class PlayerController : MonoBehaviour
 
         verticalVelocity += gravity * Time.deltaTime;
 
-        // Jalur kiri (-1), tengah (0), kanan (+1) berada di sumbu X
+        // Target posisi X sesuai jalur (-2, 0, atau +2)
         float targetX = centerX + (currentLane * laneSpacing);
-
         float nextX = Mathf.MoveTowards(
             transform.position.x,
             targetX,
             laneChangeSpeed * Time.deltaTime
         );
 
-        // X untuk pindah jalur, Y untuk lompat, Z untuk lari maju ke depan
+        // Gabungkan gerakan sumbu X (pindah jalur), Y (lompat/gravitasi), dan Z (lari maju)
         Vector3 movement = new Vector3(
             nextX - transform.position.x,
             verticalVelocity * Time.deltaTime,

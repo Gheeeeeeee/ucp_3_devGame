@@ -119,6 +119,57 @@ NavMeshSettings:
     debug:
       m_Flags: 0
   m_NavMeshData: {fileID: 0}
+--- !u!1 &802343197
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 802343198}
+  - component: {fileID: 802343199}
+  m_Layer: 0
+  m_Name: TrackManager
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &802343198
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 802343197}
+  serializedVersion: 2
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: 0, y: 0, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 0}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!114 &802343199
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 802343197}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 26db460ac407bd541a0103d1258b8577, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::TrackGenerator
+  player: {fileID: 1760858902}
+  straightTrackPrefabs:
+  - {fileID: 3995716974912349564, guid: 94a49ac001ecd714abefcdfdc543d890, type: 3}
+  copiesPerPrefab: 8
+  initialTrackCount: 6
+  spawnDistance: 90
+  despawnDistance: 35
 --- !u!1001 &827447453
 PrefabInstance:
   m_ObjectHideFlags: 0
@@ -141,7 +192,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 1514323628552852041, guid: 71173d551638975448812643f7dab648, type: 3}
       propertyPath: m_LocalPosition.z
-      value: -23.75
+      value: 2
       objectReference: {fileID: 0}
     - target: {fileID: 1514323628552852041, guid: 71173d551638975448812643f7dab648, type: 3}
       propertyPath: m_LocalRotation.w
@@ -182,6 +233,34 @@ PrefabInstance:
     - target: {fileID: 2181045585206205677, guid: 71173d551638975448812643f7dab648, type: 3}
       propertyPath: m_LocalEulerAnglesHint.y
       value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 4803423669063430054, guid: 71173d551638975448812643f7dab648, type: 3}
+      propertyPath: centerX
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 4803423669063430054, guid: 71173d551638975448812643f7dab648, type: 3}
+      propertyPath: gravity
+      value: -30
+      objectReference: {fileID: 0}
+    - target: {fileID: 4803423669063430054, guid: 71173d551638975448812643f7dab648, type: 3}
+      propertyPath: jumpHeight
+      value: 1.8
+      objectReference: {fileID: 0}
+    - target: {fileID: 4803423669063430054, guid: 71173d551638975448812643f7dab648, type: 3}
+      propertyPath: laneSpacing
+      value: 2
+      objectReference: {fileID: 0}
+    - target: {fileID: 4803423669063430054, guid: 71173d551638975448812643f7dab648, type: 3}
+      propertyPath: forwardSpeed
+      value: 10
+      objectReference: {fileID: 0}
+    - target: {fileID: 4803423669063430054, guid: 71173d551638975448812643f7dab648, type: 3}
+      propertyPath: laneChangeSpeed
+      value: 15
+      objectReference: {fileID: 0}
+    - target: {fileID: 4803423669063430054, guid: 71173d551638975448812643f7dab648, type: 3}
+      propertyPath: airSlideDownSpeed
+      value: 25
       objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
@@ -466,3 +545,4 @@ SceneRoots:
   m_Roots:
   - {fileID: 1186277957}
   - {fileID: 827447453}
+  - {fileID: 802343198}
