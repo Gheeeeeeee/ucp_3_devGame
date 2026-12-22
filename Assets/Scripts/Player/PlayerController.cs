@@ -1,4 +1,3 @@
-
 using UnityEngine;
 using UnityEngine.InputSystem;
 
@@ -25,7 +24,7 @@ public class PlayerController : MonoBehaviour
     private Animator animator;
 
     private int currentLane = 0;
-    private float centerZ;
+    private float centerX; // Diubah dari centerZ ke centerX
 
     private void Awake()
     {
@@ -35,7 +34,7 @@ public class PlayerController : MonoBehaviour
 
     private void Start()
     {
-        centerZ = transform.position.z;
+        centerX = transform.position.x; // Simpan posisi tengah X
     }
 
     private void Update()
@@ -81,24 +80,22 @@ public class PlayerController : MonoBehaviour
 
     private void HandleSlideInput()
     {
-    if (Keyboard.current == null)
-        return;
+        if (Keyboard.current == null)
+            return;
 
-    bool slidePressed =
-        Keyboard.current.sKey.wasPressedThisFrame ||
-        Keyboard.current.downArrowKey.wasPressedThisFrame;
+        bool slidePressed =
+            Keyboard.current.sKey.wasPressedThisFrame ||
+            Keyboard.current.downArrowKey.wasPressedThisFrame;
 
-    if (!slidePressed)
-        return;
+        if (!slidePressed)
+            return;
 
-    // Mainkan animasi Slide
-    animator.SetTrigger("Slide");
+        animator.SetTrigger("Slide");
 
-    // Jika masih di udara, dorong karakter ke bawah
-    if (!characterController.isGrounded)
-    {
-        verticalVelocity = -airSlideDownSpeed;
-    }
+        if (!characterController.isGrounded)
+        {
+            verticalVelocity = -airSlideDownSpeed;
+        }
     }
 
     private void MoveToLane()
@@ -110,18 +107,20 @@ public class PlayerController : MonoBehaviour
 
         verticalVelocity += gravity * Time.deltaTime;
 
-        float targetZ = centerZ - (currentLane * laneSpacing);
+        // Jalur kiri (-1), tengah (0), kanan (+1) berada di sumbu X
+        float targetX = centerX + (currentLane * laneSpacing);
 
-        float nextZ = Mathf.MoveTowards(
-            transform.position.z,
-            targetZ,
+        float nextX = Mathf.MoveTowards(
+            transform.position.x,
+            targetX,
             laneChangeSpeed * Time.deltaTime
         );
 
+        // X untuk pindah jalur, Y untuk lompat, Z untuk lari maju ke depan
         Vector3 movement = new Vector3(
-            forwardSpeed * Time.deltaTime,
+            nextX - transform.position.x,
             verticalVelocity * Time.deltaTime,
-            nextZ - transform.position.z
+            forwardSpeed * Time.deltaTime
         );
 
         characterController.Move(movement);
