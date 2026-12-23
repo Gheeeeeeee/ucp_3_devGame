@@ -104,6 +104,7 @@ public class PlayerController : MonoBehaviour
             if (slideCoroutine != null)
             {
                 StopCoroutine(slideCoroutine);
+                slideCoroutine = null;
                 ResetCollider();
             }
 
