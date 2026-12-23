@@ -826,6 +826,7 @@ GameObject:
   - component: {fileID: 6359965668890341046}
   - component: {fileID: 2158301681950169880}
   - component: {fileID: 1143450688749962180}
+  - component: {fileID: 4695599059451055648}
   m_Layer: 5
   m_Name: LeaderboardPanel
   m_TagString: Untagged
@@ -918,6 +919,20 @@ MonoBehaviour:
   m_ChildScaleWidth: 0
   m_ChildScaleHeight: 0
   m_ReverseArrangement: 0
+--- !u!114 &4695599059451055648
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 6350380290240625497}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 496a43449eeadfc4682eb050d7f9aa8d, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::LeaderboardUI
+  entriesContainer: {fileID: 3012651134049490319}
+  rowTemplate: {fileID: 7709156639119034883}
 --- !u!1 &6553070943513043792
 GameObject:
   m_ObjectHideFlags: 0
