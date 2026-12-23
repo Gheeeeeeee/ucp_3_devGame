@@ -6,12 +6,13 @@ public class TrackGenerator : MonoBehaviour
     [Header("Referensi Objek")]
     [SerializeField] private Transform player;
     [SerializeField] private TrackPiece[] straightTrackPrefabs;
+    [SerializeField] private ObstaclePooler obstaclePooler;
 
     [Header("Pengaturan Pool & Lintasan")]
     [SerializeField] private int copiesPerPrefab = 8;        // Minimal 8 jika baru tes 1 prefab
     [SerializeField] private int initialTrackCount = 6;      // Jumlah track aktif di depan player
     [SerializeField] private float spawnDistance = 90f;      // Jarak trigger spawn (3x panjang track 30)
-    [SerializeField] private float despawnDistance = 35f;    // Jarak track didaur ulang di belakang player
+    [SerializeField] private float despawnDistance = 5f;    // Jarak track didaur ulang di belakang player
 
     private Vector3 nextSpawnPosition = Vector3.zero;
     private Quaternion nextSpawnRotation = Quaternion.identity;
@@ -25,7 +26,8 @@ public class TrackGenerator : MonoBehaviour
 
         for (int i = 0; i < initialTrackCount; i++)
         {
-            SpawnStraightTrack();
+            // Track pertama (i == 0) dibiarkan kosong agar player aman saat start
+            SpawnStraightTrack(spawnObstacles: i > 0);
         }
     }
 
@@ -36,7 +38,7 @@ public class TrackGenerator : MonoBehaviour
         // Munculkan track baru saat ujung lintasan berjarak kurang dari spawnDistance di depan player
         if (nextSpawnPosition.z - player.position.z < spawnDistance)
         {
-            SpawnStraightTrack();
+            SpawnStraightTrack(spawnObstacles: true);
         }
 
         // Kembalikan track paling belakang ke pool jika sudah jauh terlewati
@@ -63,7 +65,7 @@ public class TrackGenerator : MonoBehaviour
         }
     }
 
-    private void SpawnStraightTrack()
+    private void SpawnStraightTrack(bool spawnObstacles = true)
     {
         if (trackPool.Count == 0)
         {
@@ -79,12 +81,24 @@ public class TrackGenerator : MonoBehaviour
         selectedTrack.gameObject.SetActive(true);
         activeTracks.Add(selectedTrack);
 
+        // Munculkan obstacle di titik spawn track ini
+        if (spawnObstacles && obstaclePooler != null)
+        {
+            obstaclePooler.SpawnObstaclesOnTrack(selectedTrack);
+        }
+
         nextSpawnPosition = selectedTrack.endPoint.position;
         nextSpawnRotation = selectedTrack.endPoint.rotation;
     }
 
     private void RecycleOldestTrack(TrackPiece track)
     {
+        // Kembalikan semua obstacle yang menempel di track ini ke pool sebelum track dimatikan
+        if (obstaclePooler != null)
+        {
+            obstaclePooler.ReturnObstaclesFromTrack(track);
+        }
+
         activeTracks.RemoveAt(0);
         track.gameObject.SetActive(false);
         trackPool.Add(track);

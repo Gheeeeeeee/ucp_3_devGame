@@ -22,13 +22,19 @@ public class PlayerController : MonoBehaviour
     [SerializeField] private float slideColliderHeight = 0.8f;
     [SerializeField] private float airSlideDownSpeed = 25f;
 
+    [Header("Mechanics")]
+    [SerializeField] private ChaserController chaserController;
+    [SerializeField] private float stumbleCooldown = 0.5f;
+
     private float verticalVelocity;
     private int currentLane = 0;
+    private int previousLane = 0;
+    private float lastStumbleTime = -10f;
 
     private CharacterController characterController;
     private Animator animator;
+    private PlayerControls playerControls;
 
-    // Menyimpan ukuran asli collider sebelum slide
     private float defaultColliderHeight;
     private Vector3 defaultColliderCenter;
     private Coroutine slideCoroutine;
@@ -37,43 +43,64 @@ public class PlayerController : MonoBehaviour
     {
         characterController = GetComponent<CharacterController>();
         animator = GetComponentInChildren<Animator>();
+        playerControls = new PlayerControls();
 
         defaultColliderHeight = characterController.height;
         defaultColliderCenter = characterController.center;
     }
 
+    private void OnEnable()
+    {
+        playerControls.Player.Enable();
+        playerControls.Player.MoveLane.performed += OnMoveLanePerformed;
+        playerControls.Player.Jump.performed += OnJumpPerformed;
+        playerControls.Player.Slide.performed += OnSlidePerformed;
+    }
+
+    private void OnDisable()
+    {
+        playerControls.Player.MoveLane.performed -= OnMoveLanePerformed;
+        playerControls.Player.Jump.performed -= OnJumpPerformed;
+        playerControls.Player.Slide.performed -= OnSlidePerformed;
+        playerControls.Player.Disable();
+    }
+
     private void Update()
     {
-        HandleLaneInput();
-        HandleJumpInput();
-        HandleSlideInput();
+        if (GameManager.Instance != null && GameManager.Instance.IsGameOver)
+            return;
+
         MovePlayer();
     }
 
-    private void HandleLaneInput()
+    // Callback saat tombol A / Left Arrow (-1) atau D / Right Arrow (+1) ditekan
+    private void OnMoveLanePerformed(InputAction.CallbackContext context)
     {
-        if (Keyboard.current == null) return;
+        if (GameManager.Instance != null && GameManager.Instance.IsGameOver)
+            return;
 
-        if (Keyboard.current.leftArrowKey.wasPressedThisFrame ||
-            Keyboard.current.aKey.wasPressedThisFrame)
+        float direction = context.ReadValue<float>();
+
+        if (direction < 0f && currentLane > -2)
         {
-            currentLane = Mathf.Max(currentLane - 1, -1);
+            previousLane = currentLane;
+            currentLane--;
         }
-        else if (Keyboard.current.rightArrowKey.wasPressedThisFrame ||
-                 Keyboard.current.dKey.wasPressedThisFrame)
+        else if (direction > 0f && currentLane < 2)
         {
-            currentLane = Mathf.Min(currentLane + 1, 1);
+            previousLane = currentLane;
+            currentLane++;
         }
     }
 
-    private void HandleJumpInput()
+    // Callback saat tombol W atau Up Arrow ditekan
+    private void OnJumpPerformed(InputAction.CallbackContext context)
     {
-        if (Keyboard.current == null) return;
+        if (GameManager.Instance != null && GameManager.Instance.IsGameOver)
+            return;
 
-        if (Keyboard.current.spaceKey.wasPressedThisFrame &&
-            characterController.isGrounded)
+        if (characterController.isGrounded)
         {
-            // Batalkan mode slide jika pemain langsung melompat saat sedang slide
             if (slideCoroutine != null)
             {
                 StopCoroutine(slideCoroutine);
@@ -81,30 +108,35 @@ public class PlayerController : MonoBehaviour
             }
 
             verticalVelocity = Mathf.Sqrt(jumpHeight * -2f * gravity);
-            if (animator != null) animator.SetTrigger("Jump");
+            if (animator != null)
+            {
+                animator.ResetTrigger("Slide");
+                animator.SetTrigger("Jump");
+            }
         }
     }
 
-    private void HandleSlideInput()
+    // Callback saat tombol S atau Down Arrow ditekan
+    private void OnSlidePerformed(InputAction.CallbackContext context)
     {
-        if (Keyboard.current == null) return;
+        if (GameManager.Instance != null && GameManager.Instance.IsGameOver)
+            return;
 
-        bool slidePressed =
-            Keyboard.current.sKey.wasPressedThisFrame ||
-            Keyboard.current.downArrowKey.wasPressedThisFrame;
+        // Abaikan input jika karakter sedang dalam proses slide (mencegah trigger menumpuk)
+        if (slideCoroutine != null)
+            return;
 
-        if (!slidePressed) return;
+        if (animator != null)
+        {
+            animator.ResetTrigger("Jump");
+            animator.SetTrigger("Slide");
+        }
 
-        if (animator != null) animator.SetTrigger("Slide");
-
-        // Jika masih di udara, langsung banting karakter ke bawah
         if (!characterController.isGrounded)
         {
             verticalVelocity = -airSlideDownSpeed;
         }
 
-        // Kecilkan hitbox CharacterController sementara waktu
-        if (slideCoroutine != null) StopCoroutine(slideCoroutine);
         slideCoroutine = StartCoroutine(SlideRoutine());
     }
 
@@ -127,6 +159,11 @@ public class PlayerController : MonoBehaviour
     {
         characterController.height = defaultColliderHeight;
         characterController.center = defaultColliderCenter;
+
+        if (animator != null)
+        {
+            animator.ResetTrigger("Slide");
+        }
     }
 
     private void MovePlayer()
@@ -138,7 +175,6 @@ public class PlayerController : MonoBehaviour
 
         verticalVelocity += gravity * Time.deltaTime;
 
-        // Target posisi X sesuai jalur (-2, 0, atau +2)
         float targetX = centerX + (currentLane * laneSpacing);
         float nextX = Mathf.MoveTowards(
             transform.position.x,
@@ -146,7 +182,6 @@ public class PlayerController : MonoBehaviour
             laneChangeSpeed * Time.deltaTime
         );
 
-        // Gabungkan gerakan sumbu X (pindah jalur), Y (lompat/gravitasi), dan Z (lari maju)
         Vector3 movement = new Vector3(
             nextX - transform.position.x,
             verticalVelocity * Time.deltaTime,
@@ -154,5 +189,62 @@ public class PlayerController : MonoBehaviour
         );
 
         characterController.Move(movement);
+    }
+
+    private void OnControllerColliderHit(ControllerColliderHit hit)
+    {
+        if (GameManager.Instance != null && GameManager.Instance.IsGameOver)
+            return;
+
+        if (hit.gameObject.CompareTag("Wall"))
+        {
+            currentLane = Mathf.Clamp(previousLane, -1, 1);
+            HandleStumble();
+            return;
+        }
+
+        if (hit.gameObject.CompareTag("Obstacle"))
+        {
+            if (hit.normal.y > 0.7f) return;
+
+            bool isFrontHit = hit.normal.z < -0.5f;
+
+            if (isFrontHit)
+            {
+                TriggerLose();
+            }
+            else
+            {
+                currentLane = Mathf.Clamp(previousLane, -1, 1);
+                HandleStumble();
+            }
+        }
+    }
+
+    private void HandleStumble()
+    {
+        if (Time.time - lastStumbleTime < stumbleCooldown) return;
+        lastStumbleTime = Time.time;
+
+        if (animator != null) animator.SetTrigger("Stumble");
+
+        if (chaserController != null)
+        {
+            if (chaserController.IsChasing)
+            {
+                TriggerLose();
+            }
+            else
+            {
+                chaserController.TriggerChase();
+            }
+        }
+    }
+
+    private void TriggerLose()
+    {
+        if (animator != null) animator.SetTrigger("Hit");
+        if (chaserController != null) chaserController.CatchPlayer();
+        if (GameManager.Instance != null) GameManager.Instance.TriggerGameOver();
     }
 }
