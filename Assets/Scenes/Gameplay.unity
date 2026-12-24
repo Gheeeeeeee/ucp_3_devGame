@@ -340,7 +340,8 @@ MonoBehaviour:
   - {fileID: 4730865462243753408, guid: 49bd072c1238b794b9c8d4c1b50c426f, type: 3}
   - {fileID: 5876711516401242902, guid: 6193e12a0cd60944cbcd5ee6a15a1bde, type: 3}
   - {fileID: 2719979420536189473, guid: 9aa5f653bc4cfc7459732b8e6b2c6bcd, type: 3}
-  copiesPerPrefab: 15
+  copiesPerPrefab: 20
+  fullBlockKeyword: Full_Block
   rowSpawnChance: 1
 --- !u!1001 &827447453
 PrefabInstance:
@@ -354,6 +355,10 @@ PrefabInstance:
       propertyPath: m_Avatar
       value: 
       objectReference: {fileID: 9000000, guid: c05ab70ff3133e440885b4f311764f74, type: 3}
+    - target: {fileID: 367062791974644912, guid: 71173d551638975448812643f7dab648, type: 3}
+      propertyPath: forwardSpeed
+      value: 10
+      objectReference: {fileID: 0}
     - target: {fileID: 1486470927536642623, guid: 71173d551638975448812643f7dab648, type: 3}
       propertyPath: m_Name
       value: PlayerRoot
