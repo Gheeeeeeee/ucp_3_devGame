@@ -8,10 +8,12 @@ public class PlayerController : MonoBehaviour
     [Header("Lane Movement")]
     [SerializeField] private float laneSpacing = 2f;
     [SerializeField] private float laneChangeSpeed = 15f;
-    [SerializeField] private float centerX = 0f;
 
     [Header("Forward Movement")]
     [SerializeField] private float forwardSpeed = 10f;
+
+    [Header("Turn Settings")]
+    [SerializeField] private float turnSpeed = 720f; // Kecepatan putar (derajat/detik)
 
     [Header("Jump")]
     [SerializeField] private float jumpHeight = 1.8f;
@@ -39,6 +41,12 @@ public class PlayerController : MonoBehaviour
     private Vector3 defaultColliderCenter;
     private Coroutine slideCoroutine;
 
+    // Variabel untuk mekanik belok 90 derajat
+    private Vector3 laneAnchor;
+    private TurnZone activeTurnZone;
+    private bool isTurning;
+    private Quaternion targetRotation;
+
     private void Awake()
     {
         characterController = GetComponent<CharacterController>();
@@ -47,6 +55,9 @@ public class PlayerController : MonoBehaviour
 
         defaultColliderHeight = characterController.height;
         defaultColliderCenter = characterController.center;
+
+        laneAnchor = transform.position;
+        targetRotation = transform.rotation;
     }
 
     private void OnEnable()
@@ -81,6 +92,22 @@ public class PlayerController : MonoBehaviour
 
         float direction = context.ReadValue<float>();
 
+        // Opsi A (Kontekstual): jika di dalam TurnZone yang belum dipakai, cek input belok
+        if (!isTurning && activeTurnZone != null && !activeTurnZone.HasBeenUsed)
+        {
+            bool wantLeft = direction < 0f && activeTurnZone.turnDirection == TurnDirection.Left;
+            bool wantRight = direction > 0f && activeTurnZone.turnDirection == TurnDirection.Right;
+
+            if (wantLeft || wantRight)
+            {
+                StartTurn(activeTurnZone);
+                return;
+            }
+        }
+
+        // Di luar TurnZone (atau arah berlawanan), lakukan pindah lane biasa (Skenario B: -2 s/d 2)
+        if (isTurning) return;
+
         if (direction < 0f && currentLane > -2)
         {
             previousLane = currentLane;
@@ -91,6 +118,40 @@ public class PlayerController : MonoBehaviour
             previousLane = currentLane;
             currentLane++;
         }
+    }
+
+    private void StartTurn(TurnZone zone)
+    {
+        zone.MarkAsUsed();
+        laneAnchor = zone.GetAnchorPosition();
+
+        float angle = (float)zone.turnDirection;
+        float snappedY = Mathf.Round((transform.eulerAngles.y + angle) / 90f) * 90f;
+        targetRotation = Quaternion.Euler(0f, snappedY, 0f);
+
+        currentLane = 0;
+        previousLane = 0;
+        activeTurnZone = null;
+
+        StartCoroutine(TurnRoutine(targetRotation));
+    }
+
+    private IEnumerator TurnRoutine(Quaternion endRotation)
+    {
+        isTurning = true;
+
+        while (Quaternion.Angle(transform.rotation, endRotation) > 0.5f)
+        {
+            transform.rotation = Quaternion.RotateTowards(
+                transform.rotation,
+                endRotation,
+                turnSpeed * Time.deltaTime
+            );
+            yield return null;
+        }
+
+        transform.rotation = endRotation;
+        isTurning = false;
     }
 
     // Callback saat tombol W atau Up Arrow ditekan
@@ -176,20 +237,42 @@ public class PlayerController : MonoBehaviour
 
         verticalVelocity += gravity * Time.deltaTime;
 
-        float targetX = centerX + (currentLane * laneSpacing);
-        float nextX = Mathf.MoveTowards(
-            transform.position.x,
-            targetX,
+        // Gunakan arah target saat sedang berbelok agar langsung mengarah ke tengah jalur baru
+        Vector3 moveForward = isTurning ? (targetRotation * Vector3.forward) : transform.forward;
+        Vector3 moveRight = isTurning ? (targetRotation * Vector3.right) : transform.right;
+
+        float currentLateral = Vector3.Dot(transform.position - laneAnchor, moveRight);
+        float targetLateral = currentLane * laneSpacing;
+        float nextLateral = Mathf.MoveTowards(
+            currentLateral,
+            targetLateral,
             laneChangeSpeed * Time.deltaTime
         );
 
-        Vector3 movement = new Vector3(
-            nextX - transform.position.x,
-            verticalVelocity * Time.deltaTime,
-            forwardSpeed * Time.deltaTime
-        );
+        Vector3 movement =
+            (moveForward * forwardSpeed * Time.deltaTime) +
+            (moveRight * (nextLateral - currentLateral)) +
+            (Vector3.up * verticalVelocity * Time.deltaTime);
 
         characterController.Move(movement);
+    }
+
+    private void OnTriggerEnter(Collider other)
+    {
+        TurnZone zone = other.GetComponent<TurnZone>();
+        if (zone != null && !zone.HasBeenUsed)
+        {
+            activeTurnZone = zone;
+        }
+    }
+
+    private void OnTriggerExit(Collider other)
+    {
+        TurnZone zone = other.GetComponent<TurnZone>();
+        if (zone != null && activeTurnZone == zone)
+        {
+            activeTurnZone = null;
+        }
     }
 
     private void OnControllerColliderHit(ControllerColliderHit hit)
@@ -199,6 +282,8 @@ public class PlayerController : MonoBehaviour
 
         if (hit.gameObject.CompareTag("Wall"))
         {
+            if (isTurning) return;
+
             currentLane = Mathf.Clamp(previousLane, -1, 1);
             HandleStumble();
             return;
@@ -208,7 +293,7 @@ public class PlayerController : MonoBehaviour
         {
             if (hit.normal.y > 0.7f) return;
 
-            bool isFrontHit = hit.normal.z < -0.5f;
+            bool isFrontHit = Vector3.Dot(hit.normal, transform.forward) < -0.5f;
 
             if (isFrontHit)
             {

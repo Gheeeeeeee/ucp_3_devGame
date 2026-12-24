@@ -312,11 +312,18 @@ MonoBehaviour:
   player: {fileID: 1760858902}
   straightTrackPrefabs:
   - {fileID: 3995716974912349564, guid: 94a49ac001ecd714abefcdfdc543d890, type: 3}
+  turnLeftPrefabs:
+  - {fileID: 6827938474537536148, guid: 668d075212370764c81931f7ead215ba, type: 3}
+  turnRightPrefabs:
+  - {fileID: 6632762630633792360, guid: 75a965386616b3e41a635c081082642a, type: 3}
   obstaclePooler: {fileID: 802343200}
   copiesPerPrefab: 8
+  turnCopiesPerPrefab: 4
   initialTrackCount: 6
   spawnDistance: 90
   despawnDistance: 5
+  turnSpawnChance: 0.25
+  minStraightBetweenTurns: 2
 --- !u!114 &802343200
 MonoBehaviour:
   m_ObjectHideFlags: 0

@@ -16,7 +16,8 @@ public class ScoreManager : MonoBehaviour
     public int CoinScore { get; private set; }
     public int CurrentScore => DistanceScore + CoinScore;
 
-    private float startZ;
+    private Vector3 lastPlayerPosition;
+    private float totalDistance;
 
     private void Awake()
     {
@@ -32,8 +33,8 @@ public class ScoreManager : MonoBehaviour
             return;
         }
 
-        // Simpan posisi Z awal player untuk menghitung jarak tempuh
-        startZ = player.position.z;
+        lastPlayerPosition = player.position;
+        totalDistance = 0f;
         DistanceScore = 0;
         CoinScore = 0;
 
@@ -42,13 +43,17 @@ public class ScoreManager : MonoBehaviour
 
     private void Update()
     {
-        // Berhenti menambah skor saat Game Over atau jika player belum diatur
         if (player == null) return;
         if (GameManager.Instance != null && GameManager.Instance.IsGameOver) return;
 
-        float distanceTraveled = Mathf.Max(0f, player.position.z - startZ);
-        DistanceScore = Mathf.FloorToInt(distanceTraveled * scoreMultiplier);
+        // Hitung jarak horizontal (XZ) saja agar lompatan tidak menambah skor
+        Vector3 currentFlat = new Vector3(player.position.x, 0f, player.position.z);
+        Vector3 lastFlat = new Vector3(lastPlayerPosition.x, 0f, lastPlayerPosition.z);
 
+        totalDistance += Vector3.Distance(currentFlat, lastFlat);
+        lastPlayerPosition = player.position;
+
+        DistanceScore = Mathf.FloorToInt(totalDistance * scoreMultiplier);
         UpdateScoreUI();
     }
 
