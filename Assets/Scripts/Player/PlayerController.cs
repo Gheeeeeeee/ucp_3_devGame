@@ -280,20 +280,29 @@ public class PlayerController : MonoBehaviour
         if (GameManager.Instance != null && GameManager.Instance.IsGameOver)
             return;
 
+        bool isFrontHit = Vector3.Dot(hit.normal, transform.forward) < -0.5f;
+
         if (hit.gameObject.CompareTag("Wall"))
         {
             if (isTurning) return;
 
-            currentLane = Mathf.Clamp(previousLane, -1, 1);
-            HandleStumble();
+            if (isFrontHit)
+            {
+                // Menabrak tembok depan di ujung belokan (lupa belok) -> langsung Game Over
+                TriggerLose();
+            }
+            else
+            {
+                // Menabrak dinding samping (Skenario B) -> pantul & picu Guard Pursuit
+                currentLane = Mathf.Clamp(previousLane, -1, 1);
+                HandleStumble();
+            }
             return;
         }
 
         if (hit.gameObject.CompareTag("Obstacle"))
         {
             if (hit.normal.y > 0.7f) return;
-
-            bool isFrontHit = Vector3.Dot(hit.normal, transform.forward) < -0.5f;
 
             if (isFrontHit)
             {
