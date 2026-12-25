@@ -14,12 +14,12 @@ OcclusionCullingSettings:
 RenderSettings:
   m_ObjectHideFlags: 0
   serializedVersion: 10
-  m_Fog: 0
-  m_FogColor: {r: 0.5, g: 0.5, b: 0.5, a: 1}
-  m_FogMode: 3
+  m_Fog: 1
+  m_FogColor: {r: 0.854902, g: 0.6470588, b: 0.1254902, a: 1}
+  m_FogMode: 1
   m_FogDensity: 0.01
-  m_LinearFogStart: 0
-  m_LinearFogEnd: 300
+  m_LinearFogStart: 25
+  m_LinearFogEnd: 85
   m_AmbientSkyColor: {r: 0.212, g: 0.227, b: 0.259, a: 1}
   m_AmbientEquatorColor: {r: 0.114, g: 0.125, b: 0.133, a: 1}
   m_AmbientGroundColor: {r: 0.047, g: 0.043, b: 0.035, a: 1}
@@ -311,7 +311,7 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::TrackGenerator
   player: {fileID: 1760858902}
   straightTrackPrefabs:
-  - {fileID: 3995716974912349564, guid: 94a49ac001ecd714abefcdfdc543d890, type: 3}
+  - {fileID: 5513446395150766567, guid: aad3c7b4f3696bc4dbff290316c65a48, type: 3}
   turnLeftPrefabs:
   - {fileID: 2800365869591340488, guid: d7095fb7e4234c540a029e42883ad234, type: 3}
   turnRightPrefabs:
@@ -402,6 +402,30 @@ PrefabInstance:
     - target: {fileID: 1514323628552852041, guid: 71173d551638975448812643f7dab648, type: 3}
       propertyPath: m_LocalEulerAnglesHint.z
       value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 4498505194471395634, guid: 71173d551638975448812643f7dab648, type: 3}
+      propertyPath: m_LocalPosition.y
+      value: 3.8
+      objectReference: {fileID: 0}
+    - target: {fileID: 4498505194471395634, guid: 71173d551638975448812643f7dab648, type: 3}
+      propertyPath: m_LocalPosition.z
+      value: -5.5
+      objectReference: {fileID: 0}
+    - target: {fileID: 4498505194471395634, guid: 71173d551638975448812643f7dab648, type: 3}
+      propertyPath: m_LocalRotation.w
+      value: 0.9925462
+      objectReference: {fileID: 0}
+    - target: {fileID: 4498505194471395634, guid: 71173d551638975448812643f7dab648, type: 3}
+      propertyPath: m_LocalRotation.x
+      value: 0.12186928
+      objectReference: {fileID: 0}
+    - target: {fileID: 4498505194471395634, guid: 71173d551638975448812643f7dab648, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.x
+      value: 14
+      objectReference: {fileID: 0}
+    - target: {fileID: 8689922381623247012, guid: 71173d551638975448812643f7dab648, type: 3}
+      propertyPath: field of view
+      value: 55
       objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
