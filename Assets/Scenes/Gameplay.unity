@@ -15,7 +15,7 @@ RenderSettings:
   m_ObjectHideFlags: 0
   serializedVersion: 10
   m_Fog: 1
-  m_FogColor: {r: 0.854902, g: 0.6470588, b: 0.1254902, a: 1}
+  m_FogColor: {r: 0.7075472, g: 0.5487295, b: 0.15018693, a: 1}
   m_FogMode: 1
   m_FogDensity: 0.01
   m_LinearFogStart: 25
@@ -313,9 +313,9 @@ MonoBehaviour:
   straightTrackPrefabs:
   - {fileID: 5513446395150766567, guid: aad3c7b4f3696bc4dbff290316c65a48, type: 3}
   turnLeftPrefabs:
-  - {fileID: 2800365869591340488, guid: d7095fb7e4234c540a029e42883ad234, type: 3}
+  - {fileID: 8658977839570945524, guid: 619851bc8eb24fb4da0793a82822d355, type: 3}
   turnRightPrefabs:
-  - {fileID: 6632762630633792360, guid: 75a965386616b3e41a635c081082642a, type: 3}
+  - {fileID: 2495252036623692984, guid: c1caa56bf0071474d88c2c0460d52deb, type: 3}
   obstaclePooler: {fileID: 802343200}
   copiesPerPrefab: 8
   turnCopiesPerPrefab: 4

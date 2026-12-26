@@ -6,7 +6,7 @@ public class ChaserController : MonoBehaviour
     [Header("Referensi & Posisi Z Lokal")]
     [SerializeField] private Transform chaserTransform; // Masukkan GuardRoot
     [SerializeField] private float hiddenZ = -5f;       // Di belakang kamera (luar layar)
-    [SerializeField] private float chaseZ = -2f;        // Jarak berhenti mengejar di layar
+    [SerializeField] private float chaseZ = -1f;        // Jarak berhenti mengejar di layar
     [SerializeField] private float catchZ = 0f;         // Jarak menyergap saat Game Over
 
     [Header("Kecepatan & Durasi")]

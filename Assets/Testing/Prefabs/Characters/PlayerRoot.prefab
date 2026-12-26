@@ -213,8 +213,8 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::PlayerController
   laneSpacing: 2
   laneChangeSpeed: 15
-  centerX: 0
   forwardSpeed: 10
+  turnSpeed: 720
   jumpHeight: 1.8
   gravity: -30
   slideDuration: 0.8
@@ -236,7 +236,7 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::ChaserController
   chaserTransform: {fileID: 2305807231215098610}
   hiddenZ: -5
-  chaseZ: -2
+  chaseZ: -1
   catchZ: 0
   enterSpeed: 7
   exitSpeed: 4.5
